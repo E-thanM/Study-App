@@ -23,3 +23,18 @@ describe('Elizabethan top 50', () => {
     expect(all('set').filter((s) => s.id.startsWith('starter-set:elizatop50:')).map((s) => [s.folder, s.title])).toEqual([['History', 'Elizabethan top 50']]);
   });
 });
+
+describe('Elizabethan top 50 explanations', () => {
+  it('explains the impact under every card, and updates an installed set in place', async () => {
+    for (const n of deck.notes) expect(n.back, n.front).toMatch(/<b>(Impact|Explain):<\/b>/);
+    await clearAll();
+    put([...BUILTIN_NOTETYPES, DEFAULT_PRESET, DEFAULT_SETTINGS], { keepUpdatedAt: true });
+    const v1 = { ...deck, notes: deck.notes.map((n) => ({ ...n, back: n.back.split('<br>')[0] })) };
+    await autoInstallStarter([v1]);
+    const before = all('set').find((s) => s.id.startsWith('starter-set:elizatop50:'))!;
+    await autoInstallStarter([deck]);
+    const after = all('set').find((s) => s.id.startsWith('starter-set:elizatop50:'))!;
+    expect(after.id).toBe(before.id);
+    expect(after.terms.filter((t) => !/Impact:|Explain:/.test(t.definition)).map((t) => t.term)).toEqual([]);
+  });
+});

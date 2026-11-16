@@ -249,7 +249,8 @@ async function runAutoInstall(decks?: StarterDeck[]): Promise<number> {
     if (!d) continue;
     const first = !(`sets:${key}` in (getSettings().starterSig || {}));
     if (first) n += installSets(d).terms;
-    else if (pendingSets(d)) n += installSets(d, { skipDeleted: true }).terms;
+    // later: new terms and improved answers apply straight away (a no-op when nothing changed)
+    else n += installSets(d, { skipDeleted: true }).terms;
     // sets the section no longer has (e.g. parts merged into one set per section) are tidied away
     if (!first) n += dropOldSets(d);
   }
