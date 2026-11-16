@@ -91,7 +91,7 @@ export async function loadStarterDecks(includeRemoved = false): Promise<StarterD
     if (r) deck.retired = parseStarter(key, r).notes;
     out.push(deck);
   }
-  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'dt', 'computerscience', 'cs82', 'igcsecs82', 'englishlit', 'german', 'german6', 'geography'];
+  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'elizatop50', 'dt', 'computerscience', 'cs82', 'igcsecs82', 'englishlit', 'german', 'german6', 'geography'];
   return out.filter((d) => includeRemoved || d.notes.length > 0).sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key));
 }
 
@@ -205,7 +205,7 @@ const AUTO_ADD = ['history'];
  * Sections that only go into Quick Learn (no long-term Flashcards), e.g. vocabulary for a
  * topic test. Added once, then kept up to date; sets the student deleted stay deleted.
  */
-const AUTO_SETS = ['german6'];
+const AUTO_SETS = ['german6', 'elizatop50'];
 
 let autoRunning: Promise<number> | null = null;
 export function autoInstallStarter(decks?: StarterDeck[]): Promise<number> {
