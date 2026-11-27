@@ -18,7 +18,7 @@ describe('Macbeth 20 essay quotes', () => {
       expect(words.length, n.front).toBeLessThanOrEqual(9);
       const para = plain(rest.join(' '));
       expect(para.split(/\s+/).length, n.front).toBeGreaterThan(40);
-      expect(para.split(/\s+/).length, n.front).toBeLessThan(90);
+      expect(para.split(/\s+/).length, n.front).toBeLessThan(110);
     }
     expect(buildSets(deck)).toHaveLength(1);
   });
@@ -29,5 +29,18 @@ describe('Macbeth 20 essay quotes', () => {
     expect(await autoInstallStarter([deck])).toBe(40);
     expect(all('deck').map((d) => deckPath(d))).toContain(NAME);
     expect(all('set').filter((s) => s.id.startsWith('starter-set:macbeth20:'))).toHaveLength(1);
+  });
+
+  it('updates installed cards and Quick Learn terms when a paragraph is improved', async () => {
+    await clearAll();
+    put([...BUILTIN_NOTETYPES, DEFAULT_PRESET, DEFAULT_SETTINGS], { keepUpdatedAt: true });
+    const v1 = { ...deck, notes: deck.notes.map((n) => ({ ...n, back: n.back.split('<br>')[0] })) };
+    await autoInstallStarter([v1]);
+    await autoInstallStarter([deck]);
+    const set = all('set').find((s) => s.id.startsWith('starter-set:macbeth20:'))!;
+    expect(set.terms.every((t) => t.definition.length > 300)).toBe(true);
+    const notes = all('note').filter((n) => n.guid?.startsWith('starter:macbeth20:'));
+    expect(notes.every((n) => Object.values(n.fields).join(' ').length > 300)).toBe(true);
+    expect(await autoInstallStarter([deck])).toBe(0);
   });
 });

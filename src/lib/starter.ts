@@ -234,7 +234,8 @@ async function runAutoInstall(decks?: StarterDeck[]): Promise<number> {
     if (pendingRetired(d).total) n += applyRetired(d);
     if (pendingFixes(d)) n += applyFixes(d);
     if (pendingCards(d)) n += installStarter(d, { skipDeleted: true }).cards;
-    if (pendingSets(d)) n += installSets(d, { skipDeleted: true }).terms;
+    // new terms and improved answers reach Quick Learn too (a no-op when nothing changed)
+    if (!firstSets) n += installSets(d, { skipDeleted: true }).terms;
     // sets whose parts were renamed (e.g. numbered so they sort in order) follow along
     if (!firstSets) n += dropOldSets(d);
   }
