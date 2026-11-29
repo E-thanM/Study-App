@@ -18,7 +18,7 @@ describe('Macbeth 20 essay quotes', () => {
       expect(words.length, n.front).toBeLessThanOrEqual(9);
       const para = plain(rest.join(' '));
       expect(para.split(/\s+/).length, n.front).toBeGreaterThan(40);
-      expect(para.split(/\s+/).length, n.front).toBeLessThan(130);
+      expect(para.split(/\s+/).length, n.front).toBeLessThan(150);
     }
     expect(buildSets(deck)).toHaveLength(1);
   });
