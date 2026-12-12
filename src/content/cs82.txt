@@ -27,8 +27,6 @@ Write a pseudocode function Max that returns the larger of two integers. :: FUNC
 Write a pseudocode function IsEven that returns TRUE if a number is even. :: FUNCTION IsEven(Number : INTEGER) RETURNS BOOLEAN ;;   RETURN MOD(Number, 2) = 0 ;; ENDFUNCTION
 How are multiple parameters separated in a subprogram header? :: With commas, each with its own data type – e.g. PROCEDURE Greet(Name : STRING, Times : INTEGER)
 How do you define a procedure with no parameters? :: With empty brackets (or none) – e.g. PROCEDURE ShowMenu() … ENDPROCEDURE, called with CALL ShowMenu()
-What is the Python equivalent of a pseudocode procedure? :: def name(parameters): with an indented body and no return value – called as name(arguments)
-What is the Python equivalent of a pseudocode function? :: def name(parameters): whose body uses return value – e.g. def square(n): return n * n
 In what order must the arguments in a call match the parameters? :: The same order and number as the parameters, with matching data types – the first argument goes to the first parameter, and so on
 What happens to a function's RETURN value if the call isn't stored or used? :: It is lost – a function call should be part of an assignment, output or condition
 
@@ -41,7 +39,6 @@ Give one disadvantage of global variables. :: Any part of the program can change
 When might a global variable be appropriate? :: For a value many parts of the program need throughout the run, e.g. a running score or a setting – though passing it as a parameter is usually better
 Are parameters local or global? :: Local – a parameter can only be used inside its subprogram
 If a local and a global variable share a name, which is used inside the subprogram? :: The local variable
-In Python, how does a function change a global variable? :: Declare it with the global keyword inside the function, e.g. global score – otherwise assigning to it creates a new local variable
 
 ## Library routines
 What is a library routine? :: A ready-made, pre-tested subprogram supplied with the programming language that can be called in any program
@@ -57,8 +54,6 @@ What does ROUND do? :: Rounds a real number to a given number of decimal places,
 What is ROUND(7.856, 1) and ROUND(7.5, 0)? :: 7.9 and 8
 What does RANDOM() return? :: A random real number between 0 and 1
 How do you generate a random whole number from 1 to 6 in pseudocode? :: ROUND(RANDOM() * 5, 0) + 1 – RANDOM() * 5 gives 0 to 5, rounding gives a whole number, adding 1 gives 1 to 6
-What are the Python equivalents of DIV, MOD, ROUND and RANDOM? :: DIV → // ;; MOD → % ;; ROUND → round(x, places) ;; RANDOM → random.random() (and random.randint(1, 6) for a whole number)
-What do 17 // 5 and 17 % 5 give in Python? :: 3 and 2
 
 # 2 File handling
 ## Why use files
@@ -111,7 +106,6 @@ What is a constant and why does it help maintenance? :: A named value that can't
 
 ## Comments and layout
 What is a comment? :: Text in a program that explains the code; it is ignored by the translator and not executed
-How is a comment written in pseudocode and in Python? :: Pseudocode: // comment ;; Python: # comment
 What should comments explain? :: The purpose of the program and of each subprogram, what complex or non-obvious code does, and the meaning of key variables – not every simple line
 Give an example of a relevant comment. :: // Calculate the average mark, rounded to 1 decimal place – above the lines that do it
 Why can too many comments be a problem? :: They clutter the code and hide the important explanations; comments that state the obvious add nothing and can become out of date

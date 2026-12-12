@@ -100,7 +100,7 @@ export async function loadStarterDecks(includeRemoved = false): Promise<StarterD
     if (r) deck.retired = parseStarter(key, r).notes;
     out.push(deck);
   }
-  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'historyrows', 'elizatop50', 'dt', 'computerscience', 'cie0478', 'cs82', 'igcsecs82', 'englishlit', 'macbeth20', 'omam20', 'german', 'german6', 'geography'];
+  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'historyrows', 'elizatop50', 'dt', 'cie0478', 'cs82', 'igcsecs82', 'englishlit', 'macbeth20', 'omam20', 'german', 'german6', 'geography'];
   return out.filter((d) => includeRemoved || d.notes.length > 0).sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key));
 }
 
@@ -222,9 +222,32 @@ export function autoInstallStarter(decks?: StarterDeck[]): Promise<number> {
   return autoRunning;
 }
 
+/**
+ * Starter decks taken out of the app because they are not for the student's exam (e.g. a
+ * different exam board). Their installed cards and Quick Learn sets are removed, along with
+ * folders left empty; the student's own cards and other decks in the same subject stay.
+ */
+const REMOVED_DECKS: { key: string; name: string }[] = [
+  { key: 'computerscience', name: 'Computer Science' }, // Edexcel 4CP0 – the student sits Cambridge 0478
+];
+
+export function removeStarterDeck(key: string, name: string): number {
+  const notes = all('note').filter((x) => x.guid?.startsWith(`starter:${key}:`));
+  const sets = all('set').filter((x) => x.id.startsWith(`starter-set:${key}:`));
+  if (!notes.length && !sets.length) return 0;
+  if (notes.length) deleteNotes(notes.map((x) => x.id));
+  if (sets.length) {
+    remove('set', sets.map((x) => x.id));
+    remove('setprogress', sets.map((x) => `prog-${x.id}`));
+  }
+  removeEmptyDecks(name);
+  return notes.length + sets.length;
+}
+
 async function runAutoInstall(decks?: StarterDeck[]): Promise<number> {
   const list = decks || (await loadStarterDecks(true));
   let n = 0;
+  for (const r of REMOVED_DECKS) n += removeStarterDeck(r.key, r.name);
   for (const key of AUTO_INSTALL) {
     const d = list.find((x) => x.key === key);
     if (!d) continue;
@@ -395,7 +418,13 @@ export function applyRetired(d: StarterDeck): number {
     if (terms.length) put({ ...s, terms });
     else remove('set', s.id);
   }
-  const root = all('deck').find((x) => !x.parentId && x.name === d.name);
+  removeEmptyDecks(d.name);
+  return notes.length;
+}
+
+/** Remove the folders under a subject that no longer hold any cards (and the subject itself if empty). */
+function removeEmptyDecks(rootName: string) {
+  const root = all('deck').find((x) => !x.parentId && x.name === rootName);
   if (root) {
     const decks = all('deck');
     const cards = all('card');
@@ -409,7 +438,6 @@ export function applyRetired(d: StarterDeck): number {
     if (!hasCards(root.id)) empty.push(root.id);
     if (empty.length) remove('deck', empty);
   }
-  return notes.length;
 }
 
 /** How many topic-set terms are missing for a subject whose sets the user already added. */

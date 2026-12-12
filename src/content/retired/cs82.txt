@@ -8,3 +8,11 @@ How do you read every line of a file in Python? :: for line in file: … (or lin
 How do you write a line to a file in Python? :: file.write(text + "\n") – write() needs a string and doesn't add a new line itself
 How do you close a file in Python? :: file.close() – or use with open("f.txt") as file: which closes it automatically
 How do you write a number to a text file in Python? :: Convert it to a string first: file.write(str(score) + "\n")
+
+# Python equivalents – not needed for Cambridge 0478 (pseudocode only)
+What is the Python equivalent of a pseudocode procedure? :: def name(parameters): with an indented body and no return value – called as name(arguments)
+What is the Python equivalent of a pseudocode function? :: def name(parameters): whose body uses return value – e.g. def square(n): return n * n
+In Python, how does a function change a global variable? :: Declare it with the global keyword inside the function, e.g. global score – otherwise assigning to it creates a new local variable
+What are the Python equivalents of DIV, MOD, ROUND and RANDOM? :: DIV → // ;; MOD → % ;; ROUND → round(x, places) ;; RANDOM → random.random() (and random.randint(1, 6) for a whole number)
+What do 17 // 5 and 17 % 5 give in Python? :: 3 and 2
+How is a comment written in pseudocode and in Python? :: Pseudocode: // comment ;; Python: # comment
