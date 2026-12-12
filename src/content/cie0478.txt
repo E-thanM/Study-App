@@ -1,0 +1,360 @@
+@deck Computer Science::Cambridge IGCSE 0478
+@combined
+@board Cambridge IGCSE Computer Science (0478) – the whole syllabus: Paper 1 Computer systems (topics 1–6) and Paper 2 Algorithms, programming and logic (topics 7–10), with Cambridge pseudocode
+
+# 1 Data representation
+## 1.1 Number systems
+Why do computers use binary? :: Computers are made of billions of switches (transistors) in logic circuits, which have only two states: on (1) and off (0). All data and instructions must be stored as binary to be processed
+What are the bases of binary, denary and hexadecimal? :: Binary – base 2 (digits 0–1) ;; Denary – base 10 (digits 0–9) ;; Hexadecimal – base 16 (digits 0–9 and A–F, where A = 10 … F = 15)
+What are the place values of an 8-bit binary number? :: 128, 64, 32, 16, 8, 4, 2, 1
+How do you convert denary to binary? :: Write the place values 128 … 1; put a 1 under each value you need to make the number (largest first) and 0 elsewhere ;; e.g. 75 = 64 + 8 + 2 + 1 = **01001011**
+How do you convert binary to denary? :: Add up the place values that have a 1 under them ;; e.g. 10010110 = 128 + 16 + 4 + 2 = **150**
+How do you convert binary to hexadecimal? :: Split the binary into groups of 4 bits from the right, then convert each group to one hex digit ;; e.g. 1101 0111 → D 7 = **D7**
+How do you convert hexadecimal to binary? :: Convert each hex digit into 4 bits ;; e.g. 3F → 0011 1111 = **00111111**
+How do you convert hexadecimal to denary? :: Multiply the first digit by 16 and add the second ;; e.g. 2C = (2 × 16) + 12 = **44** ;; (or convert to binary first, then to denary)
+How do you convert denary to hexadecimal? :: Divide by 16: the whole number is the first digit, the remainder is the second ;; e.g. 200 ÷ 16 = 12 remainder 8 → **C8**
+Why is hexadecimal used? :: It is easier for humans to read, remember and type than binary ;; fewer digits, so fewer mistakes ;; converts easily to binary (1 hex digit = 4 bits)
+Give four uses of hexadecimal. :: **Error codes** (e.g. #404) ;; **MAC addresses** ;; **IPv6 addresses** ;; **HTML colour codes** (e.g. #FF0000 = red) ;; also memory dumps when debugging
+How do you add two 8-bit binary numbers? :: Add column by column from the right: 0+0 = 0, 0+1 = 1, 1+1 = 0 carry 1, 1+1+1 = 1 carry 1
+What is an overflow error? :: When the result of a calculation is too large to fit in the number of bits available ;; e.g. adding two 8-bit numbers to get more than **255** needs a 9th bit, which is lost
+What does a logical left shift do? :: Moves every bit left by the given number of places, filling with 0s on the right ;; each place **multiplies by 2** ;; bits shifted off the left are lost, which can give a wrong answer
+What does a logical right shift do? :: Moves every bit right by the given number of places, filling with 0s on the left ;; each place **divides by 2** ;; bits shifted off the right are lost, so the result loses precision
+What is two's complement? :: A way to store negative numbers in binary ;; in 8 bits the leftmost bit is worth **−128** instead of +128 ;; range: **−128 to +127**
+How do you write a negative number in 8-bit two's complement? :: Write the positive number in binary, flip every bit (0↔1), then add 1 ;; e.g. −20: 00010100 → 11101011 → **11101100**
+How do you convert an 8-bit two's complement number to denary? :: Use place values −128, 64, 32, 16, 8, 4, 2, 1 and add them ;; e.g. 11111010 = −128 + 64 + 32 + 16 + 8 + 2 = **−6**
+How can you tell if an 8-bit two's complement number is negative? :: The leftmost (most significant) bit is **1**
+
+## 1.2 Text, sound and images
+What is a character set? :: The list of characters a computer can represent, each with a unique binary code
+What is ASCII? :: A character set that uses **7 bits** (128 characters), or 8 bits in extended ASCII (256 characters) ;; enough for English letters, digits and symbols
+What is Unicode, and why is it used instead of ASCII? :: A character set that uses up to **4 bytes** per character, so it can represent far more characters ;; covers all the world's languages and emojis ;; but uses more storage per character
+How is sound stored as binary? :: The sound wave's **amplitude** (height) is measured at regular intervals (**sampling**), and each measurement is stored as a binary number
+What is sample rate? :: The number of samples taken per second, measured in **hertz (Hz)**
+What is sample resolution? :: The number of **bits** used to store each sample
+What happens when you increase the sample rate or sample resolution? :: The recording is **more accurate** (closer to the real sound) ;; but the file is **larger**
+How is an image stored as binary? :: The image is made of **pixels**; each pixel's colour is stored as a binary code
+What is image resolution? :: The number of pixels in the image, e.g. 1920 × 1080
+What is colour depth? :: The number of **bits** used to store each pixel's colour ;; n bits gives **2ⁿ** colours (e.g. 8 bits = 256 colours)
+What happens when you increase the resolution or colour depth of an image? :: Better quality (more detail, more colours) ;; but a **larger file**
+
+## 1.3 Data storage and compression
+What are the units of data storage? :: **bit** (0 or 1) → **nibble** = 4 bits → **byte** = 8 bits ;; **KiB** = 1024 bytes → **MiB** = 1024 KiB → **GiB** = 1024 MiB → **TiB** = 1024 GiB → **PiB** = 1024 TiB → **EiB** = 1024 PiB
+How do you calculate an image's file size? :: **width × height × colour depth** = size in bits ;; ÷ 8 for bytes, ÷ 1024 for KiB, ÷ 1024 again for MiB
+How do you calculate a sound file's size? :: **sample rate × sample resolution × length in seconds** = size in bits ;; ÷ 8 for bytes, then ÷ 1024 for KiB and MiB
+Image file size example: 100 × 50 pixels, colour depth 8 bits. :: 100 × 50 × 8 = 40,000 bits ;; ÷ 8 = **5,000 bytes** ;; ÷ 1024 ≈ **4.9 KiB**
+Why do we compress files? :: Take up **less storage space** ;; **faster** to upload, download and send ;; use **less bandwidth** ;; quicker to stream
+What is lossy compression? :: **Permanently removes** data to make the file smaller; the original cannot be restored ;; e.g. reducing resolution, colour depth or sample rate, or removing sounds humans can't hear ;; used for photos (JPEG), music (MP3), video
+What is lossless compression? :: Makes the file smaller **without losing any data**; the original can be fully restored ;; used for text, program files and images where detail matters
+How does run-length encoding (RLE) work? :: A lossless method: a run of identical data is stored once with a count ;; e.g. AAAAABBB → 5A 3B ;; works best when data has long runs, e.g. images with large areas of one colour
+
+# 2 Data transmission
+## 2.1 Packets and packet switching
+What are the three parts of a data packet? :: **Header** ;; **Payload** (the actual data) ;; **Trailer**
+What is in a packet header? :: Destination IP address ;; source IP address ;; packet number (so packets can be put back in order)
+What is in a packet trailer? :: An **error check** (e.g. a checksum) ;; a marker showing the **end of the packet**
+How does packet switching work? :: Data is split into packets ;; each packet may take a **different route**, chosen by **routers** ;; packets can arrive **out of order** and are put back in order using their packet numbers ;; missing packets are requested again
+Give two advantages of packet switching. :: Packets can avoid busy or broken routes ;; the network is used efficiently, as many users share the same lines
+Give one disadvantage of packet switching. :: Packets can be lost or arrive out of order, so they must be reassembled, which takes time
+
+## 2.1 Methods of data transmission
+What is serial data transmission? :: Data sent **one bit at a time** down a **single wire** ;; reliable over long distances (no skew) ;; but slower than parallel ;; e.g. USB
+What is parallel data transmission? :: **Several bits sent at the same time** down **several wires** ;; faster ;; but only over **short distances**, as bits can arrive at different times (**skew**) ;; e.g. inside a computer
+What is simplex transmission? :: Data travels in **one direction only** ;; e.g. computer to printer
+What is half-duplex transmission? :: Data travels in **both directions, but only one way at a time** ;; e.g. walkie-talkie
+What is full-duplex transmission? :: Data travels in **both directions at the same time** ;; e.g. a phone call or broadband connection
+What is USB? :: **Universal Serial Bus** – a standard way to connect devices to a computer using **serial** transmission
+Give three benefits of USB. :: Devices are **detected automatically** and drivers loaded ;; it is an industry **standard**, so most devices fit ;; can **supply power** to the device ;; fast data transfer
+Give two drawbacks of USB. :: Cables have a **limited length** (about 5 m) ;; older USB versions are slow
+
+## 2.2 Error detection
+Why might errors occur during data transmission? :: **Interference** (e.g. electrical noise) can change bits, so data can be **lost, gained or changed**
+What is a parity check? :: An extra **parity bit** is added so each byte has an **even** (even parity) or **odd** (odd parity) number of 1s ;; the receiver counts the 1s; if the total is wrong, an error has occurred
+What is a parity block (parity byte)? :: Parity is checked for every **row** and every **column** of a block of bytes, using an extra **parity byte** ;; the row and column that are wrong show **exactly which bit** is wrong
+What is the limitation of a parity check? :: It cannot detect an error if an **even number of bits** have changed, e.g. two bits swapped
+What is a checksum? :: The sender **calculates a value from the data** and sends it with the data ;; the receiver does the same calculation ;; if the values don't match, the data is **sent again**
+What is an echo check? :: The receiver **sends the data back** to the sender, which **compares** it with the original ;; if they differ, it is sent again ;; limitation: you can't tell whether the error happened on the way there or back
+What is a check digit? :: An extra digit **calculated from the other digits** and added to the end of a number, e.g. ISBNs and barcodes ;; detects **data entry errors** such as a wrong digit or two digits swapped
+What is ARQ (Automatic Repeat reQuest)? :: The receiver sends an **acknowledgement** when data arrives correctly ;; the sender waits for a set time (**timeout**) ;; if no acknowledgement arrives in time, the data is **sent again**
+
+## 2.3 Encryption
+Why is data encrypted? :: So that if it is **intercepted**, it **cannot be understood** ;; encryption doesn't stop interception
+What are plaintext and ciphertext? :: **Plaintext** – the original, readable data ;; **Ciphertext** – the encrypted, unreadable data
+What is symmetric encryption? :: The **same key** is used to encrypt and decrypt ;; problem: the key must be sent to the receiver, and could be intercepted
+What is asymmetric encryption? :: Uses **two keys**: a **public key** (shared with everyone) to **encrypt**, and a **private key** (kept secret by the receiver) to **decrypt** ;; safer, as the private key is never sent
+
+# 3 Hardware
+## 3.1 The CPU
+What is the role of the CPU? :: To **process instructions and data** that are input into the computer, so the result can be output
+What is a microprocessor? :: A CPU on a single integrated circuit (chip)
+What is Von Neumann architecture? :: A computer design where **data and instructions are stored together in the same memory** (the stored program concept) and fetched one at a time by the CPU
+What does the ALU do? :: **Arithmetic and Logic Unit** – carries out **calculations** and **logical decisions** (comparisons, AND/OR) ;; results are stored in the **accumulator**
+What does the Control Unit (CU) do? :: Controls the **fetch–decode–execute cycle** ;; **decodes** instructions ;; sends **control signals** to other parts of the computer via the control bus
+What does the Program Counter (PC) store? :: The **address of the next instruction** to be fetched
+What does the Memory Address Register (MAR) store? :: The **address** in memory currently being read from or written to
+What does the Memory Data Register (MDR) store? :: The **data or instruction** just fetched from memory, or about to be written to memory
+What does the Current Instruction Register (CIR) store? :: The **instruction currently being decoded and executed**
+What does the Accumulator (ACC) store? :: The **result of calculations** carried out by the ALU
+What does the address bus do? :: Carries **memory addresses** from the CPU to memory ;; **one direction only** (unidirectional)
+What does the data bus do? :: Carries **data and instructions** between the CPU and memory ;; **both directions** (bidirectional)
+What does the control bus do? :: Carries **control signals** (e.g. read, write, clock) ;; **both directions**
+Describe the fetch stage of the fetch–decode–execute cycle. :: The address in the **PC** is copied to the **MAR** ;; the **PC is incremented** by 1 ;; the instruction at that address is sent along the **data bus** to the **MDR** ;; then copied to the **CIR**
+Describe the decode and execute stages. :: **Decode:** the **CU** works out what the instruction in the CIR means ;; **Execute:** the instruction is carried out, e.g. the ALU does a calculation and stores the result in the ACC
+How does clock speed affect CPU performance? :: Clock speed is the number of **cycles per second** (e.g. 3 GHz = 3 billion) ;; higher = **more instructions per second**
+How does the number of cores affect performance? :: Each core can process instructions **at the same time** ;; more cores = more instructions at once ;; but not all programs can use them all
+How does cache size affect performance? :: Cache is **very fast memory** inside or near the CPU that stores **frequently used instructions and data** ;; bigger cache = fewer slow trips to RAM = faster
+What is an instruction set? :: The list of **all the commands** (machine code instructions) a CPU can process
+What is an embedded system? :: A computer system with a **dedicated function inside a larger device** ;; e.g. washing machine, microwave, central heating, car engine management, security alarm
+Give three features of embedded systems. :: Do **one specific task** ;; **small, cheap and use little power** ;; usually **can't be reprogrammed** by the user ;; often controlled by a microcontroller
+
+## 3.2 Input devices
+How does a barcode scanner work? :: A laser or light shines on the barcode ;; **white bars reflect** light, **black bars absorb** it ;; a sensor detects the reflected pattern and converts it to the product's number
+How does a QR code scanner work? :: A camera captures the QR code's pattern of black and white squares ;; software decodes the pattern into data, e.g. a URL ;; QR codes hold **much more data** than barcodes and can be read from any angle
+How does a digital camera work? :: Light passes through the lens onto a **sensor** made of millions of light-sensitive cells ;; each cell's light level is converted to a digital value, making a pixel
+How does a keyboard work? :: Pressing a key **completes a circuit**; the keyboard's processor identifies the key and sends its **character code** to the computer
+How does a microphone work? :: Sound waves make a **diaphragm vibrate**, creating an electrical (analogue) signal ;; an **ADC** converts it to digital
+How does an optical mouse work? :: An **LED** shines light on the surface ;; a tiny **camera** takes many pictures per second ;; the processor compares them to work out the **direction and speed** of movement
+How does a resistive touch screen work? :: Two flexible layers are **pressed together** by a finger or stylus, completing a circuit at that point ;; cheap, works with gloves ;; but less clear and no multi-touch
+How does a capacitive touch screen work? :: The screen holds an **electrostatic charge**; a finger touching it **changes the charge** at that point, which is detected ;; clear, multi-touch ;; but doesn't work with ordinary gloves
+How does an infrared touch screen work? :: A grid of **infrared beams** crosses the screen; a touch **breaks the beams**, and sensors detect where ;; works with anything, multi-touch ;; but expensive and affected by bright light
+How does a 2D scanner work? :: A **light** moves across the document and the reflected light is captured by sensors, creating a **digital image** ;; OCR software can convert text images into editable text
+How does a 3D scanner work? :: **Lasers or light** scan an object from **many angles** to measure its shape, creating a **3D digital model** ;; e.g. for 3D printing or medical scans
+
+## 3.2 Output devices
+What is an actuator? :: An output device that creates **physical movement** from an electrical signal, e.g. a motor, valve or pump
+How does a DLP projector work? :: Light shines onto millions of tiny **mirrors** on a chip, which tilt on or off to create the image ;; bright, sharp image with high contrast
+How does an LCD projector work? :: Bright light passes through **LCD panels** that block or let through red, green and blue light to create the image ;; good colours ;; but lower contrast than DLP
+How does an inkjet printer work? :: The print head moves across the paper, spraying **tiny droplets of liquid ink** through nozzles (heated or using a **piezoelectric** crystal) ;; cheap printer, good for photos ;; but slow and ink is expensive
+How does a laser printer work? :: A laser draws the page onto a **charged rotating drum** ;; **toner** (powder) sticks to the charged areas ;; it is transferred to paper and **fused by heat** ;; fast and cheap per page for large volumes
+How does a 3D printer work? :: Builds a solid object **layer by layer** from a digital design, usually from **melted plastic** or resin
+How does an LED screen work? :: The screen is made of tiny **light-emitting diodes** that produce their own light in red, green and blue ;; bright, low power, thin
+How does an LCD screen work? :: **Liquid crystals** block or let through light from a **backlight** (usually LEDs) to create the image
+How does a speaker work? :: A digital signal is converted to analogue (**DAC**) ;; the electrical current moves a **coil and cone** that vibrate, making sound waves
+
+## 3.2 Sensors
+What is a sensor? :: An input device that **measures a physical property** (e.g. temperature) and sends data to a computer ;; analogue readings are converted to digital by an **ADC**
+Name the sensors on the Cambridge syllabus. :: **Acoustic, accelerometer, flow, gas, humidity, infra-red, level, light, magnetic field, moisture, pH, pressure, proximity, temperature**
+Which sensors would you use in a greenhouse? :: **Temperature, humidity, light, moisture** (soil) and **pH**
+Which sensors would you use in a security system? :: **Infra-red** (motion), **pressure** (under floors), **acoustic** (sound), **magnetic field** (door contacts)
+Which sensor detects tilt or movement, e.g. in a phone or airbag? :: **Accelerometer**
+Which sensors does a car use? :: **Proximity** (parking), **pressure** (tyres), **gas** (exhaust), **light** (automatic headlights), **accelerometer** (airbags)
+
+## 3.3 Data storage
+What is primary storage? :: Storage **directly accessed by the CPU**: RAM and ROM
+What is RAM? :: **Random Access Memory** ;; **volatile** – loses its data when power is off ;; can be **read and written** ;; stores the programs and data **currently in use**
+What is ROM? :: **Read Only Memory** ;; **non-volatile** – keeps its data without power ;; can only be **read** ;; stores the **start-up instructions** (the bootstrap / BIOS)
+What is secondary storage, and why is it needed? :: **Non-volatile** storage not directly accessed by the CPU ;; needed to **keep files and programs permanently** when the computer is off ;; e.g. hard disk, SSD, DVD
+How does magnetic storage (a hard disk drive) work? :: Data is stored on spinning **platters** coated in magnetic material ;; a **read/write head** on a moving arm magnetises tiny areas to store 1s and 0s ;; large capacity, cheap per GB ;; but has **moving parts**, so slower and easier to damage
+How does optical storage work? :: A **laser** reads the disc's surface: **pits and lands** reflect light differently, representing 1s and 0s ;; e.g. CD, DVD, Blu-ray ;; cheap and portable ;; but small capacity and easily scratched
+How does solid-state storage work? :: Uses **flash memory** (NAND or NOR) made of **transistors** – a **control gate** and **floating gate** trap electrons to store 0s and 1s ;; **no moving parts**, so fast, quiet, durable and low power ;; but a limited number of writes and dearer per GB ;; e.g. SSD, USB stick, SD card
+What is virtual memory? :: When **RAM is full**, part of **secondary storage** is used as if it were RAM ;; data not currently needed is moved (in **pages**) between RAM and the disk ;; prevents crashing ;; but much **slower** than RAM
+What is cloud storage? :: Storing data on **remote servers** owned by a company and accessed over the **internet**
+Give two advantages of cloud storage. :: Access files **from anywhere** on any device ;; no need to buy storage hardware ;; easy to share and back up
+Give two disadvantages of cloud storage. :: Needs an **internet connection** ;; **security** risk if the provider is hacked ;; ongoing **subscription costs** ;; you rely on the provider
+
+## 3.4 Network hardware
+What is a NIC? :: A **Network Interface Card** – hardware that lets a device **connect to a network** ;; it has the device's **MAC address**
+What is a MAC address? :: A **unique** address given to a device's NIC by the **manufacturer** ;; **48 bits**, written as 12 hex digits ;; first half = manufacturer ID, second half = serial number ;; usually can't be changed
+What is an IP address? :: An address that identifies a device **on a network**, given by the network (e.g. by the router) ;; can change when the device moves network
+How are IPv4 and IPv6 addresses different? :: **IPv4** – **32 bits**, four denary numbers 0–255, e.g. 192.168.0.1 ;; **IPv6** – **128 bits**, eight groups of hex, e.g. 2001:0db8:… ;; IPv6 was created because IPv4 addresses ran out
+What is the difference between a static and a dynamic IP address? :: **Static** – stays the same; used for servers and websites ;; **Dynamic** – given each time the device connects, so it can change; most home devices
+What does a router do? :: **Sends data packets to the correct destination** ;; connects a **local network to the internet** ;; **assigns IP addresses** to devices on the network
+
+# 4 Software
+## 4.1 Types of software and the operating system
+What is system software? :: Software that **runs and manages the computer**, e.g. the **operating system** and **utility programs** (anti-virus, defragmenter, backup)
+What is application software? :: Software that lets the **user do tasks**, e.g. word processor, spreadsheet, database, web browser, games
+Name the functions of an operating system. :: Managing **files** ;; handling **interrupts** ;; providing a **user interface** ;; managing **peripherals and drivers** ;; managing **memory** ;; managing **multitasking** ;; providing a **platform for applications** ;; providing **system security** ;; managing **user accounts**
+How do hardware, firmware, the operating system and applications fit together? :: **Applications** run on the **operating system** ;; the operating system is loaded and run by **firmware** (e.g. the bootloader in ROM) ;; firmware runs on the **hardware**
+What is firmware? :: Software stored **permanently in ROM** that starts the computer (e.g. the bootloader / BIOS) and controls hardware
+What is an interrupt? :: A **signal** sent to the CPU to say something **needs attention**
+Give examples of hardware and software interrupts. :: **Hardware:** a key pressed, mouse moved, printer out of paper ;; **Software:** division by zero, two programs trying to use the same memory
+How does the CPU handle an interrupt? :: At the end of each cycle the CPU **checks for interrupts** ;; it **saves** its current task, runs the **interrupt service routine (ISR)** to deal with it, then **resumes** the task ;; interrupts are handled in order of **priority**
+
+## 4.2 Programming languages and translators
+What is a high-level language? :: A language that is **easy for humans to read and write**, close to English (e.g. Python, Java) ;; **portable** – works on different types of computer ;; one statement = many machine code instructions ;; must be translated
+What is a low-level language? :: A language close to what the CPU understands: **machine code** (binary) or **assembly language** (short codes called mnemonics) ;; gives **direct control of hardware**, fast and efficient ;; but hard to write and debug, and only works on one type of CPU
+What is an assembler? :: Translates **assembly language** into **machine code**
+What does a compiler do? :: Translates the **whole program** into machine code **before it runs**, creating an **executable file** ;; lists all errors at the end
+Advantages and disadvantages of a compiler. :: **Advantages:** program runs **fast** ;; the executable can be shared **without the source code** ;; no translator needed to run it ;; **Disadvantages:** harder to debug, as errors are only shown after the whole program is translated
+What does an interpreter do? :: Translates and runs the program **one line at a time** ;; **stops at the first error**
+Advantages and disadvantages of an interpreter. :: **Advantages:** easy to **debug** – shows exactly where the error is ;; **Disadvantages:** runs **slower** ;; the interpreter is needed every time the program runs ;; the source code must be shared
+What is an IDE? :: An **Integrated Development Environment** – software that provides tools for writing programs
+Name the features of an IDE. :: **Code editor** ;; **run-time environment** ;; **translator** ;; **error diagnostics** ;; **auto-completion** ;; **auto-correction** ;; **prettyprint** (colour-coding and indenting code)
+
+# 5 The internet and its uses
+## 5.1 The internet and the World Wide Web
+What is the difference between the internet and the World Wide Web? :: The **internet** is the **global network of connected computers** (the infrastructure) ;; the **World Wide Web** is the **collection of web pages** accessed using the internet
+What is a URL, and what are its parts? :: **Uniform Resource Locator** – a text-based address for a web page ;; e.g. https://www.bbc.co.uk/news ;; **protocol** (https) – **domain name** (www.bbc.co.uk) – **file or page name** (/news)
+What is HTTP? :: **Hypertext Transfer Protocol** – the rules for sending web pages between a web server and a browser
+What is HTTPS? :: **Secure HTTP** – the data is **encrypted** using **SSL/TLS**, so it can't be read if intercepted ;; shown by a padlock
+What does a web browser do? :: **Renders HTML** to display web pages ;; stores **bookmarks** and **history** ;; manages **cookies** ;; allows several **tabs** ;; has an **address bar** and navigation buttons
+How is a web page found and displayed? :: The browser sends the domain name to a **DNS server** ;; the DNS server finds the matching **IP address** (asking other DNS servers if needed) and returns it ;; the browser sends a request to the **web server** at that IP address ;; the server sends the **HTML** files ;; the browser renders them
+What is a cookie? :: A small **text file** stored by a website on the user's computer, holding data about the user
+What is a session cookie? :: A **temporary** cookie, deleted when the browser closes ;; e.g. remembers items in a shopping basket during a visit
+What is a persistent cookie? :: Stays on the computer **until it expires or is deleted** ;; e.g. remembers login details, preferences and language, and tracks browsing to show targeted adverts
+
+## 5.2 Digital currency
+What is a digital currency? :: Money that exists **only electronically**, with no physical coins or notes ;; e.g. Bitcoin
+What is blockchain? :: A **decentralised digital ledger** (record) of every transaction, copied across many computers ;; no central bank controls it
+How does blockchain keep transactions secure? :: Each **block** stores transaction data, a **timestamp**, its own **hash** and the **hash of the previous block** ;; changing a block changes its hash, which **breaks the chain**, so tampering is detected
+
+## 5.3 Cyber security threats
+What is a brute-force attack? :: Trying **every possible password combination** until the right one is found
+What is data interception? :: **Stealing data** as it is transmitted, e.g. using a **packet sniffer**
+What is a DDoS attack? :: **Distributed Denial of Service** – many infected computers (a **botnet**) send huge numbers of requests to a server at once, so it **can't respond** to real users
+What is hacking? :: Gaining **unauthorised access** to a computer system
+What is a virus? :: Malware that **attaches itself to files** and **replicates**; it needs a user to run the infected file ;; can delete or corrupt data
+What is a worm? :: Malware that **replicates itself** and spreads across a network **without any user action**
+What is a Trojan horse? :: Malware **disguised as legitimate software**; when installed it does harm, e.g. lets a hacker in
+What is spyware? :: Malware that **records the user's activity**, e.g. key presses (key-logging), and sends it to a third party
+What is adware? :: Malware that shows **unwanted adverts**
+What is ransomware? :: Malware that **encrypts** the user's data and demands **payment** to unlock it
+What is phishing? :: Sending **fake emails** that look genuine to trick users into giving **personal details** or clicking a malicious link
+What is pharming? :: **Malicious code** installed on a computer or DNS server **redirects** the user to a **fake website** even when they type the correct address, to steal their details
+What is social engineering? :: **Manipulating people** into giving away confidential information or breaking security procedures, e.g. pretending to be IT support
+
+## 5.3 Keeping data safe
+What are access levels? :: Different users get **different permissions**, so they can only see or change the data they need
+What does anti-malware software do? :: **Scans** files and downloads, comparing them against a **database of known malware**, and **quarantines or deletes** threats ;; includes anti-virus and anti-spyware
+Name three methods of authentication. :: **Passwords** ;; **biometrics** (fingerprint, face, retina, voice) ;; **two-step verification** (e.g. a code sent to your phone)
+Why should software updates be automated? :: Updates **fix security weaknesses**; automating them means they are installed **as soon as they are released**
+How can checking spelling and tone help security? :: Phishing emails and fake websites often have **spelling mistakes**, an **urgent or threatening tone**, or a **slightly wrong URL**
+What does a firewall do? :: **Monitors traffic** coming into and out of a network or computer and **blocks** anything that doesn't meet a set of **rules** ;; can block certain websites or IP addresses
+What do privacy settings do? :: Control **what personal information** is shared and who can see it, e.g. on social media
+What is a proxy server? :: A server that sits **between the user and the internet** ;; **hides the user's IP address** ;; can **filter** websites ;; can **cache** pages to speed up access
+What is SSL? :: **Secure Socket Layer** – **encrypts data** sent between a browser and a web server ;; the server has an **SSL certificate** to prove it is genuine ;; shown by **https** and a padlock
+
+# 6 Automated and emerging technologies
+## 6.1 Automated systems
+What is an automated system? :: A system that uses **sensors, a microprocessor and actuators** to carry out tasks **without human input**
+How does an automated system work? :: **Sensors** take readings ;; an **ADC** converts analogue readings to digital ;; the **microprocessor** compares them with **stored values** ;; if needed it sends a signal to an **actuator** (e.g. turn on a heater) ;; this **repeats continuously**
+Give examples of where automated systems are used. :: **Industry** (production lines) ;; **transport** (driverless trains) ;; **agriculture** (irrigation) ;; **weather** stations ;; **gaming** ;; **lighting** ;; **science** experiments
+Give advantages of automated systems. :: **Faster** and more **consistent** ;; work **24/7** ;; **safer** – can work in dangerous places ;; fewer human errors ;; lower running costs over time
+Give disadvantages of automated systems. :: **Expensive** to set up and maintain ;; can **malfunction** ;; risk of **hacking** ;; **job losses** ;; can't cope with unexpected situations
+
+## 6.2 Robotics
+What is robotics? :: The branch of computer science that deals with **designing, building and using robots**
+What are the three characteristics of a robot? :: **Mechanical structure** (framework) ;; **electrical components** (sensors, microprocessor, actuators) ;; **programmable**
+Give examples of the roles of robots. :: **Industry** – welding, painting, assembly ;; **transport** – driverless cars ;; **agriculture** – fruit picking, weeding ;; **medicine** – surgery ;; **domestic** – vacuum cleaners ;; **entertainment** ;; **exploring** dangerous places
+Give advantages of robots. :: Work **24/7** without breaks ;; **accurate and consistent** ;; can work in **dangerous** environments ;; cheaper over time
+Give disadvantages of robots. :: **Expensive** to buy and maintain ;; can't handle **unexpected** situations ;; cause **job losses** ;; need skilled staff to program and repair
+
+## 6.3 Artificial intelligence
+What is artificial intelligence (AI)? :: A computer program that **simulates intelligent human behaviour**
+What are the characteristics of AI? :: Collects **data** and **rules** ;; able to **reason** ;; able to **learn and adapt**
+What is an expert system? :: An AI system that gives **expert advice** in one area, e.g. medical diagnosis or car fault-finding ;; made of a **knowledge base**, **rule base**, **inference engine** and **interface**
+What do the parts of an expert system do? :: **Knowledge base** – stores facts ;; **rule base** – stores IF…THEN rules ;; **inference engine** – applies the rules to the facts to reach a conclusion ;; **interface** – lets the user ask questions and see answers
+What is machine learning? :: A type of AI where a program **automatically improves** by learning from data or experience, **changing its own processes** without being reprogrammed ;; e.g. spam filters, recommendations
+
+# 7 Algorithm design and problem-solving
+## 7.1 Program development and decomposition
+What are the stages of the program development life cycle? :: **Analysis** ;; **design** ;; **coding** ;; **testing**
+What happens in the analysis stage? :: **Abstraction** – removing unnecessary detail ;; **decomposition** – breaking the problem into parts ;; identifying the **problem** and the **requirements**
+What happens in the design stage? :: Planning the solution using **structure diagrams**, **flowcharts** and **pseudocode**
+What happens in the coding stage? :: Writing the program in a programming language, with **iterative testing** as each part is written
+What happens in the testing stage? :: Running the program with **test data** to check it works as required
+What is decomposition? :: Breaking a problem into **smaller sub-problems** that are easier to solve ;; usually into **inputs, processes, outputs and storage**
+What is abstraction? :: **Removing unnecessary details** to focus on what matters for solving the problem
+What is a structure diagram? :: A diagram that shows a system **broken down into sub-systems**, level by level, like a family tree
+Name the flowchart symbols. :: **Terminator** (rounded box) – start/stop ;; **process** (rectangle) ;; **input/output** (parallelogram) ;; **decision** (diamond) – yes/no ;; **subroutine** (rectangle with double sides) ;; **flow lines** (arrows)
+
+## 7.2 Standard methods
+How does a linear search work? :: Look at **each item in turn**, from the start, until the item is **found** or the **end of the list** is reached
+Write a linear search in pseudocode. :: Found ← FALSE ;; Index ← 1 ;; WHILE Found = FALSE AND Index <= 10 DO ;; · IF Names[Index] = Target THEN Found ← TRUE ;; · ELSE Index ← Index + 1 ENDIF ;; ENDWHILE
+How does a bubble sort work? :: Go through the list **comparing each pair** of neighbouring items and **swapping** them if they are in the wrong order ;; repeat **passes** until a pass makes **no swaps**
+Write a bubble sort in pseudocode. :: REPEAT ;; · Swapped ← FALSE ;; · FOR i ← 1 TO 9 ;; ·· IF List[i] > List[i + 1] THEN ;; ··· Temp ← List[i] ;; ··· List[i] ← List[i + 1] ;; ··· List[i + 1] ← Temp ;; ··· Swapped ← TRUE ;; ·· ENDIF ;; · NEXT i ;; UNTIL Swapped = FALSE
+How do you total values in pseudocode? :: Total ← 0 ;; FOR i ← 1 TO 10 ;; · Total ← Total + Marks[i] ;; NEXT i
+How do you count values in pseudocode? :: Count ← 0 ;; FOR i ← 1 TO 10 ;; · IF Marks[i] >= 50 THEN Count ← Count + 1 ENDIF ;; NEXT i
+How do you find the largest value in pseudocode? :: Max ← Marks[1] ;; FOR i ← 2 TO 10 ;; · IF Marks[i] > Max THEN Max ← Marks[i] ENDIF ;; NEXT i ;; (for the smallest, use < and Min)
+How do you find an average? :: Total the values, then **divide by how many there are** ;; Average ← Total / 10
+
+## 7.3 Validation, verification and testing
+What is validation? :: An **automatic check** by the computer that data is **reasonable and sensible** before it is accepted ;; it can't check the data is correct
+What is a range check? :: Checks data is **between a lower and upper limit**, e.g. age 0–120
+What is a length check? :: Checks data has a set **number of characters**, or is within a minimum/maximum length, e.g. password at least 8 characters
+What is a type check? :: Checks data is the right **data type**, e.g. an integer
+What is a presence check? :: Checks data has been **entered** (the field isn't empty)
+What is a format check? :: Checks data matches a **pattern**, e.g. a postcode or a date as DD/MM/YYYY
+How is a check digit used as a validation check? :: The computer **recalculates the check digit** from the other digits and compares it with the one entered ;; if they don't match, the number was entered wrongly
+What is verification? :: Checking that data has been **copied or entered accurately** (matches the original)
+What is double entry? :: Data is **entered twice** and the computer **compares** the two; if they differ, an error is shown ;; e.g. typing a new password twice
+What is a visual check? :: The user **reads the data on screen** and compares it with the original document
+What is normal test data? :: Data that is **valid** and should be **accepted** ;; e.g. 50 for a mark from 0–100
+What is abnormal test data? :: Data that is **invalid** and should be **rejected** ;; e.g. −5 or "ten" for a mark from 0–100
+What is extreme test data? :: The **largest and smallest valid** values, which should be **accepted** ;; e.g. 0 and 100 for a mark from 0–100
+What is boundary test data? :: Values **on the limit and just outside it**: the one on the limit is accepted, the one outside is rejected ;; e.g. 100 (accepted) and 101 (rejected)
+What are the three types of programming error? :: **Syntax error** – breaks the rules of the language, so the program won't run (e.g. a misspelt keyword) ;; **logic error** – the program runs but gives the wrong result (e.g. > instead of >=) ;; **run-time error** – the program crashes while running (e.g. dividing by zero)
+What is a trace table? :: A table used to **follow an algorithm step by step**, recording the value of each **variable** and **output** as it changes ;; used to find errors and work out what an algorithm does
+
+# 8 Programming
+## 8.1 Variables, data types and input/output
+What is a variable? :: A **named memory location** whose value **can change** while the program runs ;; DECLARE Score : INTEGER
+What is a constant? :: A named value that **does not change** while the program runs ;; CONSTANT VAT ← 0.2 ;; makes programs easier to update and read
+Name the five data types and give an example of each. :: **INTEGER** – whole number, e.g. 42 ;; **REAL** – decimal, e.g. 3.5 ;; **CHAR** – single character, e.g. 'A' ;; **STRING** – text, e.g. "Hello" ;; **BOOLEAN** – TRUE or FALSE
+How do you input and output in pseudocode? :: INPUT Name ;; OUTPUT "Hello ", Name
+What are sequence, selection and iteration? :: **Sequence** – instructions run in order ;; **selection** – choosing a path (IF, CASE) ;; **iteration** – repeating code (FOR, WHILE, REPEAT)
+Write an IF statement in pseudocode. :: IF Mark >= 50 ;; · THEN OUTPUT "Pass" ;; · ELSE OUTPUT "Fail" ;; ENDIF
+Write a CASE statement in pseudocode. :: CASE OF Grade ;; · 'A' : OUTPUT "Excellent" ;; · 'B' : OUTPUT "Good" ;; · OTHERWISE OUTPUT "Keep going" ;; ENDCASE
+What is a count-controlled loop? :: A loop that runs a **set number of times** ;; FOR i ← 1 TO 10 ;; · OUTPUT i ;; NEXT i
+What is a pre-condition loop? :: Checks the condition **before** each run, so it **may never run** ;; WHILE Number <> 0 DO ;; · INPUT Number ;; ENDWHILE
+What is a post-condition loop? :: Checks the condition **after** each run, so it **always runs at least once** ;; REPEAT ;; · INPUT Password ;; UNTIL Password = "secret"
+What are nested statements? :: Statements **inside other statements**, e.g. an IF inside a loop, or a loop inside a loop
+
+## 8.1 Operators and string handling
+Name the arithmetic operators. :: + add ;; − subtract ;; * multiply ;; / divide ;; ^ raise to the power ;; MOD remainder ;; DIV whole-number division
+What do MOD and DIV do? :: **MOD** gives the **remainder**: 17 MOD 5 = 2 ;; **DIV** gives the **whole number** part: 17 DIV 5 = 3
+Name the comparison operators. :: = equal ;; < less than ;; <= less than or equal ;; > greater than ;; >= greater than or equal ;; <> not equal
+Name the Boolean operators. :: **AND** – both conditions true ;; **OR** – at least one true ;; **NOT** – reverses true/false
+What does LENGTH do? :: Returns the **number of characters** in a string ;; LENGTH("Hello") = 5
+What does SUBSTRING do? :: Returns part of a string, given the **start position** and **number of characters** ;; SUBSTRING("Computer", 1, 4) = "Comp"
+What do UCASE and LCASE do? :: **UCASE** converts to **upper case**: UCASE("hi") = "HI" ;; **LCASE** converts to **lower case**
+How do you join strings in pseudocode? :: Use **&** ;; FullName ← First & " " & Last
+What do ROUND and RANDOM do? :: **ROUND(3.567, 2)** = 3.57 – rounds to a number of decimal places ;; **RANDOM()** – returns a random number from 0 to 1
+
+## 8.2 Procedures, functions and maintainable programs
+What is a procedure? :: A named block of code that does a task and **does not return a value** ;; PROCEDURE Greet(Name : STRING) ;; · OUTPUT "Hi ", Name ;; ENDPROCEDURE ;; called with CALL Greet("Sam")
+What is a function? :: A named block of code that **returns a value** ;; FUNCTION Square(N : INTEGER) RETURNS INTEGER ;; · RETURN N * N ;; ENDFUNCTION ;; used in an expression: Result ← Square(5)
+What is a parameter? :: A value **passed into** a procedure or function when it is called
+What is the difference between a local and a global variable? :: **Local** – declared inside a subroutine, only usable there ;; **global** – declared in the main program, usable anywhere
+Why use procedures and functions? :: Code can be **reused** without rewriting ;; programs are **easier to read, test and maintain** ;; tasks can be shared between programmers
+What is a library routine? :: A **pre-written, tested** subroutine built into the language that you can use, e.g. MOD, DIV, ROUND, RANDOM
+How do you make a program maintainable? :: Use **meaningful identifiers** (names) ;; add **comments** ;; use **procedures and functions** ;; use **constants** ;; indent code clearly
+
+## 8.2 Arrays
+What is an array? :: A data structure that stores **many values of the same data type** under **one name**, each accessed by an **index**
+How do you declare and use a 1D array? :: DECLARE Names : ARRAY[1:30] OF STRING ;; Names[1] ← "Ali"
+How do you declare and use a 2D array? :: DECLARE Grid : ARRAY[1:3, 1:4] OF INTEGER ;; (3 rows, 4 columns) ;; Grid[2, 3] ← 7 means row 2, column 3
+How do you go through every item in a 1D array? :: FOR i ← 1 TO 30 ;; · OUTPUT Names[i] ;; NEXT i
+How do you go through every item in a 2D array? :: Use **nested loops** ;; FOR Row ← 1 TO 3 ;; · FOR Col ← 1 TO 4 ;; ·· OUTPUT Grid[Row, Col] ;; · NEXT Col ;; NEXT Row
+
+## 8.3 File handling
+Why do programs store data in files? :: So data is **kept permanently** after the program closes, and can be used again or by other programs
+How do you write to a text file in pseudocode? :: OPENFILE "Scores.txt" FOR WRITE ;; WRITEFILE "Scores.txt", Score ;; CLOSEFILE "Scores.txt"
+How do you read from a text file in pseudocode? :: OPENFILE "Scores.txt" FOR READ ;; READFILE "Scores.txt", Score ;; CLOSEFILE "Scores.txt"
+What does opening a file FOR WRITE do to existing data? :: It **overwrites** (deletes) what was there ;; each WRITEFILE adds a new line
+
+# 9 Databases
+## 9 Single-table databases
+What is a database? :: A **structured collection of data** stored so it can be searched, sorted and updated easily
+What are a table, a record and a field? :: **Table** – the set of data on one topic ;; **record** – one row (all the data about one item) ;; **field** – one column (one piece of data about every item)
+Which data types are used in databases? :: **Text/alphanumeric**, **character**, **Boolean**, **integer**, **real**, **date/time**
+What is a primary key? :: A field that holds a **unique** value for every record, so each record can be **identified**, e.g. StudentID
+Why are validation checks used in databases? :: To make sure only **sensible data** is entered into fields, e.g. a range check on Age
+Write an SQL query to show fields from a table with a condition. :: SELECT FirstName, Surname ;; FROM Students ;; WHERE Form = '11A';
+How do you sort SQL results? :: ORDER BY field ASC (A–Z, smallest first) or DESC (Z–A, largest first) ;; SELECT Name FROM Students ORDER BY Surname DESC;
+How do you combine conditions in SQL? :: Use **AND** (both must be true) or **OR** (either) ;; SELECT Name FROM Students WHERE Age > 15 AND Form = '11A';
+What do SUM and COUNT do in SQL? :: **SUM** adds up values in a numeric field ;; **COUNT** counts the number of records ;; SELECT COUNT(*) FROM Students WHERE Form = '11A';
+How do you show every field in SQL? :: Use * ;; SELECT * FROM Students;
+
+# 10 Boolean logic
+## 10 Logic gates and circuits
+What does a NOT gate do? :: **Reverses** the input: 0 → 1, 1 → 0 ;; symbol: triangle with a small circle
+What does an AND gate do? :: Output is 1 only if **both** inputs are 1
+What does an OR gate do? :: Output is 1 if **at least one** input is 1
+What does a NAND gate do? :: **NOT AND** – output is 0 only if **both** inputs are 1; otherwise 1 ;; AND symbol with a small circle on the output
+What does a NOR gate do? :: **NOT OR** – output is 1 only if **both** inputs are 0 ;; OR symbol with a small circle on the output
+What does an XOR gate do? :: **Exclusive OR** – output is 1 if the inputs are **different** ;; 0 if they are the same
+How many rows does a truth table need? :: **2ⁿ** rows for n inputs ;; 2 inputs = 4 rows ;; 3 inputs = 8 rows
+How do you complete a truth table for a circuit? :: List every input combination (000, 001, … 111) ;; add a column for each **intermediate output** between gates ;; work out the final output row by row
+How do you write a logic expression from a statement? :: Turn each condition into a letter and join them with AND, OR, NOT ;; e.g. "the alarm sounds if the door is open and the system is armed, or the window is broken" → X = (A AND B) OR C
+How do you draw a logic circuit from an expression? :: Start with the **brackets**: draw those gates first, then feed their outputs into the next gate ;; e.g. X = (A AND B) OR NOT C → an AND gate (A, B) and a NOT gate (C), both into an OR gate
