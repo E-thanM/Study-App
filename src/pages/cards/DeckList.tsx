@@ -6,6 +6,7 @@ import { compileSearch } from '../../lib/search';
 import { all, patch, put, useVersion } from '../../lib/store';
 import type { Deck, FilteredConfig } from '../../lib/types';
 import { dayNumber, download, fmtHours, uid } from '../../lib/util';
+import { splitTucked } from '../../lib/tucked';
 import { deckTotals, todayDone } from '../../lib/collection';
 import { DeckOptions } from './DeckOptions';
 import { StarterDecksModal } from './StarterDecks';
@@ -166,7 +167,47 @@ function DeckRow({ deck, depth, onOptions, onNewSub, onFiltered }: { deck: Deck;
           ]}
         />
       </div>
-      {open && kids.map((k) => <DeckRow key={k.id} deck={k} depth={depth + 1} onOptions={onOptions} onNewSub={onNewSub} onFiltered={onFiltered} />)}
+      {open && (() => {
+        const row = (k: Deck, d: number) => <DeckRow key={k.id} deck={k} depth={d} onOptions={onOptions} onNewSub={onNewSub} onFiltered={onFiltered} />;
+        const split = depth === 0 ? splitTucked(deck.name, kids) : null;
+        if (!split) return kids.map((k) => row(k, depth + 1));
+        return (
+          <>
+            {split.shown.map((k) => row(k, depth + 1))}
+            <TuckedRow name={split.into} storeKey={`tucked:${deck.id}`} decks={split.tucked} depth={depth + 1}>
+              {split.tucked.map((k) => row(k, depth + 2))}
+            </TuckedRow>
+          </>
+        );
+      })()}
+    </>
+  );
+}
+
+/** A folder row that only groups decks on screen (see lib/tucked.ts); it opens and closes, nothing more. */
+function TuckedRow({ name, storeKey, decks, depth, children }: { name: string; storeKey: string; decks: Deck[]; depth: number; children: React.ReactNode }) {
+  const [open, setOpen] = useState(() => { try { return localStorage.getItem(storeKey) === 'open'; } catch { return false; } });
+  const toggle = () => setOpen((o) => { try { localStorage.setItem(storeKey, o ? 'closed' : 'open'); } catch { /* private mode */ } return !o; });
+  const c = decks.reduce((a, d) => { const x = deckCounts(d.id); return { new: a.new + x.new, learn: a.learn + x.learn, review: a.review + x.review }; }, { new: 0, learn: 0, review: 0 });
+  const ms = decks.reduce((a, d) => a + deckTotals(d.id).ms, 0);
+  const n = (x: number, cls: string) => <span className={`num ${x ? cls : 'n-zero'}`}>{x}</span>;
+  return (
+    <>
+      <div className="deck-row">
+        <div className="name" style={{ paddingLeft: depth * 20 }} onClick={toggle}>
+          <button className={`twisty ${open ? 'open' : ''}`} onClick={(e) => { e.stopPropagation(); toggle(); }} aria-label={open ? 'Collapse' : 'Expand'} aria-expanded={open}>
+            <Icon name="chevron" />
+          </button>
+          <Icon name="folder" size={14} className="faint" />
+          <span className="label">{name}</span>
+        </div>
+        {n(c.new, 'n-new')}
+        {n(c.learn, 'n-learn')}
+        {n(c.review, 'n-review')}
+        <span className="num hide-sm muted small">{ms ? fmtHours(ms, true) : '–'}</span>
+        <span />
+      </div>
+      {open && children}
     </>
   );
 }

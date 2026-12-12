@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Icon, MenuButton, TopBar } from '../../components/ui';
 import { get, remove, useAll } from '../../lib/store';
 import type { StudySet } from '../../lib/types';
+import { tuckParts } from '../../lib/tucked';
 import { StarterSetsModal } from './StarterSets';
 import { resumePoint } from './common';
 import { StarterUpdates } from '../../components/StarterUpdates';
@@ -47,7 +48,7 @@ function buildTree(sets: StudySet[]): { root: Folder; labels: Labels } {
       parts.push(topic);
       labels.set(s.id, s.title.slice(topic.length + SEP.length).split(` + ${topic}${SEP}`).join(' + '));
     }
-    for (const part of parts) {
+    for (const part of tuckParts(parts)) {
       const path = node.path ? `${node.path}::${part}` : part;
       let next = node.folders.find((f) => f.path === path);
       if (!next) { next = { name: part, path, folders: [], sets: [] }; node.folders.push(next); }
