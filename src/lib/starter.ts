@@ -37,13 +37,22 @@ export interface StarterDeck {
 
 export const STARTER_PRESET_ID = 'preset-gcse-starter';
 
-function fmt(s: string): string {
-  return escapeHtml(s.trim())
-    .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
-    .replace(/\s*;;\s*/g, '<br>');
+/**
+ * Decks whose text uses *single asterisks* for italics (book and film titles). Only these
+ * decks get it: elsewhere "*" means multiplication (Computer Science) or is part of a card
+ * front, where changing the text would change the card's identity.
+ */
+const ITALIC_DECKS = ['historyrows'];
+
+function fmt(s: string, italics = false): string {
+  const esc = escapeHtml(s.trim());
+  // ***bold italic*** first, so the bold rule doesn't split it
+  const out = (italics ? esc.replace(/\*\*\*(.+?)\*\*\*/g, '<b><i>$1</i></b>') : esc).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  return (italics ? out.replace(/(?<![*\w])\*(?![\s*])([^*\n]+?)(?<![\s*])\*(?![*\w])/g, '<i>$1</i>') : out).replace(/\s*;;\s*/g, '<br>');
 }
 
 export function parseStarter(key: string, text: string): StarterDeck {
+  const f = (x: string) => fmt(x, ITALIC_DECKS.includes(key));
   let name = key;
   let board = '';
   let topic = '';
@@ -60,23 +69,23 @@ export function parseStarter(key: string, text: string): StarterDeck {
     if (line === '@combined') { combined = true; continue; }
     if (line.startsWith('@renamed ')) {
       const [from, to] = line.slice(9).split(' => ');
-      if (from && to) renames.push({ from: fmt(from), to: fmt(to) });
+      if (from && to) renames.push({ from: f(from), to: f(to) });
       continue;
     }
     if (line.startsWith('## ')) { sub = line.slice(3).trim(); continue; }
     if (line.startsWith('# ')) { topic = line.slice(2).trim(); sub = ''; topics.push(topic); continue; }
     const path = [name, topic, sub].filter(Boolean).join('::');
     if (line.startsWith('C: ')) {
-      notes.push({ deckPath: path, type: 'cloze', front: fmt(line.slice(3)), back: '', topic, sub });
+      notes.push({ deckPath: path, type: 'cloze', front: f(line.slice(3)), back: '', topic, sub });
       continue;
     }
     const i = line.indexOf(' :: ');
     if (i > 0) {
-      notes.push({ deckPath: path, type: 'basic', front: fmt(line.slice(0, i)), back: fmt(line.slice(i + 4)), topic, sub });
+      notes.push({ deckPath: path, type: 'basic', front: f(line.slice(0, i)), back: f(line.slice(i + 4)), topic, sub });
       continue;
     }
     const j = line.indexOf(' <> ');
-    if (j > 0) notes.push({ deckPath: path, type: 'reversed', front: fmt(line.slice(0, j)), back: fmt(line.slice(j + 4)), topic, sub });
+    if (j > 0) notes.push({ deckPath: path, type: 'reversed', front: f(line.slice(0, j)), back: f(line.slice(j + 4)), topic, sub });
   }
   return { key, name, board, notes, topics, renames, ...(combined ? { combined } : {}) };
 }
