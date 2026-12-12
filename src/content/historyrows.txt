@@ -1,0 +1,226 @@
+@deck History::Paragraph evidence (tables)
+@combined
+@board Edexcel GCSE History – one card per paragraph point. Front: the point. Back: Evidence 1, Evidence 2 and a spare, each with → what it proves. Recall both pieces of evidence before turning over.
+
+# Medicine c1250–present
+## 1 Medieval c1250–1500: why so little progress?
+Medieval: the Church held back progress :: **E1:** Church backed **Galen** – body made by **one creator** → his mistakes went unchallenged ;; **E2:** **Dissection** rare (body whole for Judgement Day); those done were used to **prove Galen right** → no new anatomy ;; **Spare:** Church-run universities: up to **10 years** reading Galen, Hippocrates, **Avicenna** → training repeated old ideas
+Medieval: supernatural ideas about the cause of disease :: **E1:** Black Death (**1348**) = **God's punishment for sin** → prayer, pilgrimage, **flagellants** ;; **E2:** **Astrology** – physicians blamed the planets and carried zodiac charts → cause beyond human control ;; **Spare:** even rational doctors linked illness to God → treatment stayed spiritual
+Medieval: rational ideas existed but were wrong :: **E1:** **Four Humours** (Hippocrates): blood, phlegm, yellow bile, black bile out of balance ;; **E2:** Galen's **Theory of Opposites** (c.AD 129–216) → **bloodletting**, purging ;; **Spare:** **Miasma** (bad air) → posies during the Black Death
+Medieval: government did try to improve public health :: **E1:** **1349** – **Edward III** ordered the Lord Mayor to clean London's streets ;; **E2:** **1388 Statute of Cambridge** – first national law banning waste in ditches and rivers ;; **Spare:** **1371** royal order banned slaughtering animals in the City of London → action based on miasma, weakly enforced
+Medieval: the Church helped by caring for the sick :: **E1:** about **1,100 hospitals** by c.1500, mostly Church-run → care (rest, food, prayer), not cure ;; **E2:** **Christ Church Priory, Canterbury** piped fresh water (c.**1160s**) → good public health where there was money ;; **Spare:** most hospitals refused infectious patients → limits of Church care
+Medieval: medicine was helpless in a crisis :: **E1:** Black Death arrived **June 1348** at **Melcombe**, Dorset ;; **E2:** killed about **a third to a half** of England's people ;; **Spare:** bleeding, prayer and fleeing all failed → no idea of fleas or bacteria
+Medieval: individuals made little difference :: **E1:** **John of Arderne** (**1370s**) – skilled surgeon, operated on anal fistulas and wrote down his methods ;; **E2:** **Roger Bacon** (c.1220–92) urged observation and experiment but was ignored → individuals couldn't overcome the Church and tradition
+Judgement: medieval medicine – why so little progress? :: **For the Church:** it controlled training, books and dissection, and protected Galen ;; **Counter:** no science or technology (no microscope) and weak government ;; → the Church mattered most, because it controlled what doctors were allowed to think
+
+## 2 Renaissance c1500–1700: how much changed?
+Renaissance: individuals improved understanding :: **E1:** **Vesalius**, *Fabric of the Human Body* (**1543**): about **300** errors in Galen, jaw is **one bone** ;; **E2:** **Harvey**, *De Motu Cordis* (**1628**): blood **circulates**, pumped by the heart ;; **Spare:** **Sydenham**, *Observationes Medicae* (**1676**), 'English Hippocrates' – separated **scarlet fever from measles**
+Renaissance: technology spread and enabled new ideas :: **E1:** **Printing** – Gutenberg c.1450, **Caxton 1476** → Vesalius's drawings copied exactly ;; **E2:** **Microscopes** – Hooke's *Micrographia* (**1665**); **Leeuwenhoek**'s 'animalcules' (**1676**) ;; **Spare:** Harvey compared the heart to a **water pump**
+Renaissance: science gained status :: **E1:** **Royal Society** founded **1660** (charter **1662**) ;; **E2:** *Philosophical Transactions* from **1665** → experiments shared and challenged ;; **Spare:** Charles II backed the Royal Society → royal approval for science
+Renaissance: the Church's control weakened :: **E1:** monasteries dissolved **1536–41** → most Church hospitals closed ;; **E2:** **St Bartholomew's** refounded by Henry VIII (**1546**) → hospitals moved beyond Church care ;; **Spare:** fewer people blamed God as the main cause of disease
+Renaissance: government did more in a crisis (1665) :: **E1:** Great Plague **1665** – houses **shut up for a month**, red cross and 'Lord have mercy upon us' ;; **E2:** **searchers** checked bodies; theatres closed; dogs and cats killed; plague pits ;; **Spare:** compare **1348** → far more organised action
+Renaissance: treatment and ideas of cause hardly changed :: **E1:** 1665 – **68,596** recorded deaths (about **100,000**), still blamed on **miasma** and God ;; **E2:** **Charles II** touched about **92,000** for scrofula (1660–82) ;; **Spare:** after Harvey doctors still **bled** patients; transfusions failed (blood groups only **1901**)
+Judgement: how much did the Renaissance change medicine? :: **Changed:** understanding (Vesalius **1543**, Harvey **1628**) ;; **Unchanged:** cause, treatment, prevention (bleeding, miasma, 1665) ;; → big change for scientists, little change for patients
+
+## 3 1700–1900: why did prevention improve?
+1700–1900: Jenner and vaccination :: **E1:** **1796** – vaccinated **James Phipps** (8) with cowpox, then smallpox; he did not catch it ;; **E2:** published **1798**; Parliament gave **£10,000 (1802)** and **£20,000 (1807)** ;; **Spare:** smallpox declared wiped out worldwide **1980**
+1700–1900: government enforced vaccination :: **E1:** **1840** free vaccination for infants, inoculation banned ;; **E2:** **1853** compulsory; **1871** enforced with fines ;; → a discovery only reached everyone through the state
+1700–1900: attitudes slowed change :: **E1:** Jenner couldn't explain **how** vaccination worked (no germ theory) ;; **E2:** **Gillray**'s **1802** cartoon (people growing cow heads); inoculators lost income ;; **Spare:** Church objected to using animal material
+1700–1900: laissez-faire held government back :: **E1:** **Chadwick 1842**: Liverpool life expectancy **35** gentry / **22** tradesmen / **15** labourers ;; **E2:** **1848 Public Health Act** was **voluntary** → most towns did nothing ;; **Spare:** cholera **1848–49** killed about **50,000** → pressure, but not enough
+1700–1900: science – Snow's breakthrough :: **E1:** **1854** – over **500** deaths in **10 days** around the **Broad Street pump** ;; **E2:** pump **handle removed** → deaths stopped → cholera spread by **water** ;; **Spare:** ignored at first – couldn't identify the germ (germ theory **1861**)
+1700–1900: chance and crisis forced action :: **E1:** **Great Stink, summer 1858** – Thames smell shut Parliament ;; **E2:** **Bazalgette**: about **82 miles** of main sewers, **1,100 miles** of street sewers (**1865–75**) ;; → government acted when MPs were affected
+1700–1900: government became the main factor in prevention :: **E1:** **1867 Reform Act** – working-class town men could vote → MPs needed their support ;; **E2:** **1875 Public Health Act** – compulsory clean water, sewers, **Medical Officer of Health** ;; **Spare:** **1875** Artisans' Dwellings Act and Sale of Food and Drugs Act
+Judgement: was government the main reason public health improved in the 1800s? :: **Yes:** only the **compulsory 1875** laws worked nationwide ;; **Counter:** needed science (Snow **1854**, Pasteur **1861**) and crises (cholera, **1858**) first ;; → government decisive, once science gave it a reason to act
+
+## 4 1700–1900: why did understanding, surgery and hospitals improve?
+1700–1900: science – germ theory :: **E1:** **Pasteur 1861** – swan-necked flasks: microbes in the air cause decay ;; **E2:** **Koch** – **anthrax 1876**, **TB 1882**, **cholera 1883**, stained bacteria with dyes ;; **Spare:** Franco-Prussian War rivalry (**1870–71**) → government-funded teams
+1700–1900: chance helped science :: **E1:** **1879** – assistant **Chamberland** used an old chicken-cholera culture by mistake; the weakened germs protected the chickens ;; **E2:** → the first vaccine made in a laboratory ;; **Spare:** Fleming's **1928** discovery shows the same factor later
+1700–1900: individuals solved pain :: **E1:** **Simpson** – **chloroform**, **November 1847** ;; **E2:** **Queen Victoria** used it for **Prince Leopold** (**1853**) → made it acceptable ;; **Spare:** **Hannah Greener**, 15, died under chloroform (**1848**) → fear of anaesthetics
+1700–1900: individuals solved infection :: **E1:** **Lister** – carbolic acid, **August 1865** (James Greenlees, 11); *The Lancet* **1867** ;; **E2:** amputation deaths fell from about **46% to 15%** (Glasgow 1864–70) ;; **Spare:** opposition – carbolic **irritated skin**, slowed operations, germ theory doubted
+1700–1900: solving one problem made another worse :: **E1:** anaesthetics → longer, deeper operations → **more infection** (the 'black period') ;; **E2:** before 1847 speed was everything – **Liston** amputated in under **3 minutes** ;; **Spare:** fixed by **aseptic** surgery – steam sterilisation **1886**, rubber gloves **1890**
+1700–1900: hospitals and nursing improved :: **E1:** **Nightingale** at **Scutari** (1854–56): death rate about **42% → 2%** ;; **E2:** *Notes on Nursing* (**1859**); Nightingale School at **St Thomas'** (**1860**) ;; **Spare:** pavilion-style hospitals with ventilation and separate wards
+1700–1900: the scientific method spread :: **E1:** **John Hunter** (1728–93) based surgery on experiment and observation ;; **E2:** Hunter taught **Jenner** → method passed between individuals ;; **Spare:** new ideas were slow – **Henry Bastian** defended spontaneous generation in the **1870s**
+Judgement: was germ theory the most important development 1700–1900? :: **Yes:** it explained **why** Snow, Lister and public health worked, and led to Koch and vaccines ;; **Counter:** **Jenner** and **Simpson** succeeded without it ;; → most important, because later breakthroughs depended on it
+
+## 5 1900–present: why did treatment improve?
+1900–present: science made the first chemical cures :: **E1:** **Salvarsan 606** (**1909**, Ehrlich and **Hata**) – first 'magic bullet', for syphilis ;; **E2:** **Prontosil** (**Domagk 1932**); **M&B 693** (**1938**) treated **Churchill** in **1943** ;; → drug treatments existed before penicillin
+1900–present: chance started penicillin :: **E1:** **September 1928** – mould killed bacteria on a dish **Fleming** left while on holiday ;; **E2:** published **1929**, but he couldn't purify or mass-produce it ;; → chance alone achieved nothing
+1900–present: science and teamwork developed penicillin :: **E1:** **Florey and Chain**, Oxford, **1938–41** ;; **E2:** first patient **Albert Alexander** (**February 1941**) recovered, then died when supplies ran out ;; **Spare:** **Nobel Prize 1945** shared by Fleming, Florey and Chain
+1900–present: war and government made penicillin a mass medicine :: **E1:** after **Pearl Harbor (December 1941)** the US government paid drug companies to mass-produce it ;; **E2:** **2.3 million** doses ready for **D-Day (June 1944)** ;; → war and government were essential
+1900–present: technology improved diagnosis :: **E1:** **X-rays** – Röntgen **1895** ;; **E2:** first **CT scan** – **Hounsfield 1971** ;; **Spare:** **DNA** (**1953**, Watson and Crick with **Franklin**'s images) → **Human Genome Project 2003**
+1900–present: technology transformed surgery :: **E1:** first UK **kidney transplant** – Edinburgh **1960** ;; **E2:** first UK **heart transplant** – Donald Ross **1968** ;; **Spare:** first **IVF** baby Louise Brown (**1978**); keyhole surgery from the **1980s**
+1900–present: the fight against lung cancer :: **E1:** **Doll and Hill (1950)** linked smoking to lung cancer → science found a lifestyle cause ;; **E2:** treatment – **surgery** (first lung removal for cancer **1933**, USA), **radiotherapy**, **chemotherapy**, **CT scans** ;; **Spare:** prevention – TV adverts banned **1965**, warnings **1971**, advertising ban **2003**, public smoking ban **July 2007**, plain packs **2016**
+Judgement: was chance the main reason penicillin was developed? :: **Chance** only started it (**1928**) ;; **It needed** science (**Florey and Chain**), war and **US money** (2.3 million doses by 1944) ;; → science and war together mattered most; chance was the trigger
+
+## 6 1900–present: why did government do more?
+1900–present: war revealed poor health :: **E1:** **Boer War** (1899–1902) – about **40%** of volunteers unfit ;; **E2:** **Beveridge Report (1942)** – 'five giants', over **600,000** copies ;; → war created pressure for reform
+1900–present: the Liberal reforms began state health care :: **E1:** **free school meals 1906**, medical inspections **1907**, pensions **1908** ;; **E2:** **National Insurance Act 1911** – sick pay, free GP; worker **4d**, employer **3d**, state **2d** ;; **Spare:** only covered workers, not wives or children → limits
+1900–present: the NHS was the biggest change :: **E1:** **5 July 1948**, **Aneurin Bevan** – free at the point of use ;; **E2:** won over consultants – 'I **stuffed their mouths with gold**' ;; **Spare:** **prescription charges** (1 shilling) from **1952** as costs ran over plan
+1900–present: government prevention campaigns :: **E1:** national **diphtheria** immunisation from **1940** ;; **E2:** **polio** vaccine **1956**; **MMR 1988** ;; **Spare:** **Great Smog, December 1952** (about **4,000** deaths) → **Clean Air Act 1956**
+1900–present: government tackled lifestyle disease :: **E1:** smoking – TV adverts banned **1965**; public smoking ban **2007** ;; **E2:** **Change4Life (2009)**; sugar tax **April 2018** ;; → prevention moved from dirt and germs to behaviour
+Judgement: was government the most important factor in 20th-century medicine? :: **Yes for access:** the NHS made care free and universal (**1948**) ;; **Counter:** **science** made the cures (penicillin, DNA) and **war** sped them up ;; → government most important for ordinary people
+
+## 7 Q3 (4 marks): similarities and differences
+Q3: Black Death and Great Plague – ideas about cause :: **Similar:** both blamed God and miasma ;; **1348:** punishment for sin; posies against bad air ;; **1665:** prayer and fasting; fires lit in streets to clean the air
+Q3: Black Death and Great Plague – government action :: **Different:** 1665 far more organised ;; **1349:** Edward III's letter ordering London cleaned ;; **1665:** houses shut for a month, searchers, plague pits, theatres closed
+Q3: medieval and Renaissance anatomy :: **Different:** observation replaced ancient books ;; **Medieval:** dissections done to prove Galen right ;; **Renaissance:** Vesalius (**1543**) corrected about **300** errors
+Q3: medieval and Renaissance treatment :: **Similar:** still based on the Four Humours ;; **Medieval:** bloodletting and purging ;; **Renaissance:** doctors still bled patients after Harvey (**1628**)
+Q3: hospitals in 1500 and 1900 :: **Different:** care became cure ;; **1500:** about **1,100** Church hospitals – rest, food, prayer ;; **1900:** Nightingale's trained nurses (**1860**) and aseptic surgery (**1886–90**)
+Q3: public health in 1848 and 1875 :: **Different:** voluntary became compulsory ;; **1848:** towns could choose to act ;; **1875:** councils had to provide clean water and sewers
+Q3: prevention in the 1800s and 1900s :: **Similar:** government-led vaccination ;; **1853:** smallpox vaccination compulsory ;; **1940:** national diphtheria campaign
+Q3: treatment in 1900 and today :: **Different:** magic bullets and antibiotics ;; **1909:** Salvarsan 606, first chemical cure ;; **1941–44:** penicillin mass-produced
+
+# The British sector of the Western Front 1914–18
+## 1 Battles and the trench system
+Western Front: Ypres :: **Facts:** First Battle Oct–Nov 1914; **Second Ypres** – first chlorine gas (**22 April 1915**); **Passchendaele** July–Nov **1917**, deep mud ;; **Medicine:** gas casualties; mud made stretcher-bearing extremely slow
+Western Front: Hill 60 :: **Facts:** tunnelling and mines exploded under German lines (**1915**), near Ypres ;; **Medicine:** tunnellers hurt by collapses and explosions
+Western Front: the Somme :: **Facts:** began **1 July 1916** – about **57,470** British casualties on day one (about **19,240** dead); about **420,000** by November ;; **Medicine:** overwhelmed the chain of evacuation; first tanks **15 September 1916**
+Western Front: Arras :: **Facts:** **April–May 1917**; New Zealand tunnellers linked old chalk quarries ;; **Medicine:** **underground hospital** in Wellington Quarry with **700 beds**, close to the front
+Western Front: Cambrai :: **Facts:** **20 November 1917** – first mass tank attack (about **476** tanks) ;; **Medicine:** first use of **stored blood** in a battle
+Western Front: the trench system :: **Facts:** front line, support, reserve, joined by **communication trenches**; zigzag; duckboards, sandbags, wire; no man's land ;; **Medicine:** cramped and wet → hard to move the wounded, disease spread easily
+
+## 2 Conditions, illnesses and injuries
+Western Front: trench foot :: **Facts:** feet swelled, could turn gangrenous; about **20,000** British cases by end of **1914** ;; **Prevention:** **whale oil**, **dry socks** changed daily, foot inspections by officers
+Western Front: trench fever :: **Facts:** flu-like fever spread by **lice**; cause identified **1918** ;; **Treatment:** delousing stations; about **12 weeks** to recover
+Western Front: shell shock :: **Facts:** about **80,000** British cases – nightmares, shaking, loss of speech ;; **Treatment:** often seen as cowardice; rest; hospitals such as **Craiglockhart** (officers)
+Western Front: gas attacks :: **Facts:** **chlorine (April 1915)**, **phosgene (December 1915)**, **mustard gas (July 1917)** – burned skin, blistered lungs ;; **Protection:** cotton pads soaked in urine → gas helmets → **small box respirator (1916)**
+Western Front: shrapnel and shell wounds :: **Facts:** shells caused nearly **60%** of wounds; fragments carried soil and cloth into the body ;; **Prevention:** **Brodie steel helmet** from **1915–16** cut head wounds
+Western Front: infection and gas gangrene :: **Facts:** bacteria from manure-rich soil got into wounds ;; **Treatment:** **debridement**, amputation, **Carrel–Dakin** method (**1915**)
+
+## 3 The chain of evacuation, the RAMC and the FANY
+Western Front: stretcher bearers :: carried the wounded from no man's land, often at night; in deep mud up to **6** men per stretcher
+Western Front: Regimental Aid Post (RAP) :: **close to the front line**; first aid from a **medical officer**; walking wounded sent on
+Western Front: Dressing Stations (ADS and MDS) :: run by the **RAMC** in ruined buildings or dugouts; wounds dressed, some urgent operations
+Western Front: Casualty Clearing Station (CCS) :: several miles behind the line, near railways or rivers; most operations, e.g. amputations; e.g. **Lijssenthoek** near Ypres
+Western Front: base hospitals :: on the French coast, e.g. **Étaples**; serious cases shipped back to **Britain**
+Western Front: transport and the FANY :: horse-drawn then **motor ambulances**, ambulance **trains**, **canal barges** ;; **FANY** (formed **1907**) drove ambulances for the British army from **January 1916**
+
+## 4 Medical developments on the Western Front
+Western Front: mobile X-ray units :: **Facts:** X-ray machines in hospitals and mobile units found bullets and shrapnel ;; **Limit:** slow (long exposures), couldn't detect cloth
+Western Front: the Thomas splint :: **Facts:** kept a broken femur still while moving the wounded; widely used from **1916–17** ;; **Impact:** femur-fracture deaths about **80% → 20%**
+Western Front: blood transfusions :: **Facts:** **sodium citrate** stopped clotting (**1915**) → blood could be stored ;; **Impact:** Captain **Oswald Robertson**'s **blood depot** before **Cambrai (1917)**
+Western Front: brain surgery :: **Facts:** **Harvey Cushing** used magnets to remove metal from the brain, with local anaesthetic ;; **Impact:** brain-surgery deaths cut to about **29%**
+Western Front: plastic surgery :: **Facts:** **Harold Gillies** pioneered skin grafts for facial wounds ;; **Impact:** **Queen's Hospital, Sidcup (1917)** – about **11,000** operations on over **5,000** men
+Western Front: limits of medicine :: infection still a killer – no antibiotics until penicillin (**1940s**) ;; developments came from necessity and the huge number of cases
+
+## 5 Sources: usefulness and follow-up
+Western Front sources: army or RAMC statistics :: **Useful:** official, large-scale numbers ;; **Limit:** may hide failures or cover one sector ;; **Follow-up:** **War Office** records or **RAMC war diaries** (National Archives)
+Western Front sources: hospital admission registers :: **Useful:** name, unit, injury, dates for each patient ;; **Limit:** one hospital or period ;; **Follow-up:** registers from a CCS or base hospital for the same battle
+Western Front sources: diaries and letters :: **Useful:** first-hand detail of conditions ;; **Limit:** one person's view; letters **censored** ;; **Follow-up:** other soldiers' diaries from the same unit
+Western Front sources: photographs :: **Useful:** the real setting, e.g. an ADS or CCS ;; **Limit:** posed or censored for propaganda ;; **Follow-up:** official war photographers' collections (**Imperial War Museum**)
+Western Front sources: official reports and memoirs :: **Useful:** expert view, e.g. surgeons ;; **Limit:** written later, may justify the author ;; **Follow-up:** medical journals of the time – *The Lancet*, *British Medical Journal*
+Western Front: Q2(b) follow-up structure :: **detail** you'd follow up → **question** you'd ask → **type of source** → **how it would help**
+
+# Elizabethan England 1558–88
+## 1 Elizabeth's problems in 1558
+Elizabeth 1558: legitimacy :: **E1:** Pope never accepted Henry VIII's **divorce** → Catholics saw her as **illegitimate** ;; **E2:** **Mary Queen of Scots**, great-granddaughter of **Henry VII**, had a rival Catholic claim ;; → religion and the succession dangerously linked
+Elizabeth 1558: gender and marriage :: **E1:** queen on **17 November 1558**, aged **25**, unmarried; many thought women could not rule ;; **E2:** Parliament petitioned her to marry and name an heir in **1563** and **1566**; she banned discussion ;; **Spare:** foreign husband = war; English husband = rivalry; childbirth risked her life
+Elizabeth 1558: money and military weakness :: **E1:** about **£300,000** of debt ;; **E2:** **Calais** lost to France, **January 1558** ;; → couldn't afford war, needed Parliament for taxes
+Elizabeth 1558: foreign threat :: **E1:** **Auld Alliance** – Mary Queen of Scots married French heir **Francis** (**1558**) ;; **E2:** Catholic **Spain** under **Philip II**, the strongest power in Europe ;; → threat of invasion from the north and Catholic crusade
+Elizabeth 1558: her strengths :: **E1:** **William Cecil** Secretary of State from **1558** (Lord **Burghley 1571**) ;; **E2:** Privy Council cut to about **19** (Mary I had around 50) ;; **Spare:** spoke **French, Italian, Latin, Greek**
+Judgement: what was Elizabeth's biggest problem in 1558? :: **Religion:** it linked her legitimacy to Mary Queen of Scots and to France and Spain ;; **Counter:** the **£300,000** debt limited everything she could do ;; → religion was the biggest
+Elizabeth: how she governed – the Court and the Privy Council :: **Court:** nobles and advisers around the queen – patronage and power; rivalry e.g. **Dudley** v **Cecil** ;; **Privy Council:** about **19** members chosen by her, advised and ran the country; **Cecil**, later **Walsingham** (**1573**)
+Elizabeth: how she governed – Parliament, Lord Lieutenants and JPs :: **Parliament:** Lords and Commons; met only when called, mainly for **taxes** and laws; pushed her on marriage (**1563**, **1566**) and religion (**Wentworth 1576**) ;; **Lord Lieutenants:** nobles per county, raised the **militia** ;; **JPs:** local gentry, law and order, enforced the **poor laws**
+
+## 2 The religious settlement and its challenges
+Elizabeth: the settlement was a 'middle way' :: **E1:** **Act of Supremacy 1559** – **Supreme Governor**, not 'Head' → calmed Catholics and critics of a woman leading ;; **E2:** **Act of Uniformity 1559** – **Book of Common Prayer**; fine **1 shilling a week** ;; **Spare:** **Royal Injunctions 1559** – clergy wore **vestments**; English Bible in every church
+Elizabeth: the settlement was largely successful by 1569 :: **E1:** only about **250** of around **9,000** parish clergy refused the oath ;; **E2:** low fines let Catholics quietly conform ;; **Spare:** no major religious rising until **1569**
+Elizabeth: strong opposition to the settlement :: **E1:** Uniformity passed the Lords by only **3 votes (21–18)** ;; **E2:** all but **one** of Mary I's bishops refused → new Protestant bishops ;; **Spare:** the Catholic north stayed loyal to the old faith
+Elizabeth: the Puritan challenge :: **E1:** **crucifix controversy (1559–60)** – bishops objected to the crucifix in her chapel ;; **E2:** **vestment controversy 1566** – Parker's *Book of Advertisements*; **37** London clergy lost posts ;; **Spare:** **Wentworth** sent to the Tower (**1576**); **Grindal** suspended (**1577**) over prophesyings
+
+## 3 Mary Queen of Scots
+Mary Queen of Scots: why she came to England :: **E1:** **Darnley** murdered (**February 1567**); married **Bothwell**, the suspected killer (**May 1567**) ;; **E2:** abdicated for **James VI** (**July 1567**); fled after **Langside** (**May 1568**) ;; → a Catholic claimant now inside England
+Mary Queen of Scots: Elizabeth's dilemma :: **E1:** **Casket Letters** inquiry (**1568–69**) found **nothing proven** ;; **E2:** kept her prisoner about **19 years** (1568–87) ;; **Spare:** executing an anointed queen set a dangerous precedent
+Mary Queen of Scots: a focus for plots :: **E1:** every major plot aimed to make her queen – **1569, 1571, 1583, 1586** ;; **E2:** **Babington** – her letter of **July 1586** approved the plan; **beer barrels**; decoded by **Phelippes** ;; **Spare:** executed **8 February 1587**, **Fotheringhay** → removed the Catholic alternative, provoked Spain
+
+## 4 Plots, revolt and the Catholic threat
+Elizabeth: religion caused rebellion :: **E1:** **Revolt of the Northern Earls (November 1569)** – Northumberland and Westmorland ;; **E2:** **Catholic Mass** in **Durham Cathedral** (14 November 1569) ;; **Spare:** ***Regnans in Excelsis*** (**February 1570**) excommunicated her → Catholics possible traitors
+Elizabeth: power and ambition caused rebellion :: **E1:** northern nobles had lost influence at court to men like Cecil ;; **E2:** plan: free Mary and **marry her to the Duke of Norfolk** ;; **Spare:** about **4,600** rebels v about **14,000** royal troops; about **450** executed
+Elizabeth: foreign support made plots dangerous :: **E1:** **Ridolfi Plot (1571)** – Spanish invasion from the Netherlands; **Norfolk executed 1572** ;; **E2:** **Throckmorton Plot (1583)** – French invasion under the **Duke of Guise**, Spanish-funded ;; **Spare:** Spanish ambassador **Mendoza** expelled (**January 1584**)
+Elizabeth: Walsingham's spies defeated the plots :: **E1:** **Walsingham** Secretary of State from **1573** – spies, codebreakers, agents ;; **E2:** uncovered **Throckmorton (1583)** and **Babington (1586)**; **14** Babington plotters executed
+Elizabeth: laws increased pressure on Catholics :: **E1:** recusancy fine raised to **£20 a month** (**1581**) ;; **E2:** **1585** Act – a Catholic priest in England = **treason** ;; **Spare:** **Bond of Association (1584)**, **Act for the Queen's Safety (1585)** → legal basis for Mary's execution
+Elizabeth: missionary priests were a threat :: **E1:** **Douai** seminary **1568** (**William Allen**) ;; **E2:** Jesuits arrived **1580**; **Campion** executed **December 1581** ;; **Spare:** first seminary priest executed – **Cuthbert Mayne** (**1577**)
+Judgement: how did Elizabeth defeat the Catholic threat? :: **Harsh:** about **180** Catholics executed, about **120** priests ;; **But:** most Catholics stayed loyal – **no mass rising after 1569** ;; → spies stopped the plots, loyalty limited the threat
+
+## 5 War with Spain and the Armada
+Elizabeth: the Netherlands caused war with Spain :: **E1:** **Alba** arrived **1567** with about **10,000** troops; 'Council of Blood' executed over **1,000** ;; **E2:** **Treaty of Nonsuch (August 1585)** – about **7,400** troops under **Leicester** ;; → Nonsuch made war official
+Elizabeth: trade and privateering caused war :: **E1:** **1568** – seized about **£85,000** of Genoese gold meant for Spain ;; **E2:** **Drake** (**1577–80**) brought back about **£400,000**; knighted on the *Golden Hind* (**April 1581**) ;; **Spare:** **San Juan de Ulúa (1568)** – Spain attacked **Hawkins and Drake**
+Elizabeth: religion caused war with Spain :: **E1:** Catholic Spain v Protestant England; Philip II backed **Ridolfi** and **Throckmorton** ;; **E2:** Mary's execution (**February 1587**) removed Philip's reason to wait ;; **Spare:** **Cadiz, April 1587** – about **30** ships destroyed → Armada delayed a year
+Armada: English tactics and ships :: **E1:** **8 fireships** at **Calais**, night of **28 July 1588** → crescent broken ;; **E2:** **Gravelines (29 July)** – close range, **race-built galleons**, long-range **culverins** ;; **Spare:** Spanish shot often badly cast
+Armada: Spanish mistakes :: **E1:** **Medina Sidonia** – little naval experience ;; **E2:** plan to meet **Parma**'s about **27,000** – no deep-water port, no quick communication ;; **Spare:** about **130 ships**, **30,000** men – too slow to catch English ships
+Armada: the weather :: **E1:** storms off **Scotland and Ireland** on the way home ;; **E2:** only about **65** of **130** ships returned ;; **Spare:** 'Protestant wind' boosted her image (**Tilbury**, **August 1588**)
+Judgement: why was the Spanish Armada defeated? :: **Root cause:** Spanish **planning** – the link with Parma could never work ;; **Then:** English fireships and Gravelines made the weather's damage possible ;; → Spanish mistakes most important
+
+## 6 Education and leisure
+Elizabeth: education expanded for the wealthy :: **E1:** new grammar schools, e.g. **Rugby (1567)** and **Harrow (1572)** – Latin and classics ;; **E2:** gentry sons went to **Oxford, Cambridge** or the **Inns of Court** ;; **Spare:** girls mostly taught at home; universities male only
+Elizabeth: education stayed limited for the poor :: **E1:** **petty schools** taught basic reading, often for a few years ;; **E2:** most poor children worked from a young age ;; → education depended on wealth and gender
+Elizabeth: the theatre became popular :: **E1:** **The Theatre**, Shoreditch (**1576**, James Burbage) – first purpose-built playhouse ;; **E2:** **The Rose** (**1587**), Bankside ;; **Spare:** **1572** Act – actors without a noble **patron** treated as vagabonds
+Elizabeth: other leisure :: **E1:** cruel sports – **bear-baiting**, cockfighting, popular with all classes ;; **E2:** rich hunted; poor played **football** ;; **Spare:** **Puritans** opposed theatres and Sunday sports
+
+## 7 Poverty and vagabondage
+Elizabeth: population growth and prices caused poverty :: **E1:** population about **3 million (1550s)** → **4 million (1600)** ;; **E2:** prices rose faster than wages → **real wages fell**; bad harvests **1586–87** ;; → working people slipped into poverty
+Elizabeth: changes in farming and trade caused poverty :: **E1:** **enclosure** for sheep needed fewer workers ;; **E2:** **cloth trade** with **Antwerp** collapsed (1560s–70s, Spanish wars) ;; **Spare:** dissolution (**1536–41**) removed monastery charity
+Elizabeth: government responses got tougher and kinder :: **E1:** **1572 Vagabonds Act** – whipped, **bored through the ear**; compulsory **poor rate** for the deserving poor ;; **E2:** **1576 Poor Relief Act** – **raw materials** for work; **houses of correction** ;; **Spare:** **Norwich** census of the poor (**1570**); London's **Bridewell**
+Judgement: why did attitudes to the poor change? :: **Fear of disorder** drove the change ;; **Town schemes** proved help worked (**Norwich 1570**) ;; → fear of rebellion the strongest reason
+
+## 8 Exploration and Roanoke
+Elizabeth: technology made voyages possible :: **E1:** larger, better-armed **galleons** ;; **E2:** improved **astrolabes**, **Mercator's map (1569)** ;; → longer voyages could be planned
+Elizabeth: trade and profit drove exploration :: **E1:** **Hawkins** began the English slave trade (**1562**) – England, West Africa, Americas ;; **E2:** Drake brought back about **£400,000** ;; **Spare:** only **1 of 5** ships (the *Golden Hind*) completed the voyage
+Elizabeth: national rivalry and pride drove exploration :: **E1:** **Virginia** named after the 'Virgin Queen' (**1584**) ;; **E2:** raids on Spanish treasure weakened England's rival
+Elizabeth: why Roanoke failed :: **E1:** **1585** – about **108** men under **Ralph Lane**, soldiers not farmers; **Wingina** killed **1586**; Drake took them home ;; **E2:** **1587** – about **117** settlers under **John White**; abandoned by **1590**, 'CROATOAN' carved on a post ;; **Spare:** ships kept home for the **Armada (1588)** → no supplies
+
+# Weimar and Nazi Germany 1918–39
+## 1 Why was Weimar weak 1918–23?
+Weimar: born in defeat :: **E1:** Kaiser abdicated **9 November 1918**; armistice **11 November** ;; **E2:** **'stab in the back'** myth – betrayed by the '**November criminals**' ;; → the republic blamed for defeat from day one
+Weimar: the Treaty of Versailles :: **E1:** signed **28 June 1919**, a '**Diktat**'; **Article 231** war guilt ;; **E2:** reparations **£6.6 billion** (**1921**); army **100,000**; Rhineland demilitarised ;; **Spare:** lost **13%** land, about **12%** population, **48%** iron, **16%** coal
+Weimar: the constitution :: **E1:** **proportional representation** – a seat per **60,000** votes → about **20** coalitions 1919–33 ;; **E2:** **Article 48** – President could rule by **emergency decree** ;; **Spare:** President elected every **7 years** – powerful, unchecked
+Weimar: threats from the left :: **E1:** **Spartacist Revolt (January 1919)**, Berlin ;; **E2:** crushed by the **Freikorps**; **Luxemburg** and **Liebknecht** killed ;; → the republic depended on its enemies
+Weimar: threats from the right :: **E1:** **Kapp Putsch (March 1920)** – about **5,000** Freikorps took Berlin; army refused to fire ;; **E2:** defeated only by a **general strike** ;; **Spare:** **354** murders by the right v **22** by the left (1919–22); **Erzberger 1921**, **Rathenau 1922**
+Weimar: hyperinflation :: **E1:** **Ruhr** occupied (**January 1923**); passive resistance → money printed ;; **E2:** loaf **250 marks (January 1923)** → **200,000 million marks (November 1923)**; **$1 = 4.2 trillion marks** ;; **Spare:** savers and pensioners ruined; debtors and **Hugo Stinnes** gained
+Judgement: was Versailles the main reason Weimar was weak 1919–23? :: **Yes:** reparations → Ruhr → hyperinflation, and the 'November criminals' label ;; **Counter:** the constitution and violence from both sides ;; → Versailles most important, because it caused the other crises
+
+## 2 How far did Weimar recover 1924–29?
+Weimar recovery: the economy :: **E1:** **Rentenmark (November 1923)**, **Reichsmark (1924)** → hyperinflation ended ;; **E2:** **Dawes Plan (1924)** – US loan **800 million marks**; reparations about **£50 million** a year for 5 years ;; **Spare:** by **1928** industrial production above **1913**
+Weimar recovery: international standing :: **E1:** **Locarno Pact (1925)** – western borders accepted ;; **E2:** **League of Nations** (**1926**), permanent Council member ;; **Spare:** **Kellogg–Briand (1928)**; Stresemann's **Nobel Peace Prize (1926)**
+Weimar recovery: living standards :: **E1:** over **2 million** new homes (**1924–31**) ;; **E2:** **unemployment insurance (1927)** for about **17 million** ;; **Spare:** women vote at **20**; about **10%** of the Reichstag women in **1919**
+Weimar recovery: culture flourished :: **E1:** **Bauhaus** (Gropius, **1919**) ;; **E2:** *Metropolis* (**1927**); **Otto Dix** ;; **Spare:** conservatives saw it as immoral → resentment
+Weimar recovery: extremists weakened :: **E1:** Nazis only **2.6%** (**12** seats), **May 1928** ;; **E2:** **Young Plan (1929)** – about **£2 billion** over **59 years**
+Weimar recovery: but it was fragile :: **E1:** built on **short-term US loans** ;; **E2:** farmers struggling from **1927**; unemployment over **1 million** ;; **Spare:** **Hindenburg** (elected **1925**) a monarchist; coalitions still fell
+Judgement: was 1924–29 a golden age for Weimar? :: **Yes:** stable currency, Dawes, Locarno, 2 million homes ;; **But:** dependent on American money ;; → a golden age that collapsed when US loans were recalled after **October 1929**
+
+## 3 Hitler's rise 1919–33
+Hitler's rise: early party growth :: **E1:** joined the **DAP**, **September 1919**; **25-Point Programme** (**February 1920**) ;; **E2:** leader **July 1921**; **SA** formed **1921** ;; → his speaking and organisation built the party
+Hitler's rise: the Munich Putsch :: **E1:** **8–9 November 1923**; **16** Nazis killed ;; **E2:** **5 years**, served **9 months**; national publicity; *Mein Kampf* ;; → decided to win power **legally**
+Hitler's rise: the 'lean years' 1924–28 :: **E1:** **Bamberg Conference (1926)** confirmed his control ;; **E2:** **SS** (**1925**), **Hitler Youth** (**1926**) ;; **Spare:** members about **27,000** (**1925**) → over **100,000** (**1928**)
+Hitler's rise: the Depression :: **E1:** unemployment about **6 million** by **1932** ;; **E2:** seats **12 → 107 → 230** (July 1932, **37.3%**) → largest party ;; **Spare:** **Brüning**'s decrees **5 (1930) → 44 → 66 (1932)** → democracy already failing
+Hitler's rise: propaganda and the SA :: **E1:** **Goebbels** – Hitler flew to over **20** cities in a week (1932) ;; **E2:** **SA** about **400,000** by **1932** → violence plus an image of order ;; **Spare:** presidential election **1932** – Hitler **36.8%**, Hindenburg **53%**
+Hitler's rise: fear of communism :: **E1:** **KPD** won **100** seats, **November 1932** ;; **E2:** industrialists petitioned Hindenburg (**November 1932**) ;; → elites and middle class turned to Hitler
+Hitler's rise: the backstairs intrigue :: **E1:** **November 1932** – Nazis lost **2 million votes**, **34 seats** → power slipping ;; **E2:** **Papen** persuaded **Hindenburg** – chancellor **30 January 1933**, only **3** Nazis of **12** ;; **Spare:** Papen: 'We've hired him'
+Judgement: why did Hitler become chancellor in January 1933? :: **Depression** made the Nazis the largest party ;; **But** votes were falling and the intrigue put him in power ;; → the Depression made it possible; the intrigue made it happen
+
+## 4 Creating the dictatorship 1933–34
+Nazi dictatorship: the Reichstag fire :: **E1:** **27 February 1933**; **van der Lubbe** blamed ;; **E2:** decree (**28 February**) suspended civil rights; about **4,000** communists arrested ;; **Spare:** March 1933 – **43.9%**, **288** seats, still no majority
+Nazi dictatorship: the Enabling Act :: **E1:** **23 March 1933**, **444–94**; only the **SPD** against ;; **E2:** laws without the Reichstag for **4 years** ;; → dictatorship made legal
+Nazi dictatorship: removing other power bases :: **E1:** trade unions banned **2 May 1933** → **German Labour Front** ;; **E2:** other parties banned **14 July 1933** ;; **Spare:** state parliaments abolished (**January 1934**)
+Nazi dictatorship: the Night of the Long Knives :: **E1:** **30 June 1934** – **Röhm**, SA leaders, **Schleicher**, **Strasser** (about **400** killed) ;; **E2:** SA about **3 million** → a threat to the army ;; **Spare:** Hindenburg died **2 August 1934** → **Führer**, army **oath**
+Judgement: what was the most important step to dictatorship? :: **Enabling Act** gave legal power ;; **Night of the Long Knives** won the army ;; → Enabling Act most important – it made everything else legal
+
+## 5 Control, propaganda and opposition 1933–39
+Nazi control: terror :: **E1:** **Dachau**, **March 1933**; about **162,734** in 'protective custody' by **1939** ;; **E2:** **SS** under **Himmler**, about **240,000** by **1939** ;; **Spare:** **Gestapo** relied on **informers** → people policed each other
+Nazi control: the legal system :: **E1:** **People's Court (1934)** for treason; loyal judges ;; **E2:** capital crimes **3 (1933) → 46 (1943)**
+Nazi control: propaganda :: **E1:** **Goebbels'** ministry (**March 1933**); about **70%** of homes with a radio by **1939** ;; **E2:** **1936 Olympics** – most medals (**33** gold) ;; **Spare:** *Triumph of the Will* (**1935**); **Nuremberg rallies**
+Nazi control: censorship :: **E1:** **book burning**, **10 May 1933** ;; **E2:** **Reich Chamber of Culture** (**September 1933**) controlled artists, writers, musicians
+Nazi control: Church opposition :: **E1:** **Concordat (July 1933)**, broken within months; *Mit brennender Sorge* (**1937**) ;; **E2:** **Confessing Church** (**1934**, **Niemöller**, **Bonhoeffer**); about **800** pastors arrested **1937** ;; **Spare:** **Reich Church** under **Ludwig Müller** (**1933**)
+Nazi control: youth opposition :: **E1:** **Edelweiss Pirates** fought Hitler Youth patrols ;; **E2:** **Swing Youth** listened to banned jazz
+Judgement: was terror more important than propaganda in controlling Germany? :: **Terror** stopped opposition ;; **Propaganda** won support ;; → terror was the foundation; opposition stayed small
+
+## 6 Life in Nazi Germany 1933–39
+Nazi Germany: women – policies :: **E1:** '**Kinder, Küche, Kirche**' ;; **E2:** marriage loans **1,000 marks** (**1933**), **25%** cancelled per child; **Mother's Cross (1938)** bronze 4–5, silver 6–7, gold 8+ ;; **Spare:** **Lebensborn (1935)**
+Nazi Germany: women – limits :: **E1:** births about **970,000 (1933) → 1.4 million (1939)**, partly Depression recovery ;; **E2:** rearmament after **1937** → **more women working by 1939** ;; → the economy forced a U-turn
+Nazi Germany: young people – control :: **E1:** Hitler Youth about **2.3 million (1933) → over 7 million (1939)** ;; **E2:** **97%** of teachers in the Nazi Teachers' League by **1937**; PE **15%** of the timetable ;; **Spare:** **Adolf Hitler Schools (1937)**; race studies
+Nazi Germany: young people – limits :: **E1:** Hitler Youth compulsory by law (**1936**, **1939**) → not all joined willingly ;; **E2:** **Edelweiss Pirates** and **Swing Youth**
+Nazi Germany: employment :: **E1:** unemployment about **6 million → 0.3 million (1939)** ;; **E2:** **Reich Labour Service** (compulsory **1935**); about **3,000 km** of autobahn by **1938** ;; **Spare:** 'invisible unemployment' – women and Jews left out; conscription **1935**
+Nazi Germany: living standards :: **E1:** hours about **43 → 49** a week; wages frozen; no unions ;; **E2:** **Volkswagen** – **336,000** saved **5 marks** a week, no one got a car ;; **Spare:** **Strength Through Joy** (holidays, cruises), **Beauty of Labour** (canteens, showers)
+Nazi Germany: persecution of Jews :: **E1:** boycott **1 April 1933**; civil service dismissals **7 April 1933** ;; **E2:** **Nuremberg Laws (15 September 1935)** – citizenship lost, mixed marriages banned ;; **Spare:** **Kristallnacht (9–10 November 1938)** – about **100** killed, **7,500** shops, **30,000** to camps, **1 billion marks** fine
+Nazi Germany: persecution of other minorities :: **E1:** **Sterilisation Law (July 1933)** – about **400,000** sterilised by **1945** ;; **E2:** **Roma** – **1938** decree 'Combating the Gypsy Plague' ;; **Spare:** Jews about **500,000**, under **1%** of the population → scapegoats
+Judgement: why did persecution increase 1933–39? :: step by step: **1933** boycott → **1935** laws → **1938** violence ;; once Hitler was secure (and the **1936** Olympics over) he hid his aims less ;; → persecution radicalised as Nazi power grew

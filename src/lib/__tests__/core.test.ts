@@ -231,7 +231,9 @@ describe('Quick Learn topic sets', async () => {
       expect(new Set(sets.map((s) => s.id)).size, d.key).toBe(sets.length);
       expect(new Set(sets.map((s) => s.title)).size, `${d.key} titles`).toBe(sets.length);
       for (const s of sets) {
-        expect(s.terms.length, `${d.key}: ${s.title}`).toBeGreaterThanOrEqual(6);
+        // decks with whole-topic sets (@combined) keep small subsection sets
+        if (!d.combined) expect(s.terms.length, `${d.key}: ${s.title}`).toBeGreaterThanOrEqual(6);
+        expect(s.terms.length, `${d.key}: ${s.title}`).toBeGreaterThan(0);
         for (const t of s.terms) {
           expect(t.term, s.title).not.toMatch(/\{\{|<\/?b>|<br>|&quot;|&amp;/);
           expect(t.definition, s.title).not.toMatch(/\{\{|<\/?b>|<br>|&quot;|&amp;/);

@@ -91,7 +91,7 @@ export async function loadStarterDecks(includeRemoved = false): Promise<StarterD
     if (r) deck.retired = parseStarter(key, r).notes;
     out.push(deck);
   }
-  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'elizatop50', 'dt', 'computerscience', 'cs82', 'igcsecs82', 'englishlit', 'macbeth20', 'omam20', 'german', 'german6', 'geography'];
+  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'historyrows', 'elizatop50', 'dt', 'computerscience', 'cs82', 'igcsecs82', 'englishlit', 'macbeth20', 'omam20', 'german', 'german6', 'geography'];
   return out.filter((d) => includeRemoved || d.notes.length > 0).sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key));
 }
 
@@ -193,7 +193,7 @@ export const starterLabel = (d: Pick<StarterDeck, 'name'>) => d.name.split('::')
  * Flashcards and Quick Learn automatically, once, and later changes to them (cards added,
  * improved or removed) are applied automatically too. If removed, they stay removed.
  */
-const AUTO_INSTALL = ['cs82', 'igcsecs82', 'historyessay', 'macbeth20', 'omam20'];
+const AUTO_INSTALL = ['cs82', 'igcsecs82', 'historyessay', 'historyrows', 'macbeth20', 'omam20'];
 
 /**
  * Decks the student already has that get new cards (and new Quick Learn terms) automatically.
@@ -480,26 +480,31 @@ export function buildSets(deck: StarterDeck): StarterSetData[] {
     }
     groups[i].notes.push(n);
   }
-  // join runs of tiny groups with the following group (or the previous one at the end)
+  // join runs of tiny groups with the following group (or the previous one at the end).
+  // Decks with whole-topic sets (@combined) keep one set per subsection, however small:
+  // the topic's own set already covers it, and merging could join two different topics.
   const merged: typeof groups = [];
-  let carry: (typeof groups)[number] | null = null;
-  for (const g of groups) {
-    if (carry) {
-      g.title = `${carry.title} + ${g.title}`;
-      g.topics = [...carry.topics, ...g.topics];
-      g.notes = [...carry.notes, ...g.notes];
-      carry = null;
+  if (deck.combined) merged.push(...groups);
+  else {
+    let carry: (typeof groups)[number] | null = null;
+    for (const g of groups) {
+      if (carry) {
+        g.title = `${carry.title} + ${g.title}`;
+        g.topics = [...carry.topics, ...g.topics];
+        g.notes = [...carry.notes, ...g.notes];
+        carry = null;
+      }
+      if (g.notes.length < MIN_SET) carry = g;
+      else merged.push(g);
     }
-    if (g.notes.length < MIN_SET) carry = g;
-    else merged.push(g);
-  }
-  if (carry) {
-    if (merged.length) {
-      const last = merged[merged.length - 1];
-      last.title = `${last.title} + ${carry.title}`;
-      last.topics = [...last.topics, ...carry.topics];
-      last.notes = [...last.notes, ...carry.notes];
-    } else merged.push(carry);
+    if (carry) {
+      if (merged.length) {
+        const last = merged[merged.length - 1];
+        last.title = `${last.title} + ${carry.title}`;
+        last.topics = [...last.topics, ...carry.topics];
+        last.notes = [...last.notes, ...carry.notes];
+      } else merged.push(carry);
+    }
   }
   const sets = merged.map((g) => ({
     id: `starter-set:${deck.key}:${hash(g.topics[0])}`,
