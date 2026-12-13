@@ -100,7 +100,7 @@ export async function loadStarterDecks(includeRemoved = false): Promise<StarterD
     if (r) deck.retired = parseStarter(key, r).notes;
     out.push(deck);
   }
-  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'historyrows', 'elizatop50', 'dt', 'cie0478', 'cs82', 'igcsecs82', 'englishlit', 'macbeth20', 'omam20', 'omamcontext', 'german', 'german6', 'geography'];
+  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'historyrows', 'elizatop50', 'dt', 'cie0478', 'cs82', 'igcsecs82', 'englishlit', 'macbeth20', 'omam20', 'german', 'german6', 'geography'];
   return out.filter((d) => includeRemoved || d.notes.length > 0).sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key));
 }
 
@@ -202,7 +202,7 @@ export const starterLabel = (d: Pick<StarterDeck, 'name'>) => d.name.split('::')
  * Flashcards and Quick Learn automatically, once, and later changes to them (cards added,
  * improved or removed) are applied automatically too. If removed, they stay removed.
  */
-const AUTO_INSTALL = ['cs82', 'igcsecs82', 'cie0478', 'historyessay', 'historyrows', 'macbeth20', 'omam20', 'omamcontext'];
+const AUTO_INSTALL = ['cs82', 'igcsecs82', 'cie0478', 'historyessay', 'historyrows', 'macbeth20', 'omam20'];
 
 /**
  * Decks the student already has that get new cards (and new Quick Learn terms) automatically.
@@ -229,6 +229,7 @@ export function autoInstallStarter(decks?: StarterDeck[]): Promise<number> {
  */
 const REMOVED_DECKS: { key: string; name: string }[] = [
   { key: 'computerscience', name: 'Computer Science' }, // Edexcel 4CP0 – the student sits Cambridge 0478
+  { key: 'omamcontext', name: 'English Lit' }, // added then undone at the student's request
 ];
 
 export function removeStarterDeck(key: string, name: string): number {

@@ -36,4 +36,16 @@ describe('removing the Edexcel Computer Science deck', () => {
     expect(paths).toContain('Computer Science::2 Programming::2.2 Constructs and Python syntax');
     expect(await autoInstallStarter([cie])).toBe(0);
   });
+
+  it('removes the undone OMAM essay context deck and its English Lit folder', async () => {
+    await clearAll();
+    put([...BUILTIN_NOTETYPES, DEFAULT_PRESET, DEFAULT_SETTINGS], { keepUpdatedAt: true });
+    const ctx = parseStarter('omamcontext', ['@deck English Lit::OMAM essay context', '# Loneliness essay', ...Array.from({ length: 6 }, (_, i) => `Point ${i} :: context ${i}`)].join('\n'));
+    installStarter(ctx);
+    installSets(ctx);
+    await autoInstallStarter([cie]);
+    expect(all('note').filter((n) => n.guid?.startsWith('starter:omamcontext:'))).toHaveLength(0);
+    expect(all('set').filter((s) => s.id.startsWith('starter-set:omamcontext:'))).toHaveLength(0);
+    expect(all('deck').some((d) => d.name === 'English Lit')).toBe(false);
+  });
 });
