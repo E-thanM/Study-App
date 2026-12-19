@@ -145,6 +145,7 @@ export function FlashcardsMode() {
           <Seg value={front} onChange={setFront} options={[{ value: 'term', label: 'Term first' }, { value: 'definition', label: 'Definition first' }]} />
           <button className={`btn sm ${order ? 'primary' : ''}`} onClick={() => { setOrder(order ? null : shuffle(set.terms.map((t) => t.id))); setIdx(0); setFlipped(false); }}><Icon name="shuffle" /> Shuffle</button>
           <button className={`btn sm ${starredOnly ? 'primary' : ''}`} onClick={() => { setStarredOnly(!starredOnly); setIdx(0); setFlipped(false); }} disabled={!starredOnly && !set.terms.some((t) => t.starred)}><Icon name="star" /> Starred</button>
+          <button className="btn sm" onClick={() => restartWith(null)} disabled={idx === 0 && !round && !known.size && !learning.size} title="Back to card 1 and clear this round's Know / Still learning"><Icon name="sync" /> Start over</button>
         </div>
         <label className="check small"><input type="checkbox" checked={track} onChange={(e) => setTrack(e.target.checked)} /> <span className="hide-sm">Track progress</span><span className="show-sm">Track</span></label>
       </div>
