@@ -202,7 +202,7 @@ export const starterLabel = (d: Pick<StarterDeck, 'name'>) => d.name.split('::')
  * Flashcards and Quick Learn automatically, once, and later changes to them (cards added,
  * improved or removed) are applied automatically too. If removed, they stay removed.
  */
-const AUTO_INSTALL = ['cs82', 'igcsecs82', 'cie0478', 'historyessay', 'historyrows', 'historydates', 'macbeth20', 'omam20', 'omampack', 'germanvocab'];
+const AUTO_INSTALL = ['cs82', 'igcsecs82', 'cie0478', 'historyessay', 'historyrows', 'historydates', 'macbeth20', 'omam20', 'omampack', 'germanvocab', 'dt'];
 
 /**
  * Decks the student already has that get new cards (and new Quick Learn terms) automatically.
