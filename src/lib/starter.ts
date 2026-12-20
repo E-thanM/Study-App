@@ -42,7 +42,7 @@ export const STARTER_PRESET_ID = 'preset-gcse-starter';
  * decks get it: elsewhere "*" means multiplication (Computer Science) or is part of a card
  * front, where changing the text would change the card's identity.
  */
-const ITALIC_DECKS = ['historyrows', 'omampack'];
+const ITALIC_DECKS = ['historyrows', 'omampack', 'poetry'];
 
 function fmt(s: string, italics = false): string {
   const esc = escapeHtml(s.trim());
@@ -100,7 +100,7 @@ export async function loadStarterDecks(includeRemoved = false): Promise<StarterD
     if (r) deck.retired = parseStarter(key, r).notes;
     out.push(deck);
   }
-  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'historyrows', 'historydates', 'elizatop50', 'dt', 'cie0478', 'cs82', 'igcsecs82', 'englishlit', 'macbeth20', 'omam20', 'omampack', 'german', 'germanvocab', 'german6', 'geography'];
+  const order = ['biology', 'chemistry', 'physics', 'history', 'historyessay', 'historyrows', 'historydates', 'elizatop50', 'dt', 'cie0478', 'cs82', 'igcsecs82', 'englishlit', 'macbeth20', 'omam20', 'omampack', 'poetry', 'german', 'germanvocab', 'german6', 'geography'];
   return out.filter((d) => includeRemoved || d.notes.length > 0).sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key));
 }
 
