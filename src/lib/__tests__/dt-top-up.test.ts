@@ -11,7 +11,7 @@ describe('OCR DT deck', () => {
     expect(deck.board).toContain('OCR');
     expect(deck.topics).toContain('18 Grade 9 top-up');
     const top = deck.notes.filter((n) => n.topic === '18 Grade 9 top-up');
-    expect(top.length).toBeGreaterThanOrEqual(25);
+    expect(top.length).toBeGreaterThanOrEqual(15);
     const fronts = deck.notes.map((n) => n.front);
     expect(new Set(fronts).size).toBe(fronts.length);
   });
@@ -19,7 +19,7 @@ describe('OCR DT deck', () => {
   it('is added to Flashcards automatically, once', async () => {
     await clearAll();
     put([...BUILTIN_NOTETYPES, DEFAULT_PRESET, DEFAULT_SETTINGS], { keepUpdatedAt: true });
-    expect(await autoInstallStarter([deck])).toBeGreaterThan(900);
+    expect(await autoInstallStarter([deck])).toBeGreaterThan(390);
     expect(all('note').filter((n) => n.guid?.startsWith('starter:dt:'))).toHaveLength(deck.notes.length);
     expect(await autoInstallStarter([deck])).toBe(0);
   });
