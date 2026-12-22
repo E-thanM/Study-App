@@ -944,3 +944,42 @@ Why is Dolly genetically identical to the udder-cell donor and not the egg donor
 Why was an electric shock used in cloning Dolly? :: To stimulate the egg cell (with its new nucleus) to divide and form an embryo
 Give concerns about cloning animals. :: Low success rate; cloned animals may have health problems and shorter lives; ethical concerns; reduced genetic variation
 What are the advantages of cloned transgenic animals? :: Large numbers of identical animals that all make a useful human protein (e.g. in milk) can be produced quickly
+
+# Knowledge fixes
+## June 2024 Paper 1
+What is nitrate needed for in plants? :: Making **amino acids**, which are built into **proteins** ;; Proteins are needed for new cells, so for **growth**
+What are the symptoms of nitrate deficiency in a plant? :: **Stunted growth** and **yellowing of the older leaves**
+What is magnesium needed for in plants? :: Making **chlorophyll**
+What are the symptoms of magnesium deficiency in a plant? :: **Yellow leaves** (chlorosis), especially between the veins
+Explain why a plant with no magnesium grows less. :: No magnesium → less **chlorophyll** → less light absorbed → **less photosynthesis** → less glucose for respiration and growth
+C: Nitrate → {{c1::amino acids}} → {{c2::proteins}} → new cells → growth
+C: Magnesium → {{c1::chlorophyll}} → light absorbed → {{c2::photosynthesis}} → glucose → growth
+Which sugar does Lactobacillus respire when making yoghurt? :: **Lactose** (the sugar in milk) – not glucose
+Give the stages of making yoghurt. :: Milk **pasteurised** (heated to kill bacteria) → cooled → **Lactobacillus** added → incubated → bacteria respire **lactose anaerobically** → **lactic acid** → pH falls, milk proteins clot and thicken
+How many gametes does asexual reproduction involve? :: **None** – asexual reproduction has **no gametes** and **no fertilisation**
+Give three differences between asexual and sexual reproduction. :: Asexual: **no gametes / no fertilisation**, **mitosis only**, offspring **genetically identical** to the parent ;; Sexual: **two gametes fuse**, uses **meiosis**, offspring show **genetic variation**
+What is the difference between quantitative and qualitative results? :: Quantitative = **numerical** (e.g. number of leaves) ;; Qualitative = **descriptive, not numerical** (e.g. leaf colour or size: large, medium, small)
+Explain the greenhouse effect (2 marks). :: The Earth emits **infrared** radiation; greenhouse gases **absorb** the infrared and re-emit it, so heat is **trapped** and the Earth's temperature rises
+What must you always include when describing a greenhouse-gas graph? :: The **overall/total trend** first, then each source with data and its **unit** (e.g. **million** tonnes)
+Explain why fewer bubbles are released as a lamp is moved further from pondweed. :: Light intensity decreases → **light is the limiting factor** → **rate of photosynthesis decreases** → less **oxygen** released ;; (Say photosynthesis, never respiration – and don't reverse the trend at the end)
+Name a variable to control in a plant mineral-ion experiment (not one given in the question). :: Volume of solution, temperature, light intensity, or size/age of the plants
+Give evaluation points to add to any "comment on / discuss" data question. :: **Sample size** small or very uneven; **no repeats**; **other variables** not controlled or recorded (age, health, temperature); differences are **small** so may not be significant; results are **qualitative/subjective**
+Give two evaluation points for altitude vs haemoglobin data with sample sizes of about 18,000 and 2,000. :: Sample sizes are very **uneven**, so the comparison is less reliable; **no data on age, health or smoking**, which also affect haemoglobin ;; Also: the differences are small (148 → 152 g), so may not be significant
+What does a 6-mark "comment on the results" answer need? :: **Data** quoted from the table + the **biological reason** for each result + **one evaluation point**
+
+## June 2023 Paper 1
+Do bacteria have mitochondria? :: **No** – bacteria have a cell wall, cell membrane, cytoplasm, plasmids and a circular chromosome, but **no mitochondria** and no nucleus
+Give two structural differences between bacteria and viruses. :: Bacteria have a **cell wall, cell membrane and cytoplasm** (they are cells); viruses are **not cells** – just a **protein coat** around DNA or RNA
+What happens to a red blood cell in concentrated salt solution? :: Water leaves by **osmosis** (from high water potential inside to low outside), so the cell **shrinks / crenates** ;; Never "flaccid" or "plasmolysed" – those are for plant cells
+What happens to a plant cell in concentrated salt solution? :: It loses water by osmosis, becomes **flaccid**, and the membrane pulls away from the cell wall (**plasmolysis**)
+What is the name of the reflex when you pull your hand away from a hot object? :: The **withdrawal reflex**
+A neurone is 1.10 m long and the impulse travels at 120 m/s. Give the time in standard form. :: 1.10 ÷ 120 = **9.17 × 10⁻³ s** ;; (Always check if the question says "standard form")
+Where in a reflex arc can painkillers act? :: At the **synapses** – they can stop neurotransmitter being released or stop it binding to receptors, so no impulse passes on
+Name two components of blood other than red and white blood cells. :: **Plasma** and **platelets** ;; (Urea is carried in plasma – it is not a component of blood)
+Describe the four stages of phagocytosis. :: 1. Phagocyte moves towards the bacterium ;; 2. It **engulfs** the bacterium ;; 3. The bacterium is enclosed in a **vacuole** inside the phagocyte ;; 4. **Enzymes digest** (destroy) the bacterium
+Which white blood cell engulfs pathogens, and which makes antibodies? :: **Phagocytes** engulf (phagocytosis); **lymphocytes** make **antibodies**
+Explain why enzyme activity falls above the optimum temperature (key phrase). :: The enzyme **denatures** – the **active site changes shape**, so the substrate no longer fits
+What is the function of a water bath in a respiration experiment? :: To keep the **temperature constant** (at the chosen value)
+Why is glucose solution boiled before adding yeast for anaerobic respiration? :: To **remove dissolved oxygen** (the oil layer then stops oxygen getting back in)
+Explain why insulin is injected rather than taken by mouth. :: Insulin is a **protein**, so it would be **digested by protease** in the stomach/small intestine before it could be absorbed
+Why must people with diabetes monitor how much they exercise? :: Exercise uses up glucose, so their **blood glucose could fall too low** (hypoglycaemia)
