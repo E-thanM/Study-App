@@ -974,7 +974,7 @@ What happens to a red blood cell in concentrated salt solution? :: Water leaves 
 What happens to a plant cell in concentrated salt solution? :: It loses water by osmosis, becomes **flaccid**, and the membrane pulls away from the cell wall (**plasmolysis**)
 What is the name of the reflex when you pull your hand away from a hot object? :: The **withdrawal reflex**
 A neurone is 1.10 m long and the impulse travels at 120 m/s. Give the time in standard form. :: 1.10 ÷ 120 = **9.17 × 10⁻³ s** ;; (Always check if the question says "standard form")
-Where in a reflex arc can painkillers act? :: At the **synapses** – they can stop neurotransmitter being released or stop it binding to receptors, so no impulse passes on
+Where in the nervous system can painkillers stop pain impulses? :: At the **synapses** – they can stop neurotransmitter being released or stop it binding to receptors, so no impulse passes on
 Name two components of blood other than red and white blood cells. :: **Plasma** and **platelets** ;; (Urea is carried in plasma – it is not a component of blood)
 Describe the four stages of phagocytosis. :: 1. Phagocyte moves towards the bacterium ;; 2. It **engulfs** the bacterium ;; 3. The bacterium is enclosed in a **vacuole** inside the phagocyte ;; 4. **Enzymes digest** (destroy) the bacterium
 Which white blood cell engulfs pathogens, and which makes antibodies? :: **Phagocytes** engulf (phagocytosis); **lymphocytes** make **antibodies**
