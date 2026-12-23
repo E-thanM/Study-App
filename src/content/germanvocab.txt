@@ -1,7 +1,9 @@
 @deck German::German necessary vocab
-@board Kapitel 1–8 Wörter pages – one section per double page of the textbook vocabulary lists. **Bold** words appear in Higher exams only.
+@combined
+@board Kapitel 1–8 Wörter pages – one section per Kapitel, split into its lessons as in the textbook vocabulary lists. **Bold** words appear in Higher exams only.
 
 # Kapitel 1: Schule (pages 28–29)
+## 1 Meine Schule, deine Schule (pages 6–7)
 der **Austausch** :: exchange
 die Gesamtschule :: comprehensive school
 die **Grundschule** :: primary school
@@ -11,6 +13,7 @@ das **Abitur** :: A-level equivalent
 das **Gymnasium** :: grammar school
 die Hausaufgaben :: homework
 sitzenbleiben :: to repeat a school year
+## 2 Welche Fächer hast du dieses Jahr? (pages 8–9)
 Was hast du (am Montag) in der (ersten/zweiten/dritten) Stunde? :: What do you have on (Monday) in the (first/second/third) lesson?
 Am (Montag) in der (ersten) Stunde habe ich ... :: On (Monday) my (first) lesson is ...
 Biologie :: biology
@@ -70,6 +73,7 @@ wichtig :: important
 ... weil ich Sprachen liebe. :: ... because I love languages.
 In der Pause spreche ich mit meinen Freunden/Freundinnen. :: At break I talk to my friends.
 In der Pause esse ich ... / trinke ich ... / spiele ich ... :: At break I eat ... / I drink ... / I play ...
+## 3 Was trägst du in der Schule? (pages 10–11)
 Was trägst du in der Schule? :: What do you wear to school?
 Ich trage ... :: I wear ...
 einen Pullover :: a sweater
@@ -107,6 +111,7 @@ Sie sind (in einem Park) (draußen) und sie (sprechen miteinander). :: They are 
 vorne :: at the front
 im Hintergrund :: in the background
 Der Vorteil/Nachteil ist ... :: The advantage/disadvantage is ...
+## 4 Sind Schulregeln wirklich nötig? (pages 12–13)
 Man muss ... :: You have to / must ...
 Man soll ... :: You should / ought to ...
 Man darf ... :: You are allowed to ...
@@ -140,6 +145,7 @@ falsch :: wrong
 richtig :: right
 ... weil ich nicht genug Freizeit habe. :: ... because I don't have enough free time.
 ... weil es in der Kantine nicht genug Platz gibt. :: ... because there isn't enough room in the canteen.
+## 5 Schultage: die beste Zeit deines Lebens? (pages 14–15)
 ich habe gegessen :: I ate (haben)
 ich habe gespielt :: I played (haben)
 ich habe gemacht :: I did (haben)
@@ -156,6 +162,7 @@ ich bin geblieben :: I stayed (sein)
 Ich war / Wir waren :: I was / We were
 Ich hatte / Wir hatten :: I had / We had
 Es gab :: There was / There were
+## 6 Austausch geht auch online! (pages 16–17)
 Was machst du normalerweise in der (Mittags)pause? :: What do you normally do in your (lunch) break?
 In der (Mittags)pause ... :: In my (lunch) break I (normally) ...
 ... esse ich (normalerweise) meinen Imbiss / in der Kantine. :: ... I eat my snack / in the canteen.
@@ -177,6 +184,7 @@ Letztes Jahr hatten wir ... :: Last year we had ...
 Es war ..., weil ... :: It was ... because ...
 
 # Kapitel 2: Freizeit und Medien (pages 52–53)
+## 1 Kennst du diese Musiker? (pages 30–31)
 Wie findest du (Rockmusik)? :: What do you think of (rock music)?
 Magst du die Musik von (Helene Fischer)? :: Do you like (Helene Fischer's) music?
 Was ist deine Lieblingsmusik? :: What is your favourite music?
@@ -203,6 +211,7 @@ laut :: loud
 modern :: modern
 schnell :: fast, quick
 spannend :: exciting, thrilling, tense
+## 2 Was machst du gern in deiner Freizeit? (pages 32–33)
 Was machst du gern in deiner Freizeit? :: What do you like to do / doing in your free time?
 Mein Lieblingshobby ist ... :: My favourite hobby is ...
 Meine Lieblingsfreizeitaktivität ist ... :: My favourite free-time activity is ...
@@ -234,6 +243,7 @@ manchmal :: sometimes
 oft :: often
 selten :: rarely
 am Wochenende :: at the weekend
+## 3 Was machst du online? (pages 34–35)
 Welche **Geräte** benutzt du? :: Which appliances / pieces of equipment do you use?
 Ich habe ... / Wir haben ... :: I have ... / We have ...
 Ich benutze ... / Wir benutzen ... :: I use ... / We use ...
@@ -268,6 +278,7 @@ Man kann Filme und Musik herunterladen. :: You can download films and music.
 Man kann Informationen schnell finden. :: You can find information quickly.
 Man kann mit Freunden in Kontakt bleiben. :: You can keep in touch with friends.
 Man kann Probleme mit Mobbing bekommen. :: You can have problems with bullying.
+## 4 Das Leben als Star (pages 36–37)
 Wer ist deine Lieblingspersönlichkeit? :: Who is your favourite personality?
 Was ist er/sie von Beruf? :: What does he/she do (as a job)?
 Er/Sie ist Fußballprofi/Tennisspieler(in). :: He/She is a footballer / tennis player.
@@ -285,6 +296,7 @@ er/sie muss immer fit sein. :: he/she always has to stay fit.
 er/sie muss immer gut aussehen. :: he/she always has to look good.
 er/sie hat kein Privatleben. :: he/she doesn't have any private life.
 Möchtest du berühmt sein? :: Would you like to be famous?
+## 5 Wie war der Film? (pages 38–39)
 Das war ... :: It was ...
 ein Film :: a film
 ein Krimi :: a detective story, thriller
@@ -316,6 +328,7 @@ super :: super
 toll :: great, terrific
 traurig :: sad
 Heute Abend sehe ich vielleicht ... :: Tonight, perhaps I'll watch ...
+## 6 Hast du Pläne? (pages 40–41)
 Was wirst du am Wochenende machen? :: What will you do at the weekend?
 Ich werde ... :: I will ...
 später :: later
@@ -348,6 +361,7 @@ zuerst :: firstly, first of all
 schließlich :: finally
 
 # Kapitel 3: Feste, Familie und Vorbilder (pages 78–79)
+## 1 Feste in der deutschsprachigen Welt (pages 56–57)
 Ich finde den Markt ... :: I find/think the market ...
 Meiner Meinung nach ist das Fest ... :: In my opinion, the festival/celebration is ...
 schön :: lovely, beautiful
@@ -363,6 +377,7 @@ das Blumenfest :: the flower festival
 ... interessiert mich (nicht), ... :: ... interests / doesn't interest me ...
 ... weil er/es ... ist. :: ... because it is ...
 ... weil es eine Menge Leute gibt. :: ... because there are a lot of people.
+## 2 Wie ist deine Familie? (pages 58–59)
 Beschreib (mir) deine Familie! :: Describe your family (to me)!
 In meiner Familie gibt es meinen (Bruder) / meine (Schwester) / meine (Eltern). :: In my family there are my (brother/sister/parents).
 Das ist mein (Bruder) / meine (Schwester) / mein (Kätzchen). :: That is my (brother/sister/kitten).
@@ -388,6 +403,7 @@ freundlich :: friendly
 glücklich :: happy
 **großzügig** :: generous
 Er/Sie trägt (k)eine **Brille**. :: He/She (doesn't) wear(s) glasses.
+## 3 Deine Beziehungen (pages 60–61)
 Hast du eine gute Beziehung zu ...? :: Do you have a good relationship with ...?
 Kommst du gut mit ... aus? :: Do you get on well with ...?
 deinem (Vater) :: your (father)
@@ -409,6 +425,7 @@ streng :: strict
 süß :: sweet
 unabhängig :: independent
 **verantwortlich** :: responsible
+## 4 Wer ist dir wichtig? (pages 62–63)
 Wer ist dir wichtig? :: Who is important to you?
 Ich habe keine **Vorbilder**, da/weil ich sie nicht brauche. :: I have no role models, because I don't need them.
 Ich finde **Vorbilder** nützlich/wichtig/super, da/weil ... :: I find role models useful/important/great, because ...
@@ -427,6 +444,7 @@ Mein/Meine ... ist mein **Vorbild**, da/weil ... :: My ... is my role model, bec
 ... er/sie mich akzeptiert. :: ... he/she accepts me.
 ... er/sie mich unterstützt. :: ... he/she supports me.
 ... er/sie so viel gemacht hat. :: ... he/she has done so much.
+## 5 Wir haben gefeiert! (pages 64–65)
 Gestern ... :: Yesterday ...
 Letzte Woche ... :: Last week ...
 Neulich ... :: Recently, the other day ...
@@ -460,6 +478,7 @@ Spaß gehabt :: had fun
 mit dem Bus / mit dem Zug / zu Fuß :: by bus / by train / on foot
 ins Kino / nach Berlin :: to the cinema / to Berlin
 zum Fest / zur Party :: to a festival / to a party
+## 6 Partyzeit! (pages 66–67)
 der Anfang :: start, beginning
 der Film :: film
 der Geburtstag :: birthday
@@ -495,6 +514,7 @@ Ich mag (Silvester), weil ... :: I like (New Year's Eve) because ...
 Letztes Jahr haben wir (Diwali) gefeiert. :: Last year we celebrated (Diwali).
 
 # Kapitel 4: Gesundheit und Wohlbefinden (pages 102–103)
+## 1 Ich liebe Sport (pages 80–81)
 Ich treibe ... Sport. :: I do sport.
 Ich spiele ... (Fußball/Tennis/Basketball). :: I play ... (football/tennis/basketball).
 Ich mache ... (Fitnesstraining). :: I do ... (fitness training).
@@ -504,6 +524,7 @@ regelmäßig :: regularly
 Mein Lieblingssport ist ..., aber ich ... auch gern. :: My favourite sport is ..., but I also like ...
 Ich ... nicht gern, weil ... :: I don't like ..., because ...
 Im Sommer/Winter ... ich lieber / **am liebsten** ... :: In summer/winter I prefer / like ... the best.
+## 2 Willst du fit und gesund sein? (pages 82–83)
 Wie isst oder trinkst du gesund? :: How do you eat or drink healthily?
 Was machst du, um fit zu bleiben? :: What do you do to keep fit?
 Was hast du in letzter Zeit gemacht, um fit zu bleiben? :: What have you done recently to keep fit?
@@ -524,6 +545,7 @@ gut :: good
 ungesund :: unhealthy
 gefährlich :: dangerous
 entspannend :: relaxing
+## 3 Es geht mir nicht gut (pages 84–85)
 der Arm :: arm
 der **Bauch** :: stomach, belly
 der **Finger** :: finger
@@ -558,6 +580,7 @@ Vor zwei Tagen. / Vor einer Woche. :: Two days ago. / A week ago.
 Wie ist das passiert? :: How did it happen?
 **Beim** Laufen. :: While running.
 Ich bin schwimmen gegangen. :: I went swimming.
+## 4 Was möchte ich verbessern? (pages 86–87)
 **ändern** :: to change, alter
 **aufgeben** :: to give up
 (sich) **fühlen** :: to feel
@@ -584,6 +607,7 @@ das Handy :: mobile phone
 das Obst :: fruit
 das Problem :: problem
 das Stück :: piece
+## 5 Gute Tage, schlechte Tage (pages 88–89)
 das stört mich :: that bothers me
 das geht mir auf die Nerven :: that gets on my nerves
 Wenn ich ... **hätte**, ... **würde** ich ... :: If I had ..., I would ...
@@ -604,6 +628,7 @@ berühmt :: famous
 ... mehr Energie haben. :: ... have more energy.
 ... spazieren gehen. :: ... go for a walk, stroll.
 ... draußen Fußball spielen. :: ... play football outside.
+## 6 Das finde ich wichtig! (pages 90–91)
 Für mich ist/sind ... sehr wichtig / das **Wichtigste**. :: For me ... is/are very important / the most important.
 (die) Gesundheit :: health
 (die) Freizeit :: free time
@@ -629,6 +654,7 @@ das **Vorbild** :: role model
 das Lebensziel :: life goal
 
 # Kapitel 5: Wo ich wohne (pages 126–127)
+## 1 Wo spricht man Deutsch? (pages 104–105)
 die deutschsprachigen Länder :: the German-speaking countries
 Belgien :: Belgium
 Deutschland :: Germany
@@ -645,6 +671,7 @@ der **höchste** Punkt :: the highest point
 die Fläche :: surface area
 die **Hauptstadt** :: capital city
 das Land :: country, land, state
+## 2 Wo wohnst du? (pages 106–107)
 Ich wohne ... :: I live ...
 in einem Dorf :: in a village
 in einer Kleinstadt :: in a small town
@@ -692,6 +719,7 @@ sicher :: safe
 (k)ein Stadion :: no stadium / a stadium
 (k)ein Theater :: no theatre / a theatre
 viel Verkehr :: a lot of traffic
+## 3 Wie fährst du? (pages 108–109)
 fahren :: to go (by transport), drive
 fliegen :: to fly
 reisen :: to travel
@@ -719,6 +747,7 @@ zur Schule :: to school
 ... weil die Fahrt nur zehn Minuten dauert. :: ... because the journey only takes ten minutes.
 ... weil die Reise sehr lange dauert. :: ... because the journey takes a long time.
 ... weil es **am schnellsten** geht. :: ... because it is the quickest way.
+## 4 Wo gehst du gern einkaufen? (pages 110–111)
 die Bank :: bank
 das Käsegeschäft :: cheese shop
 das Kleidungsgeschäft :: clothes shop
@@ -747,6 +776,7 @@ Man kann **Produkte sofort** zurückschicken. :: You can return products immedia
 Man bekommt bessere Informationen / Rabatte / Preise. :: You get better information / discounts / prices.
 Die **Produkte** kommen direkt nach Hause. :: The products come direct / straight to your house.
 Die Preise sind **reduziert**. :: The prices are reduced.
+## 5 Mein idealer Wohnort (pages 112–113)
 Wo **würdest** du **am liebsten** wohnen? :: Where would you prefer to live?
 Wo **würdest** du gern leben? :: Where would you like to live?
 Wie **wäre** deine ideale Umgebung? :: What would your ideal area be like?
@@ -765,6 +795,7 @@ die Wohnung :: flat
 das Dorf :: village
 das Geschäft :: shop
 das Haus :: house
+## 6 Bei mir zu Hause (pages 114–115)
 Im Badezimmer dusche ich. :: In the bathroom I shower.
 Im Badezimmer wasche ich mir die Haare. :: In the bathroom I wash my hair.
 Im Büro / Im Arbeitszimmer arbeite ich. :: I work in the office/study.
@@ -786,6 +817,7 @@ das Fenster :: window
 das Gebäude :: building
 
 # Kapitel 6: Urlaub (pages 154–155)
+## 1 Im Urlaub und unterwegs (pages 132–133)
 die Reiseziele :: travel destinations
 alt :: old
 bekannt :: well-known, famous
@@ -805,6 +837,7 @@ der Freizeitpark :: theme park
 der Wald :: forest, wood
 die Burg :: castle
 das Schloss :: castle
+## 2 Wo fahren wir hin? (pages 134–135)
 Was denkst du? :: What do you think?
 Du hast gesagt, dass ... :: You said that ...
 Auf der einen Seite ... :: On the one hand ...
@@ -829,6 +862,7 @@ leckeres Essen **probieren** :: try delicious food
 in den Seen schwimmen :: swim in the lakes
 in den Bergen wandern :: hike in the mountains
 am Strand liegen :: lie on the beach
+## 3 Wo werden wir wohnen? (pages 136–137)
 die Ferienunterkunft :: holiday accommodation
 Auf dem ersten/zweiten Foto gibt es ... :: In the first/second photo there is ...
 Auf der linken/rechten Seite sehe ich ... :: On the left-hand/right-hand side I see ...
@@ -873,6 +907,7 @@ ein Restaurant :: a restaurant
 im Stadtzentrum sein :: to be in the town/city centre
 draußen sein :: to be outside
 nicht viel Geld ausgeben :: to not spend much money
+## 4 Mein schrecklicher Urlaub (pages 138–139)
 Was ist das Problem? :: What is the problem?
 Ich habe ... vergessen/verloren. :: I have forgotten/lost ...
 meinen **Schlüssel** :: my key
@@ -887,6 +922,7 @@ schmutzig :: dirty
 Die Mitarbeiter waren ... :: The employees were ...
 unhöflich :: impolite
 **unangenehm** :: unpleasant
+## 5 Wie waren die Schulferien? (pages 140–141)
 Wo hast du gewohnt? :: Where did you stay?
 Ich habe / Er hat / Sie hat / Wir haben ... gewohnt. :: I/He/She/We stayed ...
 mit der Familie :: with the family
@@ -912,6 +948,7 @@ Es gab Wind. :: There was wind.
 Es gab viel Sonne. :: There was a lot of sun.
 Es hat geregnet. :: It rained.
 Es hat geschneit. :: It snowed.
+## 6 Ich möchte um die Welt reisen! (pages 142–143)
 Was wirst du in den Ferien machen? :: What will you do in the holidays?
 Wie **wäre** dein Traumurlaub? :: What would your dream holiday be like?
 Wir werden ... :: We will ...
@@ -946,6 +983,7 @@ in der Sonne liegen :: lie in the sun
 **mich entspannen** :: relax
 
 # Kapitel 7: Eine bessere Welt (pages 178–179)
+## 1 Wir verbessern die Welt! (pages 156–157)
 Wir verbessern die Welt! :: We're improving the world!
 der Blog :: blog
 der **Flüchtling** :: refugee
@@ -987,6 +1025,7 @@ während :: during
 **wofür** :: for what
 **wogegen** :: against what
 xier :: they (gender-neutral pronoun)
+## 2 Was ist dir wichtig? (pages 158–159)
 Ich habe Angst vor dem **Klimawandel**. :: I'm afraid of climate change.
 Ich bin mit (meiner Gesundheit) **zufrieden**. :: I am happy/satisfied with (my health).
 Ich hoffe auf eine bessere Zukunft. :: I hope for a better future.
@@ -1006,6 +1045,7 @@ die Sorge :: worry
 das **Gute** :: the good thing
 das **Schlechte** :: the bad thing
 das **Wichtigste** :: the most important thing
+## 3 Unser armer Planet (pages 160–161)
 Meiner Meinung nach ist ... das **größte**/**wichtigste** Problem. :: In my opinion ... is the biggest / most important problem.
 **Laut** einer **Studie** sind ... die **größten**/**wichtigsten** Probleme. :: According to a study ... are the biggest / most important problems.
 der Plastikmüll :: plastic rubbish
@@ -1030,6 +1070,7 @@ Ich habe recycelte **Produkte** gekauft. :: I bought recycled products.
 Ich habe den Müll **getrennt**. :: I separated the rubbish.
 Ich habe Energie gespart. :: I saved energy.
 Ich bin öfter zu Fuß gegangen. :: I went on foot / walked more often.
+## 4 Jeder kann was tun! (pages 162–163)
 persönliche **Verantwortung** für die Umwelt :: personal responsibility for the environment
 Ich kaufe ... :: I buy ...
 grüne **Produkte** :: 'green' products
@@ -1062,6 +1103,7 @@ die Situation :: situation
 die **Veranstaltung** :: event
 das Geld :: money
 das Mitglied :: member
+## 5 Wir wollen eine bessere Welt! (pages 164–165)
 Was kann/muss/sollte man machen, um eine bessere Welt zu **schaffen**? :: What can/must/should be done to create a better world?
 der Naturschutz :: protection of nature
 der Welthunger :: world hunger
@@ -1080,6 +1122,7 @@ verbessern :: to improve
 arm :: poor
 **international** :: international
 weltweit :: worldwide
+## 6 Dialog ist wichtig! (pages 166–167)
 die Meinungsäußerung :: expressing opinions
 ... aber ich denke, dass ... :: ... but I think that ...
 Das glaube ich nicht. :: I do not think so.
@@ -1102,6 +1145,7 @@ jedoch :: however
 **unbedingt** :: absolutely
 
 # Kapitel 8: Die Zukunft (pages 202–203)
+## 1 Ich will helfen (pages 180–181)
 Ich habe **vor**, ... :: I intend ...
 Ich plane, ... :: I plan ...
 Ich hoffe, ... :: I hope ...
@@ -1115,6 +1159,7 @@ nach der Schule :: after school
 ... anderen Menschen zu helfen. :: ... to help other people.
 ... neue Leute kennenzulernen. :: ... to get to know new people.
 ... eine Ausbildung zu machen. :: ... to do some training / a course.
+## 2 Was wirst du nach deinen Prüfungen machen? (pages 182–183)
 Nach meinem **Schulabschluss** ... :: After my school-leaving qualification ...
 Nach meinem Abitur ... :: After my A levels ...
 ... möchte ich ... :: ... I would like ...
@@ -1149,6 +1194,7 @@ Ich werde nach ... fahren, ... :: I will travel to ...
 Ich werde auf eine neue Schule gehen, ... :: I will go to a new school ...
 ... weil ich **etwas Praktisches** machen möchte. :: ... because I would like to do something practical.
 ... weil ich neue Leute kennenlernen möchte. :: ... because I would like to get to know new people.
+## 3 Was ist dein Traumberuf? (pages 184–185)
 Möchtest du später (vielleicht) mit/als ... arbeiten? :: Later on would you (perhaps, maybe) like to work with/as ...?
 Möchtest du in (der) Zukunft (Kinder **unterrichten**)? :: In (the) future would you like to (teach children)?
 Das **würde** mir viel Spaß machen. :: That would be a lot of fun.
@@ -1159,6 +1205,7 @@ Was möchtest du später werden? :: What would you like to become later on?
 Ich möchte später vielleicht (Lehrer/in) werden. :: Later on I would perhaps like to become (a teacher).
 Was **wäre** dein Traumberuf? :: What would your dream job be?
 Mein Traumberuf **wäre**, etwas für die Umwelt zu tun. :: My dream job would be to do something for the environment.
+## 4 Was kannst du gut? (pages 186–187)
 die Eigenschaft :: quality
 die Fähigkeit :: ability
 Ich bin der Meinung, dass ich Initiative zeige. :: In my opinion / I think that I show initiative.
@@ -1171,6 +1218,7 @@ Ich bin aber nicht so gut im Planen und ich bin nicht sehr praktisch. :: But I'm
 **überzeugen** :: to convince
 die **Kenntnis** :: knowledge
 das **Verständnis** :: understanding
+## 5 Ein Zwischenjahr? Warum nicht? (pages 188–189)
 das Zwischenjahr :: a gap year
 **Würdest** du gern ein Zwischenjahr machen? :: Would you like to take a gap year?
 Ich weiß noch nicht. :: I do not know yet.
@@ -1187,6 +1235,7 @@ Auf der anderen Seite denke ich (aber), ... :: (But) on the other hand, I think 
 ... dass ich gern Freiwilligenarbeit machen **würde**. :: ... that I would like to do volunteer work.
 ... dass ich gern ein bisschen Berufserfahrung sammeln **würde**. :: ... that I would like to gain a little work experience.
 Also, ich weiß noch nicht, aber ich denke, dass ich wahrscheinlich ... :: So / Therefore, I don't know yet but I think that I probably ...
+## 6 Meine Träume für die Zukunft (pages 190–191)
 Hoffnungen für die Zukunft :: hopes for the future
 die Unterstützung :: support
 die Welt :: world

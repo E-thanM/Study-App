@@ -3,7 +3,7 @@ import { mergeLinkedProgress } from './quicksync';
 import { all, get, getRaw, patch, put, remove } from './store';
 import type { StudySet } from './types';
 import { DEFAULT_PRESET, NO_LIMIT, getSettings } from './seed';
-import type { AnyRec, Note, Preset } from './types';
+import type { AnyRec, Card, Note, Preset } from './types';
 import { escapeHtml } from './util';
 
 /*
@@ -262,6 +262,8 @@ async function runAutoInstall(decks?: StarterDeck[]): Promise<number> {
     if (firstSets) n += installSets(d).terms;
     // subdecks renamed in the content keep their cards (before anything new is added to them)
     n += renameSubdecks(d);
+    // a topic split into subtopics in the content moves its installed cards into them
+    n += moveIntoSubdecks(d);
     // afterwards: changes the student asked for apply straight away (each check is a no-op once
     // applied, and if the section was deleted there is nothing to update)
     if (pendingRetired(d).total) n += applyRetired(d);
@@ -318,6 +320,38 @@ function renameSubdecks(d: StarterDeck): number {
   });
   if (renames.length) put(renames);
   return renames.length;
+}
+
+/**
+ * A topic that is split into subtopics in the content (e.g. a German Kapitel into its lessons):
+ * installed cards still sitting in the topic's own folder move into their subtopic folder,
+ * keeping their progress. Cards the student moved elsewhere are left alone.
+ */
+function moveIntoSubdecks(d: StarterDeck): number {
+  const withSub = d.notes.filter((n) => n.sub);
+  if (!withSub.length) return 0;
+  const pathOf = new Map(all('deck').map((x) => [x.id, deckPath(x)]));
+  const recs: AnyRec[] = [];
+  const targets = new Map<string, string>();
+  let cardsOf: Map<string, AnyRec[]> | null = null;
+  for (const n of withSub) {
+    const note = get('note', `n-${noteGuid(d, n.front)}`);
+    if (!note || pathOf.get(note.deckId) !== `${d.name}::${n.topic}`) continue;
+    let to = targets.get(n.deckPath);
+    if (!to) { to = ensureDeckPath(n.deckPath, STARTER_PRESET_ID, (path) => `d-starter:${hash(path)}`); targets.set(n.deckPath, to); }
+    const from = note.deckId;
+    recs.push({ ...note, deckId: to });
+    if (!cardsOf) {
+      cardsOf = new Map();
+      for (const c of all('card')) cardsOf.set(c.noteId, [...(cardsOf.get(c.noteId) || []), c]);
+    }
+    for (const c of (cardsOf.get(note.id) || []) as Card[]) {
+      if (c.deckId === from) recs.push({ ...c, deckId: to });
+      else if (c.odid === from) recs.push({ ...c, odid: to });
+    }
+  }
+  if (recs.length) put(recs);
+  return recs.filter((r) => r.kind === 'note').length;
 }
 
 /** Remember that the user has seen (added or dismissed) the current content of a starter deck. */
