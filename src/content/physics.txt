@@ -987,3 +987,44 @@ What is the resolution of an instrument? :: The smallest change it can measure (
 What is the difference between accurate and precise results? :: Accurate – close to the true value ;; Precise – repeated readings are close to each other (little spread)
 How many values of the independent variable should you use? :: At least five, spread evenly over a suitable range, so a clear pattern or graph can be seen
 How do you calculate a mean from repeat readings? :: Add the readings (leaving out any anomalies) and divide by the number of readings used
+
+# Knowledge fixes
+## January 2021 Paper 1
+What happens to a massive star when it leaves the main sequence: does it expand or contract first? :: The **core contracts** first ;; Then the **star expands** into a red supergiant
+Give the life cycle of a massive star in order. :: Nebula → main sequence → **core contracts** → star **expands** into a red supergiant → supernova → neutron star or black hole
+A velocity–time graph is a straight sloping line. What must you say to explain why the acceleration is constant? :: **Acceleration is the gradient** of a velocity–time graph, and the gradient is constant (straight line) ;; (Just saying "the velocity rises steadily" misses the key phrase)
+What is a disadvantage of connecting bulbs in series? :: If **one bulb fails**, the circuit is broken, so they **all go out**
+Give an advantage of wiring mains lamps in series rather than in parallel. :: The circuit is simpler, one switch controls all the lamps, or it is less likely to overheat ;; (Don't mention a battery if the question says mains – use the details you are given)
+Some bulbs are removed from a series circuit on the same supply. Why are the remaining bulbs brighter? :: The supply voltage is shared between **fewer bulbs**, so there is **more voltage across each one**
+Seven bulbs in series each have 33 V across them. What voltage do you use to find the energy transferred by the whole lamp? :: The total voltage: 7 × 33 = **231 V** ;; (33 V only gives the energy for one bulb)
+Calculate the energy transferred by a lamp: 0.085 A, 231 V, on for 150 minutes. :: Time in **seconds**: 150 × 60 = 9000 s ;; E = I × V × t = 0.085 × 231 × 9000 ;; E ≈ **177 000 J**
+C: In E = I × V × t, the time must be in {{c1::seconds}}.
+Explain why a wire heats up when there is a current in it (3 marks). :: 1. The wire has **resistance** ;; 2. The electrons **collide with the ions** in the metal ;; 3. The electrons **transfer energy** to the ions, so they vibrate more and the wire gets hotter
+A radium nucleus has mass number 226 and atomic number 88. How many neutrons does it have? :: Neutrons = mass number − atomic number ;; 226 − 88 = **138** ;; (88 is the number of protons)
+Which way do magnetic field lines point? :: From **north to south** (outside the magnet)
+Describe the magnetic field between two facing opposite poles. :: Straight, parallel, **evenly spaced** lines with arrows from **N to S**
+An object weighs 41 mN. Find its mass (g = 10 N/kg). :: mN → N is **÷ 1000**: 41 ÷ 1000 = 0.041 N ;; m = W ÷ g = 0.041 ÷ 10 = **0.0041 kg** ;; (Check: that is 4.1 g, sensible for a small light ball)
+Where do you measure the angles of incidence and refraction from? :: From the **normal** (the line at 90° to the surface), not from the surface ;; (Never leave this blank – use your protractor on the diagram)
+Why does a black surface heat up more in sunlight than a white one? What word must you use? :: Black is a better absorber of **infrared radiation** ;; (Saying it "absorbs more light" does not get the mark)
+
+## January 2021 Paper 2
+On a Hertzsprung–Russell diagram, which way is brighter and which way is hotter? :: **Up** is brighter ;; **Left** is hotter
+Where on a Hertzsprung–Russell diagram is a larger main-sequence star than the Sun? :: **Above and to the left** of the Sun, on the main sequence (brighter and hotter)
+Where on a Hertzsprung–Russell diagram is a star at the same temperature as the Sun but dimmer? :: **Directly below** the Sun ;; (Same temperature = same left–right position; dimmer = lower)
+A sound gets louder and higher pitched. How does its oscilloscope trace change? :: Louder → **bigger amplitude** (taller waves) ;; Higher pitch → **higher frequency** (waves closer together)
+A 4.1 g ball moves at 0.15 m/s. Calculate its momentum. :: g → kg is **÷ 1000**: 0.0041 kg ;; p = m × v = 0.0041 × 0.15 ;; p = **6.15 × 10⁻⁴ kg m/s**
+A 1.3 N force acts on a 0.0041 kg ball at rest for 0.0025 s. Calculate its final speed. :: Change in momentum = F × t = 1.3 × 0.0025 = 0.00325 kg m/s ;; v = 0.00325 ÷ 0.0041 = **0.79 m/s** ;; (Copy the numbers carefully: 0.025 instead of 0.0025 makes the answer 10 times too big)
+
+## Forces practice (moments and springs)
+Where does the weight of an object act? Give the exact term. :: Through its **centre of gravity** ;; ("The centre of the hammer" scores 0)
+A claw hammer pulls a nail out. Which way does the force of the hammer on the nail act, and where does its arrow start? :: **Upwards**, starting at the **top of the nail** ;; (The nail pulls down on the hammer – that is the other force in the pair)
+How can you make it easier to pull a nail out with a claw hammer? Give the safe wording. :: Hold the **end of the handle**, further from the pivot, so the same force gives a bigger moment ;; ("Further down the handle" is unclear)
+What must a "show that" question about a support force include? :: The **principle of moments** and full working ;; ("The weight splits in half" gets 1 mark at most)
+A uniform 3.0 m plank rests on supports 0.5 m from each end. How far are support A and the plank's weight from support B? :: Support A: 3.0 − 0.5 − 0.5 = **2.0 m** ;; The weight acts at the centre: 1.5 − 0.5 = **1.0 m** ;; (Measure each distance from the pivot to that force)
+A uniform 500 N plank has supports A and B 2.0 m apart, equal distances from its centre. Show that the force at A is 250 N. :: Take moments about B, so force B has no moment ;; Clockwise = anticlockwise: A × 2.0 = 500 × 1.0 ;; A = 500 ÷ 2.0 = **250 N**
+A ruler is held level by a forcemeter. Why is the real reading bigger than the value found from the hanging weight alone? :: The **ruler's own weight** also acts downwards ;; This adds an extra moment, so the forcemeter must pull harder
+Two people carry a pole with a fish hanging nearer to A. Why does A feel the bigger force? :: The moments about the fish must **balance** ;; A is at a **smaller distance**, so A needs a **larger force** to give the same moment
+A graph shows the force on a support changing. What must your description include? :: The direction of the change **and the values** from the graph, e.g. "decreases from 15 N to 0 N"
+What does the force–extension graph look like for a spring that obeys Hooke's law? :: A **straight line** through the **origin** ;; (Labelling the axes alone does not get these marks)
+How could you improve an experiment that loads and unloads an elastic band? Give two ways. :: Use the **same force values** for loading and unloading ;; **Fill big gaps** in the readings, or take more where the curve bends most
+What is the unit of force, and what is the unit of a moment? :: Force: **N** ;; Moment: **N m**

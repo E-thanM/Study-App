@@ -983,3 +983,13 @@ What is the function of a water bath in a respiration experiment? :: To keep the
 Why is glucose solution boiled before adding yeast for anaerobic respiration? :: To **remove dissolved oxygen** (the oil layer then stops oxygen getting back in)
 Explain why insulin is injected rather than taken by mouth. :: Insulin is a **protein**, so it would be **digested by protease** in the stomach/small intestine before it could be absorbed
 Why must people with diabetes monitor how much they exercise? :: Exercise uses up glucose, so their **blood glucose could fall too low** (hypoglycaemia)
+
+## Exam question practice (October)
+Explain why amylase works faster at 40 °C than at 20 °C (particle reasons). :: The molecules have more **kinetic energy** and move faster ;; So there are **more frequent collisions** and more enzyme–substrate complexes form ;; (40 °C is near the optimum **temperature** – not the optimum pH)
+Why do you stir a mixture of starch and amylase? Give the safe wording. :: To **mix the starch and amylase** so they react together ;; ("To mix" on its own gets no mark – name both substances)
+Explain what happens to the starch in a leaf when a plant is kept in the dark. :: The starch is converted to **glucose** ;; The glucose is used in **respiration** to release energy ;; So the leaf has **no starch left** (it is still alive)
+How do you safely remove chlorophyll from a leaf? :: Put the leaf in **ethanol** heated in a **water bath** ;; Never use a naked flame, because ethanol is **flammable**
+What are the six points for a plan-an-investigation question (CORMS)? :: **C** – change the variable ;; **O** – organisms the same (age, gender, mass) ;; **R** – repeat, or use several people ;; **M** – what you measure, and when (2 marks) ;; **S** – two things you keep the same
+How would you investigate whether statins lower blood cholesterol? :: Two large groups of people of the same age, gender and mass ;; Give one group statins and the other none ;; Same diet and same exercise ;; Measure **blood cholesterol at the start and at the end**, then compare the change ;; Repeat with more groups
+Name an excretory organ and a substance it excretes. :: **Kidney** – urea ;; Also: lungs – carbon dioxide ;; (Not the bladder: it only **stores** urine)
+Pure water and sucrose solution are separated by a partially permeable membrane. What happens to the two levels? :: Water moves by **osmosis** into the sucrose solution ;; So the **water level falls** and the **sucrose level rises**

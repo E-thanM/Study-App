@@ -211,6 +211,38 @@ const AUTO_INSTALL = ['cs82', 'igcsecs82', 'cie0478', 'historyessay', 'historyro
 const AUTO_ADD = ['history'];
 
 /**
+ * One section of a big deck that is added on its own, automatically: the student's own exam
+ * mistakes. The rest of the deck is left exactly as it is (added or not), and cards or sets
+ * the student deleted stay deleted.
+ */
+const AUTO_SECTIONS = [
+  { key: 'biology', topic: 'Knowledge fixes' },
+  { key: 'physics', topic: 'Knowledge fixes' },
+];
+
+/** Adds or updates one topic of a deck; does nothing once its current content has been applied. */
+function autoInstallSection(full: StarterDeck, topic: string): number {
+  const notes = full.notes.filter((x) => x.topic === topic);
+  if (!notes.length) return 0;
+  const d: StarterDeck = { ...full, notes, topics: [topic], retired: undefined };
+  const own = `section:${full.key}:${topic}`;
+  const value = sig(notes.flatMap((x) => [x.sub, x.front, x.back]));
+  const before = getSettings().starterSig || {};
+  if (before[own] === value) return 0;
+  if (!get('preset', STARTER_PRESET_ID)) ensureStarterPreset(NO_LIMIT);
+  const n = applyFixes(d) + installStarter(d, { skipDeleted: true }).cards + installSets(d, { skipDeleted: true }).terms;
+  // what the student has seen of the whole deck is unchanged: only this section was handled here
+  const cur = getSettings();
+  const next: Record<string, string> = { ...(cur.starterSig || {}), [own]: value };
+  for (const k of [`cards:${full.key}`, `sets:${full.key}`]) {
+    if (k in before) next[k] = before[k];
+    else delete next[k];
+  }
+  put({ ...cur, starterSig: next });
+  return n;
+}
+
+/**
  * Sections that only go into Quick Learn (no long-term Flashcards), e.g. vocabulary for a
  * topic test. Added once, then kept up to date; sets the student deleted stay deleted.
  */
@@ -279,6 +311,10 @@ async function runAutoInstall(decks?: StarterDeck[]): Promise<number> {
     if (!d) continue;
     if (pendingCards(d)) n += installStarter(d, { skipDeleted: true }).cards;
     if (pendingSets(d)) n += installSets(d, { skipDeleted: true }).terms;
+  }
+  for (const { key, topic } of AUTO_SECTIONS) {
+    const d = list.find((x) => x.key === key);
+    if (d) n += autoInstallSection(d, topic);
   }
   for (const key of AUTO_SETS) {
     const d = list.find((x) => x.key === key);
