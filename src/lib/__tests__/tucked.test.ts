@@ -2,8 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { splitTucked, tuckParts } from '../tucked';
 
 describe('tucking History decks and sets into "More history"', () => {
-  it('keeps Paragraph evidence at the top of History and tucks everything else', () => {
+  it('keeps Paragraph evidence and Improvement essay plans at the top of History and tucks everything else', () => {
     expect(tuckParts(['History', 'Paragraph evidence (tables)', 'Medicine c1250–present'])).toEqual(['History', 'Paragraph evidence (tables)', 'Medicine c1250–present']);
+    expect(tuckParts(['History', 'Improvement essay plans'])).toEqual(['History', 'Improvement essay plans']);
     expect(tuckParts(['History', 'Essay evidence (12 & 16 markers)'])).toEqual(['History', 'More history', 'Essay evidence (12 & 16 markers)']);
     expect(tuckParts(['History'])).toEqual(['History', 'More history']);
     expect(tuckParts(['Biology', 'Cells'])).toEqual(['Biology', 'Cells']);

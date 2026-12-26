@@ -284,6 +284,7 @@ async function runAutoInstall(decks?: StarterDeck[]): Promise<number> {
   for (const key of AUTO_INSTALL) {
     const d = list.find((x) => x.key === key);
     if (!d) continue;
+    n += renameDeck(d);
     const seen = getSettings().starterSig || {};
     // first time: add it to Flashcards and Quick Learn
     if (!(`cards:${key}` in seen)) {
@@ -338,6 +339,21 @@ function dropOldSets(d: StarterDeck): number {
   mergeLinkedProgress();
   put(old.map((s) => ({ id: s.id, kind: 'set', deleted: true, auto: true }) as unknown as StudySet));
   return old.length;
+}
+
+/** Starter decks whose name changed: key → the full name they were installed under before. */
+const RENAMED_DECKS: Record<string, string> = { historyfixes: 'History::Essay mistakes to fix' };
+
+/** Rename an installed starter deck (and its Quick Learn folder) in place, so its cards and progress stay put. */
+function renameDeck(d: StarterDeck): number {
+  const old = RENAMED_DECKS[d.key];
+  if (!old) return 0;
+  const recs: AnyRec[] = all('set').filter((s) => s.id.startsWith(`starter-set:${d.key}:`) && s.folder === old).map((s) => ({ ...s, folder: d.name }));
+  const paths = new Map(all('deck').map((x) => [deckPath(x), x]));
+  const deck = paths.get(old);
+  if (deck && !paths.has(d.name)) recs.push({ ...deck, name: d.name.split('::').pop()! });
+  if (recs.length) put(recs);
+  return recs.length;
 }
 
 /** A subdeck renamed in the content (e.g. "Medieval: …" → "1 Medieval: …") is renamed in Flashcards too. */

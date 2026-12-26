@@ -4,7 +4,7 @@
  * the data, so progress, scheduling and starter-deck updates are unaffected.
  */
 export const TUCKED: Record<string, { keep: string[]; into: string }> = {
-  History: { keep: ['Paragraph evidence (tables)'], into: 'More history' },
+  History: { keep: ['Paragraph evidence (tables)', 'Improvement essay plans'], into: 'More history' },
 };
 
 /** Folder path parts as shown, e.g. ["History", "Paper 1…"] → ["History", "More history", "Paper 1…"]. */
