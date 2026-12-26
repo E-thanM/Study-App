@@ -8,3 +8,9 @@ Church essay: say the main paragraph as a chain (6 steps). :: Illness = punishme
 Church essay: what do flagellants prove, and what must you not say? :: They prove people believed illness was a **punishment for sin** ;; Don't say the Church told them to do it – the Pope condemned them in **1349**
 Church essay: which group is astrology the best evidence for? :: **Physicians** – they used star charts to diagnose and to time treatment (not a Church teaching)
 Church essay: how were books made before printing reached England in 1476, and why did it matter? :: **Copied by hand**, often by monks ;; → new ideas spread slowly, so old ones were rarely challenged
+
+# Medicine: Germ Theory as a turning point, 1700–1900
+Germ Theory essay: say the government paragraph as a chain. :: Free for infants **1840** ;; → **compulsory 1853** ;; → far more people protected, though many opposed it ;; → **1875 Public Health Act**: clean water and sewers ;; → less significant: vaccination still relied on **Jenner's discovery**
+Germ Theory essay: why can't you say "the public trusted the government" about vaccination? :: Many people **opposed** it, especially once it was **compulsory (1853)** ;; Say instead: making it compulsory protected far more people
+Germ Theory essay: what one test should your judgement use, and what does it show? :: **Which led to the most further progress?** ;; Germ Theory → many new vaccines ;; Jenner → only one disease, and he couldn't explain why it worked
+Germ Theory essay: when do you include Lister, and on which side? :: Only if the question is about **medicine in general** or **surgery**, not prevention ;; He is evidence **for** Germ Theory: Pasteur's work → carbolic acid → amputation deaths fell from about **46% to 15%**
