@@ -4,11 +4,12 @@ import { speak } from '../../components/CardView';
 import { Icon, Progress, Seg, TopBar, useKey } from '../../components/ui';
 import { shuffle } from '../../lib/util';
 import { get } from '../../lib/store';
-import { FlipText, resumeSession, saveFlashSession, setKnown, toggleStar, useSet, useStudyTimer } from './common';
+import { FlipText, resumeSession, saveFlashSession, setKnown, stillLearning, toggleStar, useProgress, useSet, useStudyTimer } from './common';
 
 export function FlashcardsMode() {
   const { id = '' } = useParams();
   const set = useSet(id);
+  useProgress(id); // re-render when answers change, so the Still learning count is current
   useStudyTimer(id);
   // carry on from where this set was left last time (saved with the set's progress, so it syncs)
   const [saved] = useState(() => { const st = get('set', id); return st ? resumeSession(st) : null; });
@@ -134,6 +135,7 @@ export function FlashcardsMode() {
 
   if (!set) return null;
   const restartWith = (ids: string[] | null) => { history.current = []; setCanUndo(false); setRound(ids); setIdx(0); setFlipped(false); setKnownIds(new Set()); setLearning(new Set()); setResumed(false); };
+  const weak = stillLearning(set);
   const showFront = front === 'term' ? cur?.term : cur?.definition;
   const showBack = front === 'term' ? cur?.definition : cur?.term;
 
@@ -146,6 +148,7 @@ export function FlashcardsMode() {
           <button className={`btn sm ${order ? 'primary' : ''}`} onClick={() => { setOrder(order ? null : shuffle(set.terms.map((t) => t.id))); setIdx(0); setFlipped(false); }}><Icon name="shuffle" /> Shuffle</button>
           <button className={`btn sm ${starredOnly ? 'primary' : ''}`} onClick={() => { setStarredOnly(!starredOnly); setIdx(0); setFlipped(false); }} disabled={!starredOnly && !set.terms.some((t) => t.starred)}><Icon name="star" /> Starred</button>
           <button className="btn sm" onClick={() => restartWith(null)} disabled={idx === 0 && !round && !known.size && !learning.size} title="Back to card 1 and clear this round's Know / Still learning"><Icon name="sync" /> Start over</button>
+          {weak.length > 0 && <button className="btn sm" onClick={() => { setStarredOnly(false); setTrack(true); restartWith(weak); }} title="Go over only the cards you last marked Still learning"><Icon name="cards" /> Still learning ({weak.length})</button>}
         </div>
         <label className="check small"><input type="checkbox" checked={track} onChange={(e) => setTrack(e.target.checked)} /> <span className="hide-sm">Track progress</span><span className="show-sm">Track</span></label>
       </div>

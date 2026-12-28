@@ -72,12 +72,21 @@ export function derivedSession(set: StudySet): FlashSession | null {
   return next >= 0 ? { ...base, idx: next, round: null } : { ...base, idx: 0, round: learning, known: [], learning: [] };
 }
 
+/** Cards whose latest answer was Still learning (or wrong): level 1. Knowing a card moves it to 2 or more. */
+export function stillLearning(set: StudySet): string[] {
+  const terms = get('setprogress', `prog-${set.id}`)?.terms || {};
+  return set.terms.filter((t) => terms[t.id]?.level === 1).map((t) => t.id);
+}
+
 /** Where to carry on in a set's Flashcards: the saved place, or one rebuilt from progress. */
 export function resumeSession(set: StudySet): FlashSession | null {
   const flash = get('setprogress', `prog-${set.id}`)?.flash;
   if (flash) {
-    const of = roundSize(set, flash);
-    return flash.idx < of ? flash : null; // a finished round has nothing to continue
+    if (flash.idx < roundSize(set, flash)) return flash;
+    // a finished round: go over the cards still being learnt, if any (leaving the end screen used to lose them)
+    const weak = new Set(stillLearning(set));
+    const round = flash.learning.filter((t) => weak.has(t));
+    return round.length ? { ...flash, idx: 0, round, known: [], learning: [] } : null;
   }
   return derivedSession(set);
 }
