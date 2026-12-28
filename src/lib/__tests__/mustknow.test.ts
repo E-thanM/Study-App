@@ -37,4 +37,11 @@ describe('Must know (exact facts for the three sciences)', () => {
     }
     expect(await autoInstallStarter(decks)).toBe(0);
   });
+
+  it('adds the chemistry paper mistakes in a folder named after the paper', async () => {
+    await autoInstallStarter(decks);
+    const paper = all('deck').find((d) => deckPath(d) === 'Chemistry::Knowledge fixes::June 2023 Paper 1')!;
+    expect(all('note').filter((n) => n.deckId === paper.id || all('card').some((c) => c.noteId === n.id && c.deckId === paper.id))).toHaveLength(19);
+    expect(all('set').some((s) => s.title === 'Knowledge fixes – June 2023 Paper 1' && s.folder === 'Chemistry')).toBe(true);
+  });
 });

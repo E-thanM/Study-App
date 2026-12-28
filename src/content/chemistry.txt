@@ -861,6 +861,28 @@ What is the linkage in a polyester? :: Ester link –COO–
 Compare addition and condensation polymerisation. :: Addition – monomers with C=C; polymer is the only product ;; Condensation – monomers with two functional groups each; a small molecule (water) is also formed
 What are biopolyesters? :: Polyesters that are biodegradable (broken down by microorganisms)
 
+# Knowledge fixes
+## June 2023 Paper 1
+Which method: separate dyes in ink, get water from a salt solution, remove an insoluble solid? :: Dyes – **chromatography** ;; Water – **simple distillation** ;; Insoluble solid – **filtration**
+What is the full chemical name for rust? :: **Hydrated iron(III) oxide** ;; ("Iron oxide" gets no mark)
+What type of reaction is it when a metal takes the place of a less reactive metal in a compound? :: **Displacement** (also redox) – not substitution
+Full name for the structure of an ionic compound? :: **Giant ionic lattice** ;; (Always write "lattice")
+How do you show that a compound is unsaturated? :: Add **bromine water** ;; Turns from orange to **colourless**
+Methyl orange is added to the solution made by lithium and water. What colour, and why? :: **Yellow** ;; Lithium hydroxide makes it **alkaline**
+Red flame or lilac flame: which is lithium and which is potassium? :: Lithium – **red** ;; Potassium – **lilac**
+State symbols when two solutions make a precipitate? :: **(aq) + (aq) → (s) + (aq)** ;; The precipitate is the only (s)
+A precipitate's height is too big for the pattern. Give two reasons. :: It was **not left to settle** ;; **Too much** solution was added ;; (Or the height was misread)
+Order of reactivity of chlorine, bromine and iodine? :: **Chlorine > bromine > iodine** ;; More reactive going **up** Group 7
+Bromine + potassium chloride: what do you see, and why? :: **No change** (stays orange) ;; Bromine is **less reactive** than chlorine, so it can't displace it
+Bromine + potassium iodide: what do you see, and why? :: Turns **brown** ;; Bromine is **more reactive** than iodine, so it displaces it
+In halogen displacement, what gets displaced, and which ion never changes? :: The **less reactive halogen** is displaced ;; The **potassium ion** never changes
+-ine or -ide: which is the element and which is the ion? :: **-ine** = element (bromine, Br₂) ;; **-ide** = ion (bromide, Br⁻)
+How many atoms are in Na₂SO₄·7H₂O? :: Na₂SO₄ = 7 ;; 7H₂O = 7 × 3 = 21 ;; Total **28**
+Finding x in a hydrated salt: what must x be, and what if it isn't? :: A **whole number** ;; If you get 10.2, check the masses, then give **10**
+Why is a collecting tube put in ice? (2 marks) :: To **cool** the vapour ;; So it **condenses** to a liquid
+Reading a thermometer in an exam: what do you check first? :: What **one small division** is worth ;; Then read to the nearest **0.1 °C** if asked
+Haber process: what goes in, what comes out, and the three conditions? :: Nitrogen + hydrogen ⇌ **ammonia** ;; **450 °C** ;; **200 atm** ;; **Iron** catalyst
+
 # 0 Must know (key stuff)
 Flame colours: Li⁺, Na⁺, K⁺, Ca²⁺, Cu²⁺? :: Li⁺ **red** ;; Na⁺ **yellow** ;; K⁺ **lilac** ;; Ca²⁺ **orange-red** ;; Cu²⁺ **blue-green**
 Precipitate colours with sodium hydroxide: Cu²⁺, Fe²⁺, Fe³⁺? :: Cu²⁺ **blue** ;; Fe²⁺ **green** ;; Fe³⁺ **brown**
