@@ -993,3 +993,49 @@ What are the six points for a plan-an-investigation question (CORMS)? :: **C** �
 How would you investigate whether statins lower blood cholesterol? :: Two large groups of people of the same age, gender and mass ;; Give one group statins and the other none ;; Same diet and same exercise ;; Measure **blood cholesterol at the start and at the end**, then compare the change ;; Repeat with more groups
 Name an excretory organ and a substance it excretes. :: **Kidney** – urea ;; Also: lungs – carbon dioxide ;; (Not the bladder: it only **stores** urine)
 Pure water and sucrose solution are separated by a partially permeable membrane. What happens to the two levels? :: Water moves by **osmosis** into the sucrose solution ;; So the **water level falls** and the **sucrose level rises**
+
+# 0 Must know (key stuff)
+Four food tests: glucose, starch, protein, fat? :: Glucose – **Benedict's, heat**: blue → **brick-red** ;; Starch – **iodine**: orange-brown → **blue-black** ;; Protein – **biuret**: blue → **purple** ;; Fat – **ethanol then water**: **cloudy white**
+Hydrogencarbonate indicator: high, normal and low CO₂? :: High **yellow** ;; Normal **red** ;; Low **purple**
+Testing a leaf for starch: the four steps in order? :: **Boiling water** (kills cells) ;; **Hot ethanol** in a water bath (removes chlorophyll) ;; **Rinse** in water (softens) ;; **Iodine**
+Photosynthesis practicals: which chemical removes CO₂ and which supplies it? :: Removes – **soda lime** (or sodium/potassium hydroxide) ;; Supplies – **sodium hydrogencarbonate**
+Amylase practical: how do you know the starch has gone? :: Iodine **stays orange-brown** (no blue-black)
+Potato osmosis practical: what must you do before reweighing, and what do you calculate? :: **Blot dry** ;; **Percentage change** in mass
+Energy in food: the equation? :: Energy (J) = mass of **water** (g) × **4.2** × temperature rise (°C) ;; ÷ mass of **food** for J per g
+Yeast practical: how do you keep oxygen out? :: **Boil then cool** the sugar solution before adding yeast ;; Put a layer of **oil** on top
+Respiring seeds: the control, and why use a vacuum flask? :: Control – **boiled (dead) seeds** ;; Flask – **reduces heat loss**
+Quadrats: how do you place them and work out the population? :: **Random coordinates** ;; Mean per m² × **total area**
+
+# 0 Must know (normal)
+## Tests and colour changes
+Benedict's solution: starting colour and full positive colour? :: **Blue → brick-red**
+Which food test needs heating? :: **Benedict's** (glucose)
+Iodine solution: no starch and starch? :: No starch **orange-brown** ;; Starch **blue-black**
+Biuret: no protein and protein? :: No protein **blue** ;; Protein **purple**
+Fat test: what do you add, in order, and see? :: **Ethanol**, shake, then **water** ;; **Cloudy white** emulsion
+Hydrogencarbonate indicator goes purple: what does it mean? :: **Low CO₂** – photosynthesis is faster than respiration
+Hydrogencarbonate indicator goes yellow: what does it mean? :: **High CO₂** – more respiration than photosynthesis
+Agar cubes with phenolphthalein put in acid: colour change? :: **Pink → colourless**
+## Plant practicals
+How do you destarch a plant? :: Leave it in the **dark** for at least **24 hours**
+Why must the ethanol be in a water bath? :: Ethanol is **flammable** – no naked flame
+Pondweed practical: what do you change and measure? :: Change the lamp **distance** ;; Measure **bubbles or gas volume per minute**
+Pondweed practical: how do you keep the temperature constant? :: **LED lamp**, or a beaker of **water** between lamp and plant
+Potometer: what do you measure? :: **Distance the bubble moves** in a set **time**
+Potometer: two things to do when setting it up? :: Cut the shoot **under water** ;; Seal the joints with **petroleum jelly**
+Germination practical: how do you remove oxygen? :: **Boiled, cooled water** with a layer of **oil** (or alkaline **pyrogallol**)
+## Other practicals
+Amylase practical: how often do you test with iodine, and on what? :: Every **30 seconds** ;; On a **spotting tile**
+Enzyme practical: how do you control temperature and pH? :: Temperature – **water bath** ;; pH – **buffer solution**
+Percentage change in mass: the equation? :: (final − initial) ÷ **initial** × 100
+Burning food: why is the result lower than the real value? :: **Heat lost** to the surroundings ;; Food does not **burn completely**
+Exercise practical: what do you record? :: Breaths per minute at **rest**, **straight after**, then **every minute** until back to normal
+Quadrat or transect: when do you use each? :: Quadrat placed **randomly** – compare areas ;; **Transect** – see a change **along a line**
+Yeast practical: what do you change and measure? :: Change the **temperature** ;; Measure **CO₂ bubbles or volume per minute**
+## Exact facts
+Enzymes for starch, protein and fat, and what they make? :: **Amylase** → maltose (**maltase** → glucose) ;; **Protease** → amino acids ;; **Lipase** → glycerol + fatty acids
+Lack of nitrate and lack of magnesium: what do you see in a plant? :: Nitrate – **stunted**, yellow older leaves ;; Magnesium – **yellow** leaves
+Vitamins A, C and D: what does a lack of each cause? :: A – poor **night vision** ;; C – **scurvy** ;; D – **rickets**
+Chromosomes in a human body cell and gamete? :: Body cell **46** ;; Gamete **23**
+DNA base pairs, and what replaces T in RNA? :: **A–T**, **C–G** ;; RNA has **U** instead of T
+How much energy passes to the next trophic level? :: About **10%**

@@ -8,7 +8,8 @@ import { all, clearAll, put } from '../store';
 const load = (key: string) => parseStarter(key, fs.readFileSync(`src/content/${key}.txt`, 'utf8'));
 const decks = [load('biology'), load('physics')];
 const TOPIC = 'Knowledge fixes';
-const want = decks.flatMap((d) => d.notes.filter((n) => n.topic === TOPIC)).length;
+const AUTO = [TOPIC, '0 Must know (key stuff)', '0 Must know (normal)'];
+const want = decks.flatMap((d) => d.notes.filter((n) => AUTO.includes(n.topic))).length;
 const installed = () => all('note').filter((n) => /^starter:(biology|physics):/.test(n.guid || ''));
 
 describe('Knowledge fixes (the student\'s own exam mistakes)', () => {
@@ -28,8 +29,8 @@ describe('Knowledge fixes (the student\'s own exam mistakes)', () => {
   it('adds only that section, once, to Flashcards and Quick Learn', async () => {
     expect(await autoInstallStarter(decks)).toBeGreaterThan(0);
     expect(installed()).toHaveLength(want);
-    expect(all('set').every((s) => s.title.startsWith(TOPIC))).toBe(true);
-    expect(all('set').length).toBe(6);
+    expect(all('set').every((s) => AUTO.some((t) => s.title.startsWith(t)))).toBe(true);
+    expect(all('set').filter((s) => s.title.startsWith(TOPIC)).length).toBe(6);
     expect(getSettings().starterSig?.['cards:physics']).toBeUndefined();
     expect(await autoInstallStarter(decks)).toBe(0);
   });

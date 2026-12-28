@@ -211,13 +211,15 @@ const AUTO_INSTALL = ['cs82', 'igcsecs82', 'cie0478', 'historyessay', 'historyro
 const AUTO_ADD = ['history'];
 
 /**
- * One section of a big deck that is added on its own, automatically: the student's own exam
- * mistakes. The rest of the deck is left exactly as it is (added or not), and cards or sets
+ * Sections of a big deck that are added on their own, automatically: the student's own exam
+ * mistakes, and the exact facts to learn by heart (short list, then the normal one). The rest of the deck is left exactly as it is (added or not), and cards or sets
  * the student deleted stay deleted.
  */
 const AUTO_SECTIONS = [
   { key: 'biology', topic: 'Knowledge fixes' },
   { key: 'physics', topic: 'Knowledge fixes' },
+  ...['biology', 'chemistry', 'physics'].flatMap((key) =>
+    ['0 Must know (key stuff)', '0 Must know (normal)'].map((topic) => ({ key, topic }))),
 ];
 
 /** Adds or updates one topic of a deck; does nothing once its current content has been applied. */

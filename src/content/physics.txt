@@ -1028,3 +1028,49 @@ A graph shows the force on a support changing. What must your description includ
 What does the force–extension graph look like for a spring that obeys Hooke's law? :: A **straight line** through the **origin** ;; (Labelling the axes alone does not get these marks)
 How could you improve an experiment that loads and unloads an elastic band? Give two ways. :: Use the **same force values** for loading and unloading ;; **Fill big gaps** in the readings, or take more where the curve bends most
 What is the unit of force, and what is the unit of a moment? :: Force: **N** ;; Moment: **N m**
+
+# 0 Must know (key stuff)
+Mains plug: colour of the live, neutral and earth wires? :: Live **brown** ;; Neutral **blue** ;; Earth **green and yellow**
+EM spectrum, longest to shortest wavelength? :: **Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma**
+Alpha, beta, gamma: what are they and what stops them? :: α – **helium nucleus**, stopped by **paper** ;; β – **fast electron**, stopped by a few mm of **aluminium** ;; γ – **EM wave**, reduced by thick **lead**
+Mains supply and human hearing: the numbers? :: Mains **230 V, 50 Hz** ;; Hearing **20 Hz to 20 000 Hz**
+Star colours, coolest to hottest? :: **Red, orange, yellow, white, blue**
+Ammeter and voltmeter: how is each connected? :: Ammeter in **series** ;; Voltmeter in **parallel**
+Refraction practical: what do you measure and plot? :: Angles from the **normal** ;; **sin i** against **sin r** – gradient is **n**
+Density of an irregular object: what do you use? :: **Balance** for mass ;; **Eureka can** and measuring cylinder for volume
+Radioactivity practical: what must you do first? :: Measure the **background** count, then **subtract** it
+Speed of sound with two microphones: how? :: Measure the **distance** between them and the **time difference** ;; speed = distance ÷ time
+
+# 0 Must know (normal)
+## Exact facts and numbers
+Which wire do the fuse and switch go in? :: The **live** wire
+Absolute zero in °C and in K? :: **−273 °C** ;; **0 K**
+Which three elements are magnetic? :: **Iron, cobalt, nickel** (steel is too)
+Visible light, longest to shortest wavelength? :: **Red, orange, yellow, green, blue, indigo, violet**
+Name the longitudinal wave and the transverse waves you need. :: Longitudinal – **sound** ;; Transverse – **light (all EM waves)**, water waves
+Red-shift: what happens to the wavelength, and what does it show? :: Wavelength **increases** ;; The galaxy is **moving away**
+Life of a Sun-sized star, in order? :: **Nebula → main sequence → red giant → white dwarf**
+Life of a much bigger star, in order? :: **Nebula → main sequence → red supergiant → supernova → neutron star or black hole**
+## EM waves and radiation
+One use each: radio, microwave, infrared? :: Radio – **broadcasting** ;; Microwave – **cooking, satellites** ;; Infrared – **heaters, night vision**
+One use each: ultraviolet, X-ray, gamma? :: Ultraviolet – **fluorescent lamps** ;; X-ray – **seeing inside objects** ;; Gamma – **sterilising**
+One danger each: microwave, infrared, ultraviolet, gamma? :: Microwave – **heats body tissue** ;; Infrared – **skin burns** ;; Ultraviolet – **eye damage, skin cancer** ;; Gamma – **cell mutation, cancer**
+Charge of alpha, beta and gamma? :: α **+2** ;; β **−1** ;; γ **0**
+Alpha and beta decay: change in mass number and atomic number? :: α: mass **−4**, atomic **−2** ;; β: mass **0**, atomic **+1**
+Most ionising and most penetrating radiation? :: Most ionising – **alpha** ;; Most penetrating – **gamma**
+Two ways to detect radiation? :: **Geiger–Müller tube** ;; **Photographic film**
+## Motion, force and electricity practicals
+Spring practical: how do you work out extension? :: Stretched length − **original length** ;; Read at **eye level**
+Hooke's law graph: what shape shows it is obeyed? :: **Straight line through the origin**
+Parachute or falling object practical: what do you measure and work out? :: **Distance** and **time** ;; Average speed = distance ÷ time
+I–V practical: which component changes the current? :: A **variable resistor**
+I–V practical: why switch off between readings? :: So the component does not **heat up** and change resistance
+Rubbing an insulator with a cloth: what moves? :: **Electrons** only
+## Waves, heat and magnet practicals
+Refraction practical: the four pieces of equipment? :: **Ray box, glass block, protractor, pencil and paper**
+Critical angle practical: which block, and where do you aim the ray? :: **Semi-circular** block ;; At the **centre of the flat side**, through the curved side
+Oscilloscope: how do you get the frequency? :: Time for **one wave** = divisions × timebase ;; f = **1 ÷ T**
+Infrared practical: best and worst surface at giving out heat? :: Best – **matt black** ;; Worst – **shiny silver**
+Specific heat capacity practical: the three things you measure? :: **Mass**, **temperature change**, **energy supplied**
+Melting ice graph: what does the flat part show? :: The **change of state** – temperature stays the same
+Magnetic field practical: two ways to show the field? :: **Iron filings** (shape) ;; **Plotting compass** (shape and direction)

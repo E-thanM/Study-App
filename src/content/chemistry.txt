@@ -860,3 +860,54 @@ How many water molecules form when n molecules of a dicarboxylic acid react with
 What is the linkage in a polyester? :: Ester link –COO–
 Compare addition and condensation polymerisation. :: Addition – monomers with C=C; polymer is the only product ;; Condensation – monomers with two functional groups each; a small molecule (water) is also formed
 What are biopolyesters? :: Polyesters that are biodegradable (broken down by microorganisms)
+
+# 0 Must know (key stuff)
+Flame colours: Li⁺, Na⁺, K⁺, Ca²⁺, Cu²⁺? :: Li⁺ **red** ;; Na⁺ **yellow** ;; K⁺ **lilac** ;; Ca²⁺ **orange-red** ;; Cu²⁺ **blue-green**
+Precipitate colours with sodium hydroxide: Cu²⁺, Fe²⁺, Fe³⁺? :: Cu²⁺ **blue** ;; Fe²⁺ **green** ;; Fe³⁺ **brown**
+Halide test: what do you add, and what are the three colours? :: Dilute **nitric acid**, then **silver nitrate** ;; Cl⁻ **white** ;; Br⁻ **cream** ;; I⁻ **yellow**
+Sulfate test: what do you add and see? :: Dilute **hydrochloric acid**, then **barium chloride** ;; **White** precipitate
+Ammonium ion test: what do you add and see? :: **Sodium hydroxide** and warm ;; Gas turns **damp red litmus blue**
+The five gas tests: H₂, O₂, CO₂, NH₃, Cl₂? :: H₂ – **lit** splint, squeaky pop ;; O₂ – **glowing** splint relights ;; CO₂ – limewater goes cloudy ;; NH₃ – damp **red** litmus turns blue ;; Cl₂ – damp litmus is **bleached**
+Indicators, acid → alkali: litmus, phenolphthalein, methyl orange? :: Litmus **red → blue** ;; Phenolphthalein **colourless → pink** ;; Methyl orange **red → yellow** (orange at the end point)
+Chemical test for water, and the test that it is pure? :: Anhydrous copper(II) sulfate **white → blue** ;; Pure: boils at exactly **100 °C**
+Colours in solution: chlorine, bromine, iodine? :: Chlorine **very pale green** (almost colourless) ;; Bromine **orange** ;; Iodine **brown**
+Bromine water with an alkene and with an alkane? :: Alkene **orange → colourless** ;; Alkane **stays orange** (without UV light)
+
+# 0 Must know (normal)
+## Flame tests and ion tests
+Flame colour of lithium, Li⁺? :: **Red**
+Flame colour of sodium, Na⁺? :: **Yellow**
+Flame colour of potassium, K⁺? :: **Lilac**
+Flame colour of calcium, Ca²⁺? :: **Orange-red**
+Flame colour of copper(II), Cu²⁺? :: **Blue-green**
+Flame test: which wire, which acid and which flame? :: **Platinum** (or nichrome) wire ;; Cleaned in **concentrated hydrochloric acid** ;; **Blue (roaring)** flame
+Colour with sodium hydroxide: copper(II)? :: **Blue** precipitate
+Colour with sodium hydroxide: iron(II)? :: **Green** precipitate
+Colour with sodium hydroxide: iron(III)? :: **Brown** precipitate
+Which acid goes in first: halide test and sulfate test? :: Halide – **nitric** ;; Sulfate – **hydrochloric**
+Silver nitrate colours: chloride, bromide, iodide? :: Chloride **white** ;; Bromide **cream** ;; Iodide **yellow**
+Carbonate test: what do you add and see? :: Dilute **hydrochloric acid** ;; Fizzes, and the gas turns limewater cloudy
+## Gases, water and indicators
+Lit splint or glowing splint: hydrogen and oxygen? :: Hydrogen – **lit** (squeaky pop) ;; Oxygen – **glowing** (relights)
+Which gas turns damp red litmus blue? :: **Ammonia**
+Which gas bleaches damp litmus paper? :: **Chlorine**
+Phenolphthalein in acid and in alkali? :: Acid **colourless** ;; Alkali **pink**
+Methyl orange in acid, at the end point and in alkali? :: Acid **red** ;; End point **orange** ;; Alkali **yellow**
+Universal indicator: strong acid, weak acid, neutral, weak alkali, strong alkali? :: **Red**, **orange/yellow**, **green**, **blue**, **purple**
+Anhydrous and hydrated copper(II) sulfate colours? :: Anhydrous **white** ;; Hydrated **blue**
+## Colours to know
+Chlorine, bromine and iodine at room temperature: colour and state? :: Chlorine **green gas** ;; Bromine **red-brown liquid** ;; Iodine **dark grey solid**
+What colour is iodine vapour? :: **Purple**
+Chlorine added to bromide, then to iodide: colours made? :: Bromide → **orange** ;; Iodide → **brown**
+Copper(II) carbonate heated: colour change? :: **Green → black**
+Ethanol heated with acidified potassium dichromate(VI): colour change? :: **Orange → green**
+Zinc in copper(II) sulfate solution: what do you see? :: Blue solution **fades** ;; **Red-brown** copper forms on the zinc
+Magnesium burning in air: what do you see? :: **Bright white** flame ;; **White** powder
+## Practicals and conditions
+Lithium, sodium and potassium in water: what is different to see? :: Lithium **fizzes, floats** ;; Sodium also **melts into a ball** ;; Potassium also burns with a **lilac flame**
+Chromatography: two details about the start line? :: Draw it in **pencil** ;; Keep it **above the solvent**
+Which salts are insoluble: chlorides and sulfates? :: Chlorides – **silver, lead(II)** ;; Sulfates – **barium, calcium, lead(II)**
+Titration: how do you know which results to average? :: **Concordant** ones (within **0.20 cm³** of each other)
+Cracking conditions: temperature and catalyst? :: **600–700 °C** ;; **Silica or alumina**
+Making ethanol from ethene: conditions? :: **Steam** ;; **300 °C** ;; **60–70 atm** ;; **Phosphoric acid** catalyst
+Making ethanol from glucose: conditions? :: **Yeast** ;; About **30 °C** ;; **No air**
