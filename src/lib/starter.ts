@@ -306,6 +306,7 @@ async function runAutoInstall(decks?: StarterDeck[]): Promise<number> {
     if (!firstSets) n += installSets(d, { skipDeleted: true }).terms;
     // sets whose parts were renamed (e.g. numbered so they sort in order) follow along
     if (!firstSets) n += dropOldSets(d);
+    if (KEEP_ORDER.includes(key)) n += applyOrder(d);
   }
   for (const key of AUTO_ADD) {
     const d = list.find((x) => x.key === key);
@@ -328,6 +329,39 @@ async function runAutoInstall(decks?: StarterDeck[]): Promise<number> {
     if (!first) n += dropOldSets(d);
   }
   return n;
+}
+
+/** Decks whose cards are listed in the order to learn them: a new order in the content reaches installed cards too. */
+const KEEP_ORDER = ['omampack'];
+
+/**
+ * Put a deck's installed cards and Quick Learn terms in the content's order. The cards swap
+ * places among the positions they already hold, so other decks and all progress are untouched.
+ * Runs once per order, so the student's own later repositioning is kept.
+ */
+function applyOrder(d: StarterDeck): number {
+  const own = `order:${d.key}`;
+  const value = cardsSig(d);
+  if (getSettings().starterSig?.[own] === value) return 0;
+  const rank = new Map(d.notes.map((n, i) => [`n-${noteGuid(d, n.front)}`, i]));
+  const cards = all('card').filter((c) => rank.has(c.noteId));
+  const slots = cards.map((c) => c.position).sort((a, b) => a - b);
+  const sorted = [...cards].sort((a, b) => rank.get(a.noteId)! - rank.get(b.noteId)! || a.ord - b.ord);
+  const recs: AnyRec[] = sorted.flatMap((c, i) => (c.position === slots[i] ? [] : [{ ...c, position: slots[i] }]));
+  for (const s of buildSets(d)) {
+    const cur = get('set', s.id);
+    if (!cur) continue;
+    const at = new Map(s.terms.map((t, i) => [t.id, i]));
+    const known = cur.terms.filter((t) => at.has(t.id)).sort((a, b) => at.get(a.id)! - at.get(b.id)!);
+    // terms the student added themselves stay where they are
+    let k = 0;
+    const terms = cur.terms.map((t) => (at.has(t.id) ? known[k++] : t));
+    if (terms.some((t, i) => t.id !== cur.terms[i].id)) recs.push({ ...cur, terms });
+  }
+  if (recs.length) put(recs);
+  const now = getSettings();
+  put({ ...now, starterSig: { ...(now.starterSig || {}), [own]: value } });
+  return recs.length;
 }
 
 /** Remove installed sets of a deck that its current content no longer makes. */
