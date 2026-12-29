@@ -894,6 +894,9 @@ Indicators, acid → alkali: litmus, phenolphthalein, methyl orange? :: Litmus *
 Chemical test for water, and the test that it is pure? :: Anhydrous copper(II) sulfate **white → blue** ;; Pure: boils at exactly **100 °C**
 Colours in solution: chlorine, bromine, iodine? :: Chlorine **very pale green** (almost colourless) ;; Bromine **orange** ;; Iodine **brown**
 Bromine water with an alkene and with an alkane? :: Alkene **orange → colourless** ;; Alkane **stays orange** (without UV light)
+Carbonate ion test: what do you add and see? :: Dilute **hydrochloric acid** – fizzes ;; Gas turns **limewater cloudy**
+Halogens: order of reactivity, and the displacement rule? :: **Chlorine > bromine > iodine** ;; A **more reactive** one displaces a **less reactive** one
+Chlorine, bromine and iodine each added to potassium chloride, bromide and iodide: which ones change colour? :: Bromide + **chlorine** → **orange** ;; Iodide + **chlorine or bromine** → **brown** ;; All the others: **no change**
 
 # 0 Must know (normal)
 ## Flame tests and ion tests

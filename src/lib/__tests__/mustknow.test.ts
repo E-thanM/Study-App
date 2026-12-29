@@ -19,7 +19,7 @@ describe('Must know (exact facts for the three sciences)', () => {
     for (const d of decks) {
       const fronts = d.notes.map((n) => n.front);
       expect(fronts.filter((f, i) => fronts.indexOf(f) !== i)).toEqual([]);
-      expect(d.notes.filter((n) => n.topic === KEY)).toHaveLength(10);
+      expect(d.notes.filter((n) => n.topic === KEY)).toHaveLength(d.name === 'Chemistry' ? 13 : 10);
       const normal = d.notes.filter((n) => n.topic === NORMAL).length;
       expect(normal).toBeGreaterThan(20);
       expect(normal).toBeLessThan(35);
