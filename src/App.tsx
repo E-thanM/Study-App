@@ -1,5 +1,7 @@
+import { useEffect } from 'react';
 import { HashRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { BottomNav, ScrollToTop, Toasts, isFocusRoute } from './components/ui';
+import { pageChanged } from './lib/appupdate';
 import { Home } from './pages/Home';
 import { TimetablePage } from './pages/Timetable';
 import { CalendarPage } from './pages/Calendar';
@@ -43,6 +45,7 @@ export function App() {
 
 function Shell() {
   const { pathname } = useLocation();
+  useEffect(() => { pageChanged(); }, [pathname]);
   return (
       <div className={`app ${isFocusRoute(pathname) ? 'focus' : 'has-bottomnav'}`}>
         <Routes>

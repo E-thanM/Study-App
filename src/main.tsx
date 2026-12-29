@@ -7,9 +7,11 @@ import { initStore, flushNow } from './lib/store';
 import { ensureSeed } from './lib/seed';
 import { mergeDuplicates } from './lib/collection';
 import { startSync, supabase } from './lib/sync';
+import { startAppUpdates } from './lib/appupdate';
 import { applyTheme } from './pages/Settings';
 
 applyTheme();
+startAppUpdates();
 
 /**
  * Links in Supabase emails (confirm sign-up, magic link) come back as
