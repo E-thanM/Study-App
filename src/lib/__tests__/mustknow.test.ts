@@ -43,6 +43,7 @@ describe('Must know (exact facts for the three sciences)', () => {
     const paper = all('deck').find((d) => deckPath(d) === 'Chemistry::Knowledge fixes::June 2023 Paper 1')!;
     expect(all('note').filter((n) => n.deckId === paper.id || all('card').some((c) => c.noteId === n.id && c.deckId === paper.id))).toHaveLength(18);
     expect(all('set').some((s) => s.title === 'Knowledge fixes – June 2023 Paper 1' && s.folder === 'Chemistry')).toBe(true);
+    expect(all('set').find((s) => s.title === 'Knowledge fixes – June 2023 Paper 1 – linked facts')!.terms).toHaveLength(14);
   });
 
   it('takes installed cards that are not in the mock out of these sections only', async () => {

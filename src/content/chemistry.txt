@@ -882,6 +882,22 @@ Finding x in a hydrated salt: what must x be, and what if it isn't? :: A **whole
 Why is a collecting tube put in ice? (2 marks) :: To **cool** the vapour ;; So it **condenses** to a liquid
 Reading a thermometer in an exam: what do you check first? :: What **one small division** is worth ;; Then read to the nearest **0.1 °C** if asked
 
+## June 2023 Paper 1 – linked facts
+Reactivity going down the group: Group 1 and Group 7? :: Group 1 – **increases** ;; Group 7 – **decreases**
+Why does reactivity decrease down Group 7? :: Outer shell is **further from the nucleus** and more **shielded** ;; So it's harder to **gain** an electron
+Why does reactivity increase down Group 1? :: Outer electron is **further from the nucleus** and more **shielded** ;; So it's **lost** more easily
+Fluorine and astatine: more or less reactive than the other halogens? :: Fluorine – **most** reactive ;; Astatine – **less** reactive than iodine
+Going down Group 7: what happens to boiling point and colour? :: Boiling point **increases** ;; Colour gets **darker**
+Chlorine + bromide ions: which is oxidised, which is reduced, and how do you know? :: **Bromide** is oxidised (**loses** electrons) ;; **Chlorine** is reduced (**gains** electrons)
+Any Group 1 metal + water: what two products form? :: **Metal hydroxide** (makes it alkaline) ;; **Hydrogen**
+Which ion makes a solution acidic, and which makes it alkaline? :: Acidic – **H⁺** ;; Alkaline – **OH⁻**
+Substitution or addition: bromine with an alkane, and with an alkene? :: Alkane – **substitution** (needs **UV light**) ;; Alkene – **addition** (no UV needed)
+Methane + bromine in UV light: what two products form? :: **Bromomethane** (CH₃Br) ;; **Hydrogen bromide** (HBr)
+Why does galvanising still protect iron when the zinc is scratched? :: Zinc is **more reactive** than iron ;; So zinc **reacts instead** of the iron (sacrificial protection)
+Why does an ionic compound conduct when molten or dissolved, but not when solid? :: Molten or dissolved – **ions can move** ;; Solid – ions are **fixed in the lattice**
+Usual state symbols: an acid, water, a metal and a gas? :: Acid **(aq)** ;; Water **(l)** ;; Metal **(s)** ;; Gas **(g)**
+How do you explain an anomalous point? :: Say if it's **too high or too low** ;; Then give a cause that pushes it **that way**
+
 # 0 Must know (key stuff)
 Flame colours: Li⁺, Na⁺, K⁺, Ca²⁺, Cu²⁺? :: Li⁺ **red** ;; Na⁺ **yellow** ;; K⁺ **lilac** ;; Ca²⁺ **orange-red** ;; Cu²⁺ **blue-green**
 The five gas tests: H₂, O₂, CO₂, NH₃, Cl₂? :: H₂ – **lit** splint, squeaky pop ;; O₂ – **glowing** splint relights ;; CO₂ – limewater goes cloudy ;; NH₃ – damp **red** litmus turns blue ;; Cl₂ – damp litmus is **bleached**
