@@ -45,8 +45,10 @@ export function pageChanged() {
 }
 
 export function startAppUpdates() {
-  if (!('serviceWorker' in navigator)) return;
-  const sw = navigator.serviceWorker;
+  let sw: ServiceWorkerContainer | undefined;
+  // just reading this throws inside a sandboxed frame, where there is nothing to update anyway
+  try { sw = navigator.serviceWorker; } catch { /* sandboxed */ }
+  if (!sw) return;
   // the very first install also takes control of the page, but that is the version already showing
   let hadVersion = !!sw.controller;
   sw.addEventListener('controllerchange', () => {
