@@ -42,3 +42,26 @@ How is crude oil separated? :: Fractional distillation – heated and vapour ent
 Why is cracking needed? :: There is more demand for short-chain fractions (petrol) than supply; alkenes are needed to make polymers
 C: Catalytic cracking uses a {{c1::silica or alumina}} catalyst at {{c2::600–700 °C}}.
 What are problems with disposing of addition polymers? :: Non-biodegradable – landfill problems; burning releases toxic gases (e.g. HCl from PVC)
+
+# Knowledge fixes
+Which method: separate dyes in ink, get water from a salt solution, remove an insoluble solid? :: Dyes – **chromatography** ;; Water – **simple distillation** ;; Insoluble solid – **filtration**
+Haber process: what goes in, what comes out, and the three conditions? :: Nitrogen + hydrogen ⇌ **ammonia** ;; **450 °C** ;; **200 atm** ;; **Iron** catalyst
+
+# 0 Must know (key stuff)
+Precipitate colours with sodium hydroxide: Cu²⁺, Fe²⁺, Fe³⁺? :: Cu²⁺ **blue** ;; Fe²⁺ **green** ;; Fe³⁺ **brown**
+Halide test: what do you add, and what are the three colours? :: Dilute **nitric acid**, then **silver nitrate** ;; Cl⁻ **white** ;; Br⁻ **cream** ;; I⁻ **yellow**
+Sulfate test: what do you add and see? :: Dilute **hydrochloric acid**, then **barium chloride** ;; **White** precipitate
+Ammonium ion test: what do you add and see? :: **Sodium hydroxide** and warm ;; Gas turns **damp red litmus blue**
+Carbonate ion test: what do you add and see? :: Dilute **hydrochloric acid** – fizzes ;; Gas turns **limewater cloudy**
+
+# 0 Must know (normal)
+Colour with sodium hydroxide: copper(II)? :: **Blue** precipitate
+Colour with sodium hydroxide: iron(II)? :: **Green** precipitate
+Colour with sodium hydroxide: iron(III)? :: **Brown** precipitate
+Which acid goes in first: halide test and sulfate test? :: Halide – **nitric** ;; Sulfate – **hydrochloric**
+Silver nitrate colours: chloride, bromide, iodide? :: Chloride **white** ;; Bromide **cream** ;; Iodide **yellow**
+Carbonate test: what do you add and see? :: Dilute **hydrochloric acid** ;; Fizzes, and the gas turns limewater cloudy
+Copper(II) carbonate heated: colour change? :: **Green → black**
+Magnesium burning in air: what do you see? :: **Bright white** flame ;; **White** powder
+Chromatography: two details about the start line? :: Draw it in **pencil** ;; Keep it **above the solvent**
+Which salts are insoluble: chlorides and sulfates? :: Chlorides – **silver, lead(II)** ;; Sulfates – **barium, calcium, lead(II)**

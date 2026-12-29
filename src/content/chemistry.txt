@@ -863,7 +863,7 @@ What are biopolyesters? :: Polyesters that are biodegradable (broken down by mic
 
 # Knowledge fixes
 ## June 2023 Paper 1
-Which method: separate dyes in ink, get water from a salt solution, remove an insoluble solid? :: Dyes – **chromatography** ;; Water – **simple distillation** ;; Insoluble solid – **filtration**
+Which method: get pure water from a salt solution, or remove an insoluble solid? :: Pure water – **simple distillation** ;; Insoluble solid – **filtration**
 What is the full chemical name for rust? :: **Hydrated iron(III) oxide** ;; ("Iron oxide" gets no mark)
 What type of reaction is it when a metal takes the place of a less reactive metal in a compound? :: **Displacement** (also redox) – not substitution
 Full name for the structure of an ionic compound? :: **Giant ionic lattice** ;; (Always write "lattice")
@@ -881,20 +881,14 @@ How many atoms are in Na₂SO₄·7H₂O? :: Na₂SO₄ = 7 ;; 7H₂O = 7 × 3 =
 Finding x in a hydrated salt: what must x be, and what if it isn't? :: A **whole number** ;; If you get 10.2, check the masses, then give **10**
 Why is a collecting tube put in ice? (2 marks) :: To **cool** the vapour ;; So it **condenses** to a liquid
 Reading a thermometer in an exam: what do you check first? :: What **one small division** is worth ;; Then read to the nearest **0.1 °C** if asked
-Haber process: what goes in, what comes out, and the three conditions? :: Nitrogen + hydrogen ⇌ **ammonia** ;; **450 °C** ;; **200 atm** ;; **Iron** catalyst
 
 # 0 Must know (key stuff)
 Flame colours: Li⁺, Na⁺, K⁺, Ca²⁺, Cu²⁺? :: Li⁺ **red** ;; Na⁺ **yellow** ;; K⁺ **lilac** ;; Ca²⁺ **orange-red** ;; Cu²⁺ **blue-green**
-Precipitate colours with sodium hydroxide: Cu²⁺, Fe²⁺, Fe³⁺? :: Cu²⁺ **blue** ;; Fe²⁺ **green** ;; Fe³⁺ **brown**
-Halide test: what do you add, and what are the three colours? :: Dilute **nitric acid**, then **silver nitrate** ;; Cl⁻ **white** ;; Br⁻ **cream** ;; I⁻ **yellow**
-Sulfate test: what do you add and see? :: Dilute **hydrochloric acid**, then **barium chloride** ;; **White** precipitate
-Ammonium ion test: what do you add and see? :: **Sodium hydroxide** and warm ;; Gas turns **damp red litmus blue**
 The five gas tests: H₂, O₂, CO₂, NH₃, Cl₂? :: H₂ – **lit** splint, squeaky pop ;; O₂ – **glowing** splint relights ;; CO₂ – limewater goes cloudy ;; NH₃ – damp **red** litmus turns blue ;; Cl₂ – damp litmus is **bleached**
 Indicators, acid → alkali: litmus, phenolphthalein, methyl orange? :: Litmus **red → blue** ;; Phenolphthalein **colourless → pink** ;; Methyl orange **red → yellow** (orange at the end point)
 Chemical test for water, and the test that it is pure? :: Anhydrous copper(II) sulfate **white → blue** ;; Pure: boils at exactly **100 °C**
 Colours in solution: chlorine, bromine, iodine? :: Chlorine **very pale green** (almost colourless) ;; Bromine **orange** ;; Iodine **brown**
 Bromine water with an alkene and with an alkane? :: Alkene **orange → colourless** ;; Alkane **stays orange** (without UV light)
-Carbonate ion test: what do you add and see? :: Dilute **hydrochloric acid** – fizzes ;; Gas turns **limewater cloudy**
 Halogens: order of reactivity, and the displacement rule? :: **Chlorine > bromine > iodine** ;; A **more reactive** one displaces a **less reactive** one
 Chlorine, bromine and iodine each added to potassium chloride, bromide and iodide: which ones change colour? :: Bromide + **chlorine** → **orange** ;; Iodide + **chlorine or bromine** → **brown** ;; All the others: **no change**
 
@@ -906,12 +900,6 @@ Flame colour of potassium, K⁺? :: **Lilac**
 Flame colour of calcium, Ca²⁺? :: **Orange-red**
 Flame colour of copper(II), Cu²⁺? :: **Blue-green**
 Flame test: which wire, which acid and which flame? :: **Platinum** (or nichrome) wire ;; Cleaned in **concentrated hydrochloric acid** ;; **Blue (roaring)** flame
-Colour with sodium hydroxide: copper(II)? :: **Blue** precipitate
-Colour with sodium hydroxide: iron(II)? :: **Green** precipitate
-Colour with sodium hydroxide: iron(III)? :: **Brown** precipitate
-Which acid goes in first: halide test and sulfate test? :: Halide – **nitric** ;; Sulfate – **hydrochloric**
-Silver nitrate colours: chloride, bromide, iodide? :: Chloride **white** ;; Bromide **cream** ;; Iodide **yellow**
-Carbonate test: what do you add and see? :: Dilute **hydrochloric acid** ;; Fizzes, and the gas turns limewater cloudy
 ## Gases, water and indicators
 Lit splint or glowing splint: hydrogen and oxygen? :: Hydrogen – **lit** (squeaky pop) ;; Oxygen – **glowing** (relights)
 Which gas turns damp red litmus blue? :: **Ammonia**
@@ -924,15 +912,13 @@ Anhydrous and hydrated copper(II) sulfate colours? :: Anhydrous **white** ;; Hyd
 Chlorine, bromine and iodine at room temperature: colour and state? :: Chlorine **green gas** ;; Bromine **red-brown liquid** ;; Iodine **dark grey solid**
 What colour is iodine vapour? :: **Purple**
 Chlorine added to bromide, then to iodide: colours made? :: Bromide → **orange** ;; Iodide → **brown**
-Copper(II) carbonate heated: colour change? :: **Green → black**
 Ethanol heated with acidified potassium dichromate(VI): colour change? :: **Orange → green**
 Zinc in copper(II) sulfate solution: what do you see? :: Blue solution **fades** ;; **Red-brown** copper forms on the zinc
-Magnesium burning in air: what do you see? :: **Bright white** flame ;; **White** powder
+Ammonium chloride heated: what do you see? :: White solid **disappears** ;; It **forms again** on the cooler part of the tube (reversible)
 ## Practicals and conditions
 Lithium, sodium and potassium in water: what is different to see? :: Lithium **fizzes, floats** ;; Sodium also **melts into a ball** ;; Potassium also burns with a **lilac flame**
-Chromatography: two details about the start line? :: Draw it in **pencil** ;; Keep it **above the solvent**
-Which salts are insoluble: chlorides and sulfates? :: Chlorides – **silver, lead(II)** ;; Sulfates – **barium, calcium, lead(II)**
 Titration: how do you know which results to average? :: **Concordant** ones (within **0.20 cm³** of each other)
+Rusting: what two things does iron need? :: **Oxygen and water**
 Cracking conditions: temperature and catalyst? :: **600–700 °C** ;; **Silica or alumina**
 Making ethanol from ethene: conditions? :: **Steam** ;; **300 °C** ;; **60–70 atm** ;; **Phosphoric acid** catalyst
 Making ethanol from glucose: conditions? :: **Yeast** ;; About **30 °C** ;; **No air**

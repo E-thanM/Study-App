@@ -227,13 +227,14 @@ const AUTO_SECTIONS = [
 function autoInstallSection(full: StarterDeck, topic: string): number {
   const notes = full.notes.filter((x) => x.topic === topic);
   if (!notes.length) return 0;
-  const d: StarterDeck = { ...full, notes, topics: [topic], retired: undefined };
+  const d: StarterDeck = { ...full, notes, topics: [topic], retired: full.retired?.filter((x) => x.topic === topic) };
   const own = `section:${full.key}:${topic}`;
   const value = sig(notes.flatMap((x) => [x.sub, x.front, x.back]));
   const before = getSettings().starterSig || {};
   if (before[own] === value) return 0;
   if (!get('preset', STARTER_PRESET_ID)) ensureStarterPreset(NO_LIMIT);
-  const n = applyFixes(d) + installStarter(d, { skipDeleted: true }).cards + installSets(d, { skipDeleted: true }).terms;
+  // cards listed under this section's name in content/retired/ go straight away; the rest of the deck's are left alone
+  const n = applyRetired(d) + applyFixes(d) + installStarter(d, { skipDeleted: true }).cards + installSets(d, { skipDeleted: true }).terms;
   // what the student has seen of the whole deck is unchanged: only this section was handled here
   const cur = getSettings();
   const next: Record<string, string> = { ...(cur.starterSig || {}), [own]: value };

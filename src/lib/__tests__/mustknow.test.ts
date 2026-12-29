@@ -19,7 +19,7 @@ describe('Must know (exact facts for the three sciences)', () => {
     for (const d of decks) {
       const fronts = d.notes.map((n) => n.front);
       expect(fronts.filter((f, i) => fronts.indexOf(f) !== i)).toEqual([]);
-      expect(d.notes.filter((n) => n.topic === KEY)).toHaveLength(d.name === 'Chemistry' ? 13 : 10);
+      expect(d.notes.filter((n) => n.topic === KEY)).toHaveLength(d.name === 'Chemistry' ? 8 : 10);
       const normal = d.notes.filter((n) => n.topic === NORMAL).length;
       expect(normal).toBeGreaterThan(20);
       expect(normal).toBeLessThan(35);
@@ -41,7 +41,27 @@ describe('Must know (exact facts for the three sciences)', () => {
   it('adds the chemistry paper mistakes in a folder named after the paper', async () => {
     await autoInstallStarter(decks);
     const paper = all('deck').find((d) => deckPath(d) === 'Chemistry::Knowledge fixes::June 2023 Paper 1')!;
-    expect(all('note').filter((n) => n.deckId === paper.id || all('card').some((c) => c.noteId === n.id && c.deckId === paper.id))).toHaveLength(19);
+    expect(all('note').filter((n) => n.deckId === paper.id || all('card').some((c) => c.noteId === n.id && c.deckId === paper.id))).toHaveLength(18);
     expect(all('set').some((s) => s.title === 'Knowledge fixes – June 2023 Paper 1' && s.folder === 'Chemistry')).toBe(true);
+  });
+
+  it('takes installed cards that are not in the mock out of these sections only', async () => {
+    const chem = decks[1];
+    const gone = parseStarter('chemistry', fs.readFileSync('src/content/retired/chemistry.txt', 'utf8')).notes;
+    const mine = gone.filter((n) => [KEY, NORMAL, 'Knowledge fixes'].includes(n.topic));
+    const other = gone.filter((n) => !mine.includes(n)).slice(0, 5);
+    expect(mine).toHaveLength(17);
+    const fronts = () => all('note').map((n) => Object.values(n.fields)[0]);
+    // before: the old sections, and some cards from the rest of the deck
+    await autoInstallStarter([{ ...chem, notes: [...chem.notes, ...mine, ...other.map((n) => ({ ...n, topic: KEY }))], retired: undefined }]);
+    for (const n of [...mine, ...other]) expect(fronts()).toContain(n.front);
+    const kept = all('card').filter((c) => !mine.some((m) => Object.values(all('note').find((n) => n.id === c.noteId)!.fields)[0] === m.front)).map((c) => c.id);
+    await autoInstallStarter([{ ...chem, retired: gone }]);
+    for (const n of mine) expect(fronts()).not.toContain(n.front);
+    for (const n of other) expect(fronts()).toContain(n.front);
+    const now = new Set(all('card').map((c) => c.id));
+    expect(kept.every((id) => now.has(id))).toBe(true);
+    const terms = all('set').flatMap((s) => s.terms.map((t) => t.term));
+    for (const n of mine) expect(terms).not.toContain(n.front);
   });
 });
