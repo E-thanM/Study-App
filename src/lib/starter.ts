@@ -218,6 +218,8 @@ const AUTO_ADD = ['history'];
 const AUTO_SECTIONS = [
   { key: 'biology', topic: 'Knowledge fixes' },
   { key: 'chemistry', topic: 'Knowledge fixes' },
+  { key: 'biology', topic: '0 Must learn: nitrogen and carbon cycles' },
+  { key: 'biology', topic: '0 Must learn: fermenters' },
   { key: 'physics', topic: 'Knowledge fixes' },
   ...['biology', 'chemistry', 'physics'].flatMap((key) =>
     ['0 Must know (key stuff)', '0 Must know (normal)'].map((topic) => ({ key, topic }))),

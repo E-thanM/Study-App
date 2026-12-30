@@ -994,6 +994,23 @@ How would you investigate whether statins lower blood cholesterol? :: Two large 
 Name an excretory organ and a substance it excretes. :: **Kidney** – urea ;; Also: lungs – carbon dioxide ;; (Not the bladder: it only **stores** urine)
 Pure water and sucrose solution are separated by a partially permeable membrane. What happens to the two levels? :: Water moves by **osmosis** into the sucrose solution ;; So the **water level falls** and the **sucrose level rises**
 
+## June 2022 Paper 2
+What does hydrogencarbonate indicator detect, and what are its three colours? :: The amount of **carbon dioxide** ;; High CO₂ – **yellow** ;; Normal – **red** ;; Low CO₂ – **purple**
+How do you use hydrogencarbonate indicator to test the effect of light on algae (Chlorella)? :: Put the **same amount of algae** in tubes of indicator and seal them ;; Put a lamp at **different distances** ;; Same **temperature** and **time** ;; Record the **colour**
+Algae in hydrogencarbonate indicator: what colour in bright light and in the dark, and why? :: Bright – **purple**: photosynthesis is faster than respiration, so CO₂ falls ;; Dark – **yellow**: only respiration, so CO₂ rises
+Balanced equation for photosynthesis? :: **6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂** ;; (Respiration is the reverse: glucose and oxygen go **in**)
+What is happening when a plant takes in no oxygen and gives none out? :: **Photosynthesis = respiration** ;; (The compensation point)
+Oxygen graph: why does a plant release oxygen as light rises above the compensation point? :: **Photosynthesis is faster than respiration** ;; So more oxygen is made than used
+Oxygen graph: why does the line level off in bright light? :: Light is **no longer limiting** ;; **Temperature or CO₂** is now the limiting factor (not water)
+A plant releases 38 mm³ of oxygen and uses 10 mm³ in respiration. How much did photosynthesis make? :: **Add** them: 38 + 10 = **48 mm³** ;; (Some was used before it could be released)
+Why is water poured through soil before ammonium is added in a nitrate experiment? :: To **wash away nitrates** already there ;; So any nitrate found later was **made from the ammonium**
+Plants take CO₂ out of the air. Which word must you always write? :: **Photosynthesis**
+How does glucose get back into the blood in the kidney, and where? :: **Selectively reabsorbed** by **active transport** (not diffusion) ;; In the **proximal** convoluted tubule
+What is the filtering step in the glomerulus called? :: **Ultrafiltration** ;; (Not "hyperfiltration")
+Calculating a mean: what do you check first? :: Look for an **anomaly** and **leave it out** ;; e.g. 0.55, 1.89, 0.54, 0.61 → use three values → **0.57**
+Enzyme table: how do you find the optimum pH? :: The pH with the **highest** result ;; Check **every row**, and quote that pH
+Explain how pH affects an enzyme (3 marks)? :: Activity rises to the **optimum pH**, then falls ;; Away from it the enzyme **denatures** – active site **changes shape** ;; **Substrate no longer fits**
+
 # 0 Must know (key stuff)
 Four food tests: glucose, starch, protein, fat? :: Glucose – **Benedict's, heat**: blue → **brick-red** ;; Starch – **iodine**: orange-brown → **blue-black** ;; Protein – **biuret**: blue → **purple** ;; Fat – **ethanol then water**: **cloudy white**
 Hydrogencarbonate indicator: high, normal and low CO₂? :: High **yellow** ;; Normal **red** ;; Low **purple**
@@ -1039,3 +1056,33 @@ Vitamins A, C and D: what does a lack of each cause? :: A – poor **night visio
 Chromosomes in a human body cell and gamete? :: Body cell **46** ;; Gamete **23**
 DNA base pairs, and what replaces T in RNA? :: **A–T**, **C–G** ;; RNA has **U** instead of T
 How much energy passes to the next trophic level? :: About **10%**
+
+# 0 Must learn: nitrogen and carbon cycles
+## Nitrogen cycle
+Nitrogen cycle: the four types of bacteria, and what each one does? :: **Decomposers** – dead matter and waste → **ammonium** ;; **Nitrifying** – ammonium → **nitrite → nitrate** ;; **Nitrogen-fixing** – nitrogen gas → **ammonium** (nitrogen compounds) ;; **Denitrifying** – nitrate → **nitrogen gas**
+Nitrogen cycle: how does nitrogen get from dead plants and animals back into new plants? :: **Decomposers** make ammonium ;; **Nitrifying bacteria** turn it into nitrite, then nitrate ;; Roots **absorb nitrate** (active transport)
+Nitrifying bacteria: the two steps, in order? :: **Ammonium → nitrite** ;; **Nitrite → nitrate**
+Nitrite or nitrate: which one do plants absorb? :: **Nitrate** ;; (Nitr**i**te comes in the middle)
+What do plants use nitrate for? :: Making **amino acids** ;; Joined into **proteins** for growth
+Which bacteria need oxygen, and which work without it? :: **Nitrifying** – need oxygen ;; **Denitrifying** – no oxygen (waterlogged soil)
+Why are nitrates lower in waterlogged soil? :: No oxygen, so **nitrifying** bacteria make **less** nitrate ;; **Denitrifying** bacteria turn nitrate into **nitrogen gas**
+Where do nitrogen-fixing bacteria live? :: In the **soil** ;; In the **root nodules** of legumes (peas, beans, clover)
+Two ways nitrogen gas becomes useful to plants, without fertiliser? :: **Nitrogen-fixing bacteria** ;; **Lightning**
+Soil is sterilised, then ammonium is added. Why is no nitrate made? :: Heat **kills the nitrifying bacteria** ;; So ammonium is not turned into nitrite, then nitrate
+## Carbon cycle
+Carbon cycle: the only process that takes CO₂ out of the air into living things? :: **Photosynthesis**
+Carbon cycle: the processes that put CO₂ back into the air? :: **Respiration** (plants, animals and decomposers) ;; **Combustion** (burning)
+Carbon cycle: how does carbon get from plants into animals? :: By **feeding** ;; As **carbohydrates, fats and proteins**
+Carbon cycle: what do decomposers do to dead matter? :: **Digest** it, then **respire** ;; Which releases **CO₂**
+Carbon cycle: how does carbon get locked away for millions of years? :: Dead organisms **don't decay** ;; They become **fossil fuels**
+Carbon cycle: how does cutting down and burning trees raise CO₂? :: Burning **releases** CO₂ ;; Fewer trees, so **less photosynthesis** removes it
+
+# 0 Must learn: fermenters
+What is an industrial fermenter? :: A large, **sterile** container ;; Used to grow **microorganisms** in the **best conditions** to make a useful product
+Fermenter: the six conditions that are controlled? :: **Sterile** (aseptic) ;; **Nutrients** ;; **Temperature** ;; **pH** ;; **Oxygen** ;; **Stirring** (agitation)
+Fermenter: how is it kept sterile, and why? :: Cleaned with **steam** first, and air is **filtered** ;; Stops **other microorganisms competing** or contaminating the product
+Fermenter: why does it need cooling, and what does it? :: **Respiration releases heat** ;; A **water jacket** removes it, so **enzymes don't denature**
+Fermenter: why must the pH be kept at the optimum? :: So **enzymes work fastest** ;; And don't **denature**
+Fermenter: why are air and nutrients added? :: Air – **oxygen** for **aerobic respiration** ;; Nutrients – for **respiration and growth**
+Fermenter: why are the contents stirred? :: Spreads **heat, oxygen and nutrients evenly** ;; Stops microorganisms **settling at the bottom**
+Fermenter or glasshouse: what grows in each? :: Fermenter – **microorganisms** (bacteria, fungi) ;; Glasshouse – **crop plants**

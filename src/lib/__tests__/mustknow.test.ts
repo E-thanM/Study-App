@@ -46,6 +46,15 @@ describe('Must know (exact facts for the three sciences)', () => {
     expect(all('set').find((s) => s.title === 'Knowledge fixes – June 2023 Paper 1 – linked facts')!.terms).toHaveLength(14);
   });
 
+  it('adds the biology paper mistakes and the two topics to learn from scratch', async () => {
+    await autoInstallStarter(decks);
+    const terms = (title: string) => all('set').find((s) => s.folder === 'Biology' && s.title === title)?.terms.length;
+    expect(terms('Knowledge fixes – June 2022 Paper 2')).toBe(15);
+    expect(terms('0 Must learn: nitrogen and carbon cycles – Nitrogen cycle')).toBe(10);
+    expect(terms('0 Must learn: nitrogen and carbon cycles – Carbon cycle')).toBe(6);
+    expect(terms('0 Must learn: fermenters')).toBe(8);
+  });
+
   it('takes installed cards that are not in the mock out of these sections only', async () => {
     const chem = decks[1];
     const gone = parseStarter('chemistry', fs.readFileSync('src/content/retired/chemistry.txt', 'utf8')).notes;
