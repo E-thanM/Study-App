@@ -84,6 +84,7 @@ Give disadvantages of using robots in manufacturing. :: High initial cost, need 
 What is the Internet of Things (IoT)? :: Everyday products connected to the internet that send and receive data, e.g. smart thermostats, smart speakers, fitness trackers
 What is crowdfunding? :: Raising money for a new product from many members of the public online (e.g. Kickstarter) – also tests market demand before manufacture
 What is mass customisation? :: Mass-producing products that can be individually personalised for each customer, using flexible CAD/CAM (e.g. custom trainers)
+What is a disruptive technology? :: A new technology that unexpectedly replaces an established one, e.g. smartphones, e-commerce; 3D printing and robotics are disrupting manufacturing
 
 # 4 Design thinking and communication
 What is an isometric drawing? :: A 3D drawing with vertical lines and horizontal lines at 30°
@@ -92,6 +93,7 @@ What is an exploded view? :: A drawing showing parts of a product separated to s
 What is a working drawing? :: A detailed technical drawing with dimensions, scale and materials for manufacture
 Give benefits of CAD. :: Accurate, easy to modify, can be shared electronically, 3D modelling and virtual testing, links to CAM, rendering
 Give drawbacks of CAD. :: Expensive software and training; time to learn; files can be corrupted; can stifle creativity
+What is CAE? :: **Computer-aided engineering** – using software to test and simulate a design (e.g. stress) before it is made
 What is modelling and why is it used? :: Making 3D prototypes (card, foam, 3D print) to test ideas, proportion, ergonomics and function before final manufacture
 
 ## Approaches to design
@@ -111,6 +113,7 @@ State the conventions for dimensioning a working drawing. :: In millimetres (no 
 What does a scale of 1:2 mean on a drawing? :: The drawing is half the real size (1 mm on the drawing = 2 mm in real life); 2:1 means twice real size
 What is the difference between a mock-up and a prototype? :: Mock-up – a quick model to show size/appearance (may not work) ;; Prototype – a working model to test function before manufacture
 What is virtual modelling? :: Creating a 3D model in CAD to view it from all angles, render it realistically, test it (e.g. stress analysis, simulation) before making anything
+What is mathematical modelling in design? :: Using calculations or formulae to predict how a design will perform (e.g. size, cost, load) before making it
 
 # 5 Material considerations – categories
 What are the main types of paper and board? :: Copier paper, cartridge paper, tracing paper, bleed-proof paper, card, corrugated card, duplex board, foil-backed board, foam board, solid white board
@@ -142,6 +145,7 @@ Give properties and uses of polypropylene. :: Tough, flexible, chemical resistan
 ## More properties
 C: {{c1::Tensile}} strength is the ability to resist being pulled apart; {{c2::compressive}} strength is the ability to resist being squashed.
 C: {{c1::Density}} is the mass of a material per unit volume (mass ÷ volume).
+What does a high strength-to-weight ratio mean? :: The material is strong for its weight, e.g. carbon fibre, aluminium alloys – useful for aircraft and bikes
 C: {{c1::Brittleness}} means a material breaks or shatters suddenly without bending (e.g. glass, cast iron, acrylic).
 
 ## Selecting materials
@@ -177,10 +181,13 @@ What is glass reinforced plastic (GRP)? :: Glass fibre matting set in polyester 
 
 # 6 Technical understanding – energy and systems
 How is electricity generated from fossil fuels? :: Burning coal/oil/gas heats water into steam → turns turbines → generators
+How is electricity transferred to homes? :: Through the **National Grid** ;; transformers **raise the voltage** so less energy is lost as heat in the cables, then **lower it** so it is safe to use
 Name renewable energy sources. :: Solar, wind, hydroelectric, tidal, wave, geothermal, biomass
 Compare batteries: alkaline vs rechargeable. :: Alkaline – single use, cheap, disposal issues ;; Rechargeable (Li-ion, NiMH) – reusable, more expensive, better for environment
 What is a system diagram? :: Input → process → output (with feedback)
 Give examples of input components. :: Switches, light-dependent resistor (LDR), thermistor, pressure sensor, microphone
+What does an infra-red (PIR) sensor do? :: Detects the infra-red (heat) given off by a moving person or animal ;; Burglar alarms, automatic lights
+What is a time-delay switch? :: Keeps a circuit on (or off) for a set time after it is pressed ;; Stairwell lights
 Give examples of process components. :: Microcontroller (PIC/Arduino/micro:bit), timer (555), counter, logic gates
 Give examples of output components. :: LED, buzzer, speaker, motor, bulb, solenoid, LCD screen
 What is a microcontroller? :: A small programmable computer on a single chip that processes inputs and controls outputs
@@ -330,6 +337,7 @@ What are registration marks? :: Cross-hair marks printed outside the trim area �
 
 ## Cutting, scoring and forming
 What is die cutting? :: A press uses a steel-rule die (sharp blades to cut, blunt rules to crease) to cut and crease packaging nets in one action – used in high-volume production
+What is vinyl cutting? :: A computer-controlled blade cuts shapes from self-adhesive vinyl ;; Signs, stickers, vehicle graphics
 Why should card be scored before folding? :: Gives a clean, accurate, straight fold and stops the card cracking or creasing in the wrong place
 What is a net (development)? :: A flat shape that folds up to make a 3D form such as a box – includes glue tabs and flaps
 
@@ -355,6 +363,7 @@ Give properties and uses of mahogany. :: Reddish-brown, fairly easy to work, dur
 
 ## Manufactured boards in detail
 Give properties and uses of plywood. :: Odd number of veneers glued with grain at 90° to each other – strong in all directions, stable, doesn't split ;; Furniture, flooring, boat building (marine ply), shelving
+What is blockboard? :: Strips of softwood glued side by side between two outer veneers – strong and stable ;; Doors, shelves, table tops
 Give properties and uses of chipboard. :: Wood chips bonded with resin – cheap, stable, but weak, crumbles at edges and swells when wet; often veneered or melamine faced ;; Kitchen units, worktops, flat-pack furniture
 What is OSB (oriented strand board)? :: Large wood strands layered in different directions and bonded with resin – strong, cheap ;; Building sheathing, flooring, hoarding
 
@@ -395,6 +404,7 @@ How much carbon does mild steel contain? :: About 0.15–0.35% carbon
 Give properties and uses of high-carbon (tool) steel. :: About 0.7–1.4% carbon – very hard and can be hardened and tempered, but less ductile ;; Chisels, files, saw blades, screwdrivers, drill bits
 Give properties and uses of cast iron. :: 2–4% carbon – hard, brittle, strong in compression, casts well, rusts ;; Vices, engine blocks, manhole covers, cookware, machine beds
 Give properties and uses of stainless steel. :: Steel alloyed with chromium (at least about 10.5%) and nickel – hard, tough, does not rust, hygienic ;; Cutlery, sinks, surgical tools, kitchen equipment
+What are superalloys? :: Alloys (often nickel-based) that stay strong and resist corrosion at very high temperatures ;; Jet engine turbine blades
 
 ## Non-ferrous metals and alloys
 Give properties and uses of copper. :: Excellent conductor of heat and electricity, ductile, malleable, corrosion resistant ;; Electrical wire, PCB tracks, water pipes, saucepan bases
@@ -435,6 +445,7 @@ Give properties and uses of HDPE. :: Stiff, strong, tough, chemical and water re
 Give properties and uses of LDPE. :: Soft, flexible, tough, chemical resistant (code 4) ;; Carrier bags, squeezy bottles, cling film, cable insulation
 Give properties and uses of PVC. :: Rigid uPVC – tough, weather and chemical resistant ;; Window frames, pipes, guttering ;; Flexible PVC (with plasticiser) – cable insulation, raincoats, flooring
 Give properties and uses of ABS. :: Tough, high impact strength, scratch resistant, glossy finish ;; Lego, phone and kettle casings, vacuum cleaner bodies, 3D printing filament
+What is TPE (thermoplastic elastomer)? :: A rubbery thermoforming polymer – flexible, returns to shape, tear resistant, can be recycled ;; Car parts, casings for remote controls
 
 ## Thermosetting polymers – properties and uses
 Give properties and uses of epoxy resin. :: Very strong adhesive and casting resin, good electrical insulator, chemical resistant ;; Adhesives (e.g. Araldite), matrix for carbon fibre, PCB coating
@@ -503,6 +514,7 @@ Give types of fastening for textile products and a use for each. :: Zip (jeans, 
 Name methods of dyeing fabric. :: Immersion dyeing (yarn or fabric dipped in dye), tie-dye, batik (hot wax resist), dip dyeing, cold-water and fibre-reactive dyes
 What is rotary screen printing? :: Fabric passes under cylindrical mesh screens (one per colour) with ink inside – continuous, fast printing for mass production
 What is dye sublimation printing? :: Dye is printed onto paper, then heat turns it to gas which bonds into polyester fabric – vivid, permanent, full-colour designs (sportswear)
+How are garments pressed in industry? :: Automated presses flatten fabric with heat, steam and pressure ;; a **steam dolly** blows steam through a finished garment on a body-shaped form to remove creases
 
 ## Finishes for textiles
 Give chemical finishes for fabrics and their effects. :: Stain resistant (e.g. Teflon coating), water repellent, flame retardant (e.g. Proban), crease resistant/easy-care, anti-static, antibacterial, shrink resistant, moth-proofing
@@ -519,6 +531,7 @@ What does the RoHS directive do? :: Restriction of Hazardous Substances – limi
 ## Electrical principles
 C: Ohm's law: voltage (V) = {{c1::current (I)}} × {{c2::resistance (R)}}.
 State the units of voltage, current and resistance. :: Voltage – volts (V) ;; Current – amps (A) or milliamps (mA) ;; Resistance – ohms (Ω)
+What do the prefixes micro, milli, kilo and mega mean? :: Micro (µ) = ÷ 1 000 000 ;; Milli (m) = ÷ 1000 ;; Kilo (k) = × 1000 ;; Mega (M) = × 1 000 000
 Calculate the current through a 450 Ω resistor connected to 9 V. :: I = V ÷ R = 9 ÷ 450 = **0.02 A (20 mA)**
 C: Electrical power (W) = {{c1::voltage}} × {{c2::current}}.
 Calculate the total resistance of 220 Ω and 330 Ω in series. :: R = R1 + R2 = 220 + 330 = **550 Ω**
@@ -545,13 +558,16 @@ Calculate the gear ratio and output speed: driver 20 teeth, driven 60 teeth, inp
 How is the ratio of a compound gear train calculated? :: Multiply the ratios of each stage together
 C: The principle of moments: effort × distance from fulcrum = {{c1::load × distance from fulcrum}}.
 C: Velocity ratio = distance moved by {{c1::effort}} ÷ distance moved by {{c2::load}}.
+A conveyor belt moves a part 12 m in 30 s. Calculate its speed. :: Speed = distance ÷ time = 12 ÷ 30 = **0.4 m/s**
 
 # 16 Maths skills for D&T
 
 ## Units, area and volume
-Calculate the area of a circle 100 mm in diameter. :: r = 50 mm; A = πr² = 3.142 × 2500 ≈ **7854 mm²**
-Calculate the volume of a cylinder of radius 20 mm and height 100 mm. :: V = πr²h = 3.142 × 400 × 100 ≈ **125 664 mm³**
+Calculate the area of a circle 100 mm in diameter. :: r = 50 mm; A = πr² = π × 2500 ≈ **7854 mm²**
+Calculate the volume of a cylinder of radius 20 mm and height 100 mm. :: V = πr²h = π × 400 × 100 ≈ **125 664 mm³**
+Calculate the area of a triangle with base 120 mm and height 50 mm. :: A = ½ × base × height = ½ × 120 × 50 = **3000 mm²**
 C: Mass = {{c1::density}} × {{c2::volume}}.
+A model is enlarged so every length is 3 times bigger. What happens to its surface area and volume? :: Area × 3² = **9 times** bigger ;; Volume × 3³ = **27 times** bigger
 
 ## Materials and cost calculations
 How many 50 × 80 mm pieces can be cut from a 600 × 400 mm sheet? :: 600 ÷ 50 = 12 and 400 ÷ 80 = 5 ;; 12 × 5 = **60 pieces** (ignoring cutting waste)
@@ -564,15 +580,18 @@ C: Break-even point (units) = fixed costs ÷ ({{c1::selling price per unit}} −
 ## Geometry, scale and tolerance
 A drawing is at a scale of 1:5. A line measures 40 mm. What is the real length? :: 40 × 5 = **200 mm**
 A dimension is 25 ± 0.2 mm. What are the upper and lower limits? :: Upper **25.2 mm**, lower **24.8 mm**
+Write 0.00045 m in standard form. :: **4.5 × 10⁻⁴ m**
 
 ## Handling data
 Find the mean, median, mode and range of 3, 5, 5, 8, 9. :: Mean = 30 ÷ 5 = **6** ;; Median = **5** ;; Mode = **5** ;; Range = 9 − 3 = **6**
+In a survey, 9 out of 40 users choose blue. What angle is this on a pie chart? :: 9 ÷ 40 × 360 = **81°**
 
 # 17 Exam technique
 
 ## The exam
 How is OCR GCSE D&T (J310) assessed? :: **Principles of Design and Technology** written paper – 2 hours, 100 marks, 50% ;; **Iterative Design Challenge** (NEA) – 100 marks, 50%
-What minimum proportion of exam marks assess maths and science? :: At least **15%** maths and at least **10%** science applied to design and technology
+How is the J310 written paper split into sections? :: **Section A** – 55 marks, mainly core knowledge ;; **Section B** – 45 marks, in-depth questions on materials, technical understanding and manufacturing, set around a product ;; Each section has one extended-response question
+What minimum proportion of exam marks assess maths and science? :: At least **15%** of the marks assess maths ;; Science is tested too, but OCR sets no minimum percentage for it
 
 ## Command words
 What does 'State', 'Give' or 'Identify' require? :: A short, precise answer – no explanation needed

@@ -104,7 +104,7 @@ aufregend :: exciting
 bequem :: comfortable
 praktisch :: practical
 schrecklich :: terrible
-(viel) zu teuer :: (much too) expensive
+(viel) zu teuer :: (much) too expensive
 unpraktisch :: impractical
 Ich brauche ... :: I need ...
 Ich möchte ... :: I would like ...
@@ -173,7 +173,7 @@ Wir werden ... :: We will ...
 Ich würde ... :: I would ...
 Wir würden ... :: We would ...
 in den (Sommer)ferien :: in the (summer) holidays
-in der Zukunft :: in future
+in der Zukunft :: in the future
 nach den Prüfungen :: after the exams
 nächstes Jahr :: next year
 zu Hause bleiben. :: stay at home.

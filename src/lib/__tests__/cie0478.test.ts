@@ -10,9 +10,9 @@ const NAME = 'Computer Science::Cambridge IGCSE 0478';
 const plain = deck.notes.map((n) => `${n.front} ${n.back}`).join('\n').replace(/<[^>]+>/g, ' ').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 
 describe('Cambridge IGCSE Computer Science 0478 deck', () => {
-  it('covers all ten syllabus topics with unique cards', () => {
+  it('covers all ten syllabus topics, plus the fixes section, with unique cards', () => {
     expect(deck.name).toBe(NAME);
-    expect(deck.topics.map((t) => t.split(' ')[0])).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']);
+    expect(deck.topics.map((t) => t.split(' ')[0])).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'Knowledge']);
     const fronts = deck.notes.map((n) => n.front);
     expect(new Set(fronts).size).toBe(fronts.length);
     expect(deck.notes.length).toBeGreaterThan(250);

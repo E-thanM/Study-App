@@ -188,6 +188,7 @@ In the magnesium oxide experiment, why is the crucible lid lifted from time to t
 In the magnesium oxide experiment, why is the crucible heated to constant mass? :: To make sure all the magnesium has reacted
 Why might the mass of magnesium oxide obtained be lower than expected? :: Some magnesium oxide smoke escaped when the lid was lifted, or not all the magnesium reacted
 Describe how to find the formula of copper(II) oxide by reduction. :: Weigh a tube containing copper(II) oxide; pass hydrogen or methane over it and heat strongly (burn off excess gas at the end); heat to constant mass; let it cool in the gas stream; reweigh ;; mass lost = mass of oxygen; work out mole ratio Cu : O
+How can you find the formula of water by experiment? :: Pass dry hydrogen over hot copper(II) oxide and collect the water made ;; mass lost by the copper(II) oxide = mass of **oxygen** ;; mass of water − mass of oxygen = mass of **hydrogen** ;; divide by 16 and 1 to get the ratio H : O = 2 : 1
 In the reduction of copper(II) oxide, what colour change is seen? :: Black to pink-brown (copper)
 In the reduction of copper(II) oxide, why is the copper left to cool in the gas stream? :: To stop the hot copper reacting with oxygen in the air and being re-oxidised
 In the reduction of copper(II) oxide, why is the excess hydrogen burned off? :: So unburned hydrogen does not escape into the room, where it could form an explosive mixture with air
@@ -364,6 +365,8 @@ Why does sodium melt when it reacts with water? :: The reaction is exothermic an
 What colour does universal indicator turn in the solution left after sodium reacts with water, and why? :: Blue/purple – the solution is alkaline because it contains hydroxide ions (sodium hydroxide)
 How do differences in the reactions with water show the order of reactivity of Li, Na and K? :: The more vigorous the reaction, the more reactive the metal ;; K > Na > Li
 Why are group 1 metals stored under oil? :: To stop them reacting with oxygen and water vapour in the air
+What do you see when lithium, sodium and potassium are freshly cut in air, and what does it show? :: The shiny surface goes dull as the metal reacts with oxygen to form a metal oxide ;; Potassium tarnishes fastest and lithium slowest – reactivity increases down the group
+Write the balanced equation for sodium reacting with oxygen in air. :: 4Na + O₂ → 2Na₂O
 Describe the physical properties of group 1 metals. :: Soft (can be cut with a knife), shiny when freshly cut but tarnish quickly, low density, low melting points
 How does the melting point of group 1 metals change down the group? :: It decreases
 Explain why potassium is more reactive than sodium. (4 marks) :: Potassium atoms have more electron shells ;; outer electron is further from the nucleus and more shielded ;; weaker attraction to the nucleus ;; so the outer electron is lost more easily
@@ -501,8 +504,9 @@ What is the pH scale? :: 0–14; below 7 acidic, 7 neutral, above 7 alkaline
 What ions do acids and alkalis produce in water? :: Acids – H⁺ ions; alkalis – OH⁻ ions
 What is the ionic equation for neutralisation? :: H⁺ + OH⁻ → H₂O
 Define an acid and a base in terms of protons. :: Acid – proton (H⁺) donor ;; Base – proton acceptor
-Describe how to carry out an acid–alkali titration. :: Pipette a known volume of alkali into a conical flask, add indicator; fill burette with acid; add acid until the indicator just changes colour; record volume; repeat until concordant results (within 0.10 cm³)
-Give the colours of universal indicator across the pH scale. :: pH 1–3 red (strong acid) ;; 4–6 orange/yellow (weak acid) ;; 7 green (neutral) ;; 8–10 blue (weak alkali) ;; 11–14 purple (strong alkali)
+Describe how to carry out an acid–alkali titration. :: Pipette a known volume of alkali into a conical flask, add indicator; fill burette with acid; add acid until the indicator just changes colour; record volume; repeat until concordant results (within 0.20 cm³)
+Give the colours of universal indicator across the pH scale. :: pH 0–3 red (strong acid) ;; 4–6 orange/yellow (weak acid) ;; 7 green (neutral) ;; 8–10 blue (weak alkali) ;; 11–14 purple (strong alkali)
+How do you use universal indicator to find an approximate pH? :: Add a few drops to the solution (or dip in the paper) ;; match the colour to a **pH chart**
 Why is universal indicator not used in titrations? :: It changes colour gradually through many colours, so there is no sharp end point
 What is the colour change at the end point when acid is added from a burette to alkali with phenolphthalein? :: Pink to colourless
 What is the colour change at the end point when acid is added to alkali with methyl orange? :: Yellow to orange (red when excess acid)

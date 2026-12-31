@@ -258,6 +258,7 @@ Function and source of vitamin D? :: Absorption of calcium for bones and teeth (
 Function and source of calcium? :: Strong bones and teeth, blood clotting; milk, cheese
 Function and source of iron? :: Making haemoglobin (prevents anaemia); red meat, spinach
 Why do we need dietary fibre? :: Gives bulk to food so it can be pushed through the gut by peristalsis – prevents constipation
+Give two sources of dietary fibre. :: Vegetables and wholemeal bread (also fruit, beans)
 Why do energy requirements vary? :: With activity level, age and pregnancy (also sex and body size)
 Name the organs of the alimentary canal in order. :: Mouth → oesophagus → stomach → small intestine (duodenum, ileum) → large intestine (colon, rectum) → anus
 Which organs produce digestive juices but food does not pass through? :: Salivary glands, pancreas and liver (gall bladder stores bile)
@@ -369,7 +370,7 @@ Describe what happens during inhalation. :: External intercostal muscles contrac
 Describe what happens during exhalation. :: Intercostal muscles relax, ribs move down and in; diaphragm relaxes and domes up; volume decreases, pressure increases, air is forced out
 How are alveoli adapted for gas exchange? :: Huge surface area; walls one cell thick (short diffusion distance); moist; surrounded by many capillaries (good blood supply keeps a steep concentration gradient); ventilation
 Give the effects of smoking on the lungs. :: Tar damages cilia and coats alveoli; carbon monoxide reduces oxygen carried by haemoglobin; causes COPD (emphysema, bronchitis), lung cancer and coronary heart disease
-What does carbon monoxide in cigarette smoke do? :: Binds irreversibly to haemoglobin, reducing the oxygen-carrying capacity of the blood
+What does carbon monoxide in cigarette smoke do? :: Binds to haemoglobin much more strongly than oxygen does, reducing the oxygen-carrying capacity of the blood
 How does exercise affect breathing? :: Breathing rate and depth increase to supply more oxygen for respiration and remove CO₂
 ## Plants – extra detail
 By what process do gases enter and leave a leaf? :: Diffusion (down concentration gradients through stomata and air spaces)
@@ -410,6 +411,7 @@ Give control variables in the exercise and breathing practical. :: Same person (
 Explain why breathing rate and depth increase during exercise. :: Muscles respire faster, needing more oxygen and producing more CO₂; faster deeper breathing increases gas exchange to supply O₂ and remove CO₂
 What is recovery time? :: The time taken for breathing rate (or heart rate) to return to the resting rate after exercise – shorter in fitter people
 Give a safety precaution in the exercise practical. :: Check the person is healthy (e.g. no asthma); stop if they feel unwell; exercise on a non-slip surface
+How can you show that exhaled air contains carbon dioxide? :: Breathe out through a straw into limewater – it turns cloudy (wear eye protection; do not suck the limewater up)
 
 # 2h Transport
 Why do multicellular organisms need transport systems? :: Small surface area to volume ratio – diffusion alone is too slow to supply all cells
@@ -737,6 +739,7 @@ How can a mutation in a gene change a protein? :: Changes the base sequence, whi
 Why do most mutations have no effect? :: They may occur in non-coding DNA, or the changed triplet may still code for the same amino acid
 ## Genetics – extra detail
 What is monohybrid inheritance? :: Inheritance of a single characteristic controlled by one gene
+What is polygenic inheritance? :: When a characteristic is controlled by many genes, not just one – most characteristics are polygenic
 How do you draw a genetic diagram? :: Parent phenotypes → parent genotypes → gametes (circled) → Punnett square of offspring genotypes → offspring phenotypes and ratio
 What is the expected ratio of offspring from Aa × aa? :: 1 : 1 (heterozygous dominant : homozygous recessive)
 What offspring result from AA × aa? :: All Aa – all show the dominant phenotype
@@ -782,6 +785,7 @@ Why don't antibiotics cure viral infections? :: Viruses live inside cells and ha
 
 # 4 Ecology and environment
 Define population, community, habitat and ecosystem. :: Population – all organisms of one species in an area ;; Community – all populations in an area ;; Habitat – where an organism lives ;; Ecosystem – a community and its physical environment interacting
+What is biodiversity? :: The range (variety) of different species living in an ecosystem
 How do you use a quadrat to estimate population size? :: Place quadrats randomly (random coordinates); count organisms in each; mean per quadrat × (total area ÷ quadrat area)
 How do you use a quadrat to investigate distribution along a gradient? :: Place quadrats at regular intervals along a transect (tape measure) and record organisms and abiotic factors at each point
 Name some biotic and abiotic factors affecting populations. :: Biotic – predators, competition, disease, food ;; Abiotic – temperature, light, water, pH, soil minerals, CO₂/O₂
@@ -804,6 +808,7 @@ Worked example: mean 6 daisies per 0.25 m² quadrat, field 400 m². Population? 
 How can you improve the accuracy of a quadrat population estimate? :: Use more quadrats (larger sample) and calculate a mean
 What is percentage cover? :: The percentage of a quadrat's area covered by a species – used when individual plants are hard to count (e.g. grass)
 What is a belt transect? :: Placing quadrats continuously or at regular intervals along a line to study how distribution changes across a habitat
+How do you use quadrats to measure biodiversity? :: Place quadrats randomly; count the number of different species and how many of each; repeat with same-size quadrats and compare areas
 Give abiotic factors that might be measured along a transect. :: Light intensity (light meter), soil moisture, soil pH, temperature
 Why is a transect used instead of random sampling? :: There is a gradient (change in conditions) across the area, e.g. from shade to open ground or from sea to land
 Give safety precautions in fieldwork. :: Wear gloves/wash hands (soil, plants, animal waste); be aware of water/tides; avoid hazardous plants and animals; work in groups
@@ -921,6 +926,7 @@ Why is water quality monitored in fish farms? :: Oxygen levels, temperature and 
 Why is disease a problem in fish farms and how is it controlled? :: Fish are crowded, so disease spreads quickly; controlled by antibiotics, pesticides or biological control (e.g. wrasse eating sea lice)
 Why are fish of different sizes or ages kept separately? :: To stop larger fish eating smaller ones (intraspecific predation)
 Why are farmed fish fed a high-protein diet? :: For fast growth – protein is used to make new tissue
+How often are farmed fish fed, and why? :: Small amounts of food, often – so the fish eat it all and less is wasted or left to pollute the water
 Give a disadvantage of fish farming. :: Waste and uneaten food cause water pollution (eutrophication); disease and parasites spread to wild fish; antibiotic overuse
 ## Selective breeding – extra detail
 Describe the steps in selective breeding. :: Choose parents with the desired characteristic; breed them; select the best offspring; breed these together; repeat over many generations

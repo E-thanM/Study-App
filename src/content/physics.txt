@@ -323,9 +323,12 @@ C: Ultraviolet is used in {{c1::fluorescent lamps}}.
 C: X-rays are used for {{c1::observing the internal structure of objects and materials}}, including medical imaging.
 C: Gamma rays are used for {{c1::sterilising food and medical equipment}} and the detection and treatment of {{c2::cancer}}.
 C: Excessive exposure to microwaves causes {{c1::internal heating of body cells}}.
+How can you protect yourself from microwaves and infrared? :: Microwaves – ovens have metal shielding to stop them escaping ;; Infrared – wear insulating clothing or gloves
 C: Excessive exposure to infrared causes {{c1::skin burns}}.
 C: Excessive exposure to ultraviolet damages {{c1::surface cells and eyes}}, leading to {{c2::skin cancer}} and eye conditions.
+How can you protect yourself from ultraviolet? :: Wear sun cream, sunglasses and clothing, and stay out of strong sunlight
 C: Excessive exposure to X-rays and gamma rays causes {{c1::mutation or damage to cells}} in the body.
+How can you protect yourself from X-rays and gamma rays? :: Use lead shielding, keep your distance and keep the exposure time short
 How do microwaves heat food? :: They are absorbed by water molecules in the food, which vibrate more, increasing the thermal energy
 How does an X-ray image of a broken bone form? :: X-rays pass through soft tissue but are absorbed by bone, so bones show up as pale shadows on the detector
 How do night-vision cameras work? :: They detect the infrared radiation emitted by warm objects such as people and animals
@@ -955,7 +958,7 @@ Calculate: convert 3.2 MW into watts and 450 nm into metres. :: 3.2 MW = 3.2 × 
 How do you write 0.00045 in standard form? :: **4.5 × 10⁻⁴** (move the decimal point 4 places to the right, so the power is −4)
 How do you write 36 000 000 in standard form? :: **3.6 × 10⁷**
 ## Equations: recall and rearrange
-What should you do if you cannot remember whether an equation is given? :: Learn every equation in the specification – the paper only prints a few, and "know and use" equations are never given
+What should you do if you cannot remember whether an equation is given? :: In the summer 2027 exam you get an **equation booklet** with the equations you need ;; You must still choose the right one, know the symbols and units, and rearrange it ;; Ask your teacher if your mock includes it
 Which equations are usually printed on the formulae page of 4PH1 papers (but are still worth learning)? :: v² = u² + 2as ;; f = 1/T ;; P = W/t ;; E = I × V × t ;; p₁V₁ = p₂V₂ and p₁/T₁ = p₂/T₂ ;; F = (mv − mu)/t ;; v = 2πr/T ;; ΔQ = m × c × ΔT
 Rearrange V = I × R to find I and R. :: I = V ÷ R ;; R = V ÷ I
 Rearrange P = I × V to find the current. :: I = P ÷ V

@@ -1,5 +1,10 @@
 @deck History
 @board Edexcel GCSE History (1HI0) – Medicine, Elizabethan England, Cold War, Weimar & Nazi Germany
+@renamed How is 'Explain two consequences of…' (8 marks) marked? => How is 'Explain one consequence of…' (4 marks) marked?
+@renamed How do you answer the Elizabethan (c) 16-mark question? => How do you answer the Elizabethan Q3/Q4 16-mark question?
+@renamed How do you answer the Elizabethan (b) 12-mark 'Explain why…'? => How do you answer the Elizabethan Q2 12-mark 'Explain why…'?
+@renamed How is the Elizabethan (a) 'Describe two features' marked? => How is the Elizabethan Q1 'Describe one feature' marked?
+@renamed How is 'Describe two features of…' (4 marks) marked? => How is 'Describe one feature of…' (2 marks) marked?
 
 # Paper 1 Medicine in Britain c1250–present
 ## c1250–1500 Medieval
@@ -130,8 +135,8 @@ Why was Vesalius' 'On the Fabric of the Human Body' (1543) significant? :: He di
 Why did English barber-surgeons being allowed to dissect four executed criminals a year (from 1540) matter? :: It meant surgeons could study real human anatomy ;; **Significance:** shows attitudes to dissection were changing as the Church's control weakened, which helped Vesalius' ideas to spread to England.
 Why was Harvey's bandage experiment important evidence? :: He tied a bandage round an arm and showed that the veins swelled below it, and that valves in the veins let blood flow only towards the heart ;; **Significance:** direct, repeatable evidence that blood circulates, which disproved Galen's idea that blood was made in the liver and used up like fuel.
 Why was William Harvey significant even though his discovery did not change treatment straight away? :: He published 'De Motu Cordis' in 1628 showing that the heart pumps blood round the body in one direction ;; As physician to James I and Charles I his ideas had respect ;; **Significance:** it disproved Galen again and encouraged experiment; in the long term it led to blood transfusions and injecting medicine into the bloodstream, but bloodletting carried on because the discovery offered no cure.
-Why is the Great Plague of 1665 an example of both continuity and change? :: Continuity: the same explanations (God, miasma, planets) and treatments (prayer, herbs, posies, bloodletting) as the Black Death ;; Change: more organised action – infected houses were shut up with a red cross and 'Lord have mercy upon us', guarded by watchmen for 40 days; plague doctors wore beaked masks filled with herbs; about 100,000 people died ;; **Significance:** new knowledge of anatomy had not produced new ways of dealing with infectious disease, because the cause was still unknown.
-Why did shutting up infected houses in 1665 cause problems? :: Healthy people were locked in with the sick for 40 days, which spread infection and caused hardship ;; Some people escaped ;; **Significance:** well-meaning government action without knowing the real cause (fleas) could not stop the plague.
+Why is the Great Plague of 1665 an example of both continuity and change? :: Continuity: the same explanations (God, miasma, planets) and treatments (prayer, herbs, posies, bloodletting) as the Black Death ;; Change: more organised action – infected houses were shut up with a red cross and 'Lord have mercy upon us', guarded by watchmen for a month; plague doctors wore beaked masks filled with herbs; about 100,000 people died ;; **Significance:** new knowledge of anatomy had not produced new ways of dealing with infectious disease, because the cause was still unknown.
+Why did shutting up infected houses in 1665 cause problems? :: Healthy people were locked in with the sick for a month, which spread infection and caused hardship ;; Some people escaped ;; **Significance:** well-meaning government action without knowing the real cause (fleas) could not stop the plague.
 Was the Renaissance a turning point in medicine? :: **Mostly no** ;; Change: Vesalius (1543), Harvey (1628), Sydenham's observation, the Royal Society (1660) and printing challenged Galen and encouraged experiment ;; Continuity: humours, miasma and religious ideas were still believed; treatments (bloodletting, herbs) and plague responses barely changed ;; **Judgement:** it began a change in attitudes, but no new cures or explanation of disease followed until germ theory (1861).
 
 ## c1700–c1900 18th & 19th centuries
@@ -211,7 +216,7 @@ What were the 'five giants' in the Beveridge Report (1942)? :: Want, Disease, Ig
 C: The NHS was launched on {{c1::5 July 1948}} by Health Minister {{c2::Aneurin Bevan}}.
 Why did many doctors oppose the NHS? :: Feared losing income and independence – Bevan won the BMA over by letting consultants keep private patients
 What was the impact of the NHS? :: Free GPs, hospitals and treatment for all; millions treated who couldn't afford it; improved health and life expectancy ;; Costs grew – prescription charges (1952)
-Give examples of government mass vaccination campaigns. :: Diphtheria (1942), polio (1950s), MMR (1988), HPV (2008), flu jabs for the elderly, COVID-19 (2020–21)
+Give examples of government mass vaccination campaigns. :: Diphtheria (1940; some textbooks say 1942), polio (1950s), MMR (1988), HPV (2008), flu jabs for the elderly, COVID-19 (2020–21)
 What was the Great Smog of 1952 and what did it lead to? :: Thick smog in London killed about 4 000 people (later estimates higher) ;; Led to the Clean Air Act 1956
 How has science and technology improved treatment since 1900? :: Mass-produced drugs, scanners, dialysis machines, radiotherapy, keyhole surgery, robotics, genetic tests
 C: Richard Doll and Austin Bradford Hill showed the link between smoking and lung cancer in {{c1::1950}}.
@@ -502,7 +507,7 @@ Why did England and Spain move from allies to enemies? :: At first they were all
 Why was privateering such a source of tension with Spain? :: Drake and others attacked Spanish treasure ships and ports with Elizabeth's secret backing ;; She invested in Drake's voyage and received about £160,000 from his treasure ;; **Significance:** it enriched England and its navy but angered Philip II, who saw it as piracy – one cause of the Armada.
 Why was the Treaty of Nonsuch (1585) effectively a declaration of war? :: Elizabeth agreed to send about 6,000 foot soldiers (and cavalry) under Robert Dudley, Earl of Leicester, to help the Dutch rebels ;; She feared Spain would control land close to England ;; **Significance:** Philip II saw English troops fighting Spain as an act of war – a major step towards the Armada. Dudley's poor leadership meant little was achieved.
 Why was Drake's raid on Cadiz (1587) significant? :: He destroyed about 30 ships and supplies, including barrel staves needed to store food and water ;; The Armada later had to use unseasoned wood, so its food and water rotted ;; **Significance:** it delayed the Armada by about a year, giving England time to prepare, and showed that Spain was vulnerable.
-Why were the fireships at Calais so important? :: On the night of 7 August 1588 the English sent burning ships into the Spanish fleet anchored off Calais ;; The Spanish panicked, cut their anchors and their defensive crescent formation broke up ;; **Significance:** the scattered ships were attacked at the Battle of Gravelines next day and the wind then pushed them north – the turning point of the Armada.
+Why were the fireships at Calais so important? :: On the night of 7 August 1588 (28 July in the old calendar) the English sent burning ships into the Spanish fleet anchored off Calais ;; The Spanish panicked, cut their anchors and their defensive crescent formation broke up ;; **Significance:** the scattered ships were attacked at the Battle of Gravelines next day and the wind then pushed them north – the turning point of the Armada.
 Why did the Armada suffer such heavy losses on its way home? :: The wind forced the fleet north, so it had to sail round Scotland and Ireland ;; Storms and rocks wrecked many damaged ships ;; **Significance:** the weather caused more losses than English guns, which made the English feel God was on their side – and shows luck as a factor in the victory.
 How far was the defeat of the Armada a turning point? :: Yes: it ended the invasion threat, boosted national pride and Elizabeth's popularity, and strengthened Protestantism and England's naval reputation ;; No: the war with Spain dragged on until 1604; Spain rebuilt its fleet and sent more armadas (1596, 1597); the war strained England's finances ;; **Judgement:** a great victory, but not the end of the Spanish threat.
 Which factor was most important in the Armada's defeat? :: English: better ships and gunnery, Drake's raid on Cadiz, the fireships ;; Spanish: a flawed plan (relying on meeting Parma's army with no deep-water port) and poor communication ;; Weather: storms wrecked the retreating fleet ;; **A strong argument:** the Spanish plan was flawed, but the fireships turned a stalemate into a defeat – so English tactics were decisive, with luck and the weather finishing the job.
@@ -688,7 +693,7 @@ Why did Gorbachev introduce 'new thinking'? :: Soviet economy was failing; spend
 What happened at the Geneva Summit (1985)? :: Reagan and Gorbachev's first meeting – no agreements but they built a good relationship
 What happened at the Reykjavik Summit (1986)? :: Nearly agreed to scrap nuclear weapons but failed because Reagan would not give up SDI
 C: The INF Treaty was signed in Washington in {{c1::December 1987}}.
-What did the INF Treaty do? :: Eliminated all intermediate-range nuclear missiles (500–5 500 km) in Europe – the first treaty to reduce nuclear weapons
+What did the INF Treaty do? :: Eliminated all US and Soviet ground-launched nuclear missiles with a range of 500–5 500 km – the first treaty to reduce nuclear weapons
 What did Gorbachev announce at the UN in December 1988? :: Cuts of 500 000 Soviet troops and that Eastern European countries could choose their own path (the end of the Brezhnev Doctrine)
 C: The Malta Summit between Bush and Gorbachev in {{c1::December 1989}} is often seen as the end of the Cold War.
 How did Gorbachev's new thinking affect Eastern Europe? :: He would not use force to keep communist governments in power, so people protested and communist regimes collapsed in 1989
@@ -983,9 +988,9 @@ Why was Kristallnacht (9–10 November 1938) a turning point? :: Triggered by th
 
 # Exam technique
 ## Overview of the papers
-What are the three Edexcel GCSE History papers and their weightings? :: Paper 1 Thematic study + historic environment (30%, 1h 15m, 52 marks) ;; Paper 2 Period study + British depth study (40%, 1h 45m, 64 marks) ;; Paper 3 Modern depth study (30%, 1h 20m, 52 marks)
+What are the three Edexcel GCSE History papers and their weightings? :: Paper 1 Thematic study + historic environment (30%, 1h 20m, 52 marks) ;; Paper 2 Period study + British depth study (40%, 1h 50m, 64 marks) ;; Paper 3 Modern depth study (30%, 1h 30m, 52 marks)
 On which questions are SPaG marks awarded? :: The final 16-mark essay on Paper 1 (Q5/6) and on Paper 3 (Q3d) – 4 extra marks each for spelling, punctuation, grammar and specialist terms
-How should you plan your time in the exam? :: Roughly a minute per mark (plus reading time) – don't overrun on short questions; leave the most time for the 12- and 16-mark questions
+How should you plan your time in the exam? :: About 1½ minutes per mark, including reading and planning – don't overrun on short questions; leave the most time for the 12- and 16-mark questions
 What are the four levels for a 12-mark 'explain why' question? :: Level 1 (1–3), Level 2 (4–6), Level 3 (7–9), Level 4 (10–12)
 What are the four levels for a 16-mark essay? :: Level 1 (1–4), Level 2 (5–8), Level 3 (9–12), Level 4 (13–16)
 Why must you go beyond the stimulus points in 12- and 16-mark questions? :: Answers that only use the given bullet points are capped (at Level 3) – you must add at least one point of your own to reach Level 4
@@ -994,8 +999,8 @@ What is the PEEL structure? :: Point – Evidence – Explain – Link back to t
 What do examiners mean by 'analysis'? :: Explaining how and why factors caused or affected something, not just describing events
 What is a sustained line of reasoning? :: An answer where every paragraph builds the same argument towards a clear judgement
 ## Paper 1: Medicine and the Western Front
-What questions are in Section A (historic environment) of Paper 1? :: Q1 Describe two features (4) ;; Q2(a) How useful are Sources A and B (8) ;; Q2(b) How could you follow up Source B (4)
-How is 'Describe two features of…' (4 marks) marked? :: For each of two features: 1 mark for identifying a valid feature + 1 mark for supporting detail
+What questions are in Section A (historic environment) of Paper 1? :: Q1(a) and Q1(b) Describe one feature of… (2 marks each) ;; Q2(a) How useful are Sources A and B (8) ;; Q2(b) How could you follow up Source B (4)
+How is 'Describe one feature of…' (2 marks) marked? :: 1 mark for identifying a valid feature + 1 mark for supporting detail – you do this twice, in Q1(a) and Q1(b)
 How do you answer 'How useful are Sources A and B for an enquiry into…?' (8 marks)? :: For each source: what its content shows about the enquiry, how its provenance (nature, origin, purpose) affects usefulness, and own contextual knowledge to test it – judge usefulness for the specific enquiry
 What are the levels for the 8-mark usefulness question? :: Level 1 (1–2) simple comments ;; Level 2 (3–5) judgements on content and/or provenance with some context ;; Level 3 (6–8) judgements using content AND provenance and contextual knowledge
 What common mistakes lose marks in source usefulness answers? :: Saying a source is useless because it is biased; describing content without judging it; ignoring provenance; not using own knowledge; not linking to the enquiry
@@ -1008,19 +1013,19 @@ How do you answer the 16-mark 'How far do you agree?' essay? :: Paragraphs agree
 What are the criteria for judgement in a 16-mark essay? :: The reason for your overall judgement – e.g. which factor had the longest-lasting effect or affected the most people
 What concepts are tested in Paper 1 Section B? :: Change and continuity, causation, similarity and difference, significance, and the role of factors across 1250–present
 ## Paper 2: Elizabethan England (British depth study)
-What questions are in the Elizabethan section of Paper 2? :: (a) Describe two features (4) ;; (b) Explain why (12) ;; (c) choice of two 'How far do you agree?' questions (16) – no SPaG
-How is the Elizabethan (a) 'Describe two features' marked? :: 1 mark for each feature identified + 1 for supporting detail, up to 4
-How do you answer the Elizabethan (b) 12-mark 'Explain why…'? :: Three developed paragraphs explaining causes, using the two stimulus points and at least one of your own
-How do you answer the Elizabethan (c) 16-mark question? :: Choose one statement; argue for and against with specific evidence and your own points; finish with a clear, justified judgement
+What questions are in the Elizabethan section of Paper 2? :: Q1(a) and Q1(b) Describe one feature of… (2 marks each) ;; Q2 Explain why (12) ;; Q3 or Q4 'How far do you agree?' (16) – no SPaG
+How is the Elizabethan Q1 'Describe one feature' marked? :: Q1(a) and Q1(b) are 2 marks each: 1 mark for the feature + 1 for supporting detail
+How do you answer the Elizabethan Q2 12-mark 'Explain why…'? :: Three developed paragraphs explaining causes, using the two stimulus points and at least one of your own
+How do you answer the Elizabethan Q3/Q4 16-mark question? :: Choose one statement; argue for and against with specific evidence and your own points; finish with a clear, justified judgement
 ## Paper 2: Cold War (period study)
-What questions are in the Cold War section of Paper 2? :: Q1 Explain two consequences (8) ;; Q2 Write a narrative account analysing… (8) ;; Q3 Explain the importance of two of three events/developments (16)
-How is 'Explain two consequences of…' (8 marks) marked? :: 4 marks per consequence – identify the consequence and support it with specific detail explaining how it resulted from the event
+What questions are in the Cold War section of Paper 2? :: Q1(a) and Q1(b) Explain one consequence of… (4 marks each) ;; Q2 Write a narrative account analysing… (8) ;; Q3 Explain the importance of two of three events/developments (16)
+How is 'Explain one consequence of…' (4 marks) marked? :: Asked twice, in Q1(a) and Q1(b) – identify one consequence and support it with specific detail explaining how it resulted from the event
 How do you answer 'Write a narrative account analysing…' (8 marks)? :: Tell the events in chronological order, linking each to the next with causation ('this led to…'), using the stimulus points and your own knowledge; have a clear beginning, middle and end
 What are the levels for the narrative account? :: Level 1 (1–2), Level 2 (3–5), Level 3 (6–8) – Level 3 needs a well-organised analytical narrative with clear links between events
 How do you answer 'Explain the importance of…' (16 marks: 2 × 8)? :: Choose two of the three; for each explain HOW and WHY it mattered for the topic in the question (e.g. relations between the superpowers) – consequences, short and long term
 What are the levels for each 8-mark 'importance' answer? :: Level 1 (1–2), Level 2 (3–5), Level 3 (6–8) – Level 3 explains importance with accurate, relevant knowledge
 ## Paper 3: Weimar and Nazi Germany
-What questions are in Section A of Paper 3? :: Q1 Give two things you can infer from Source A (4) ;; Q2 Explain why… (12)
+What questions are in Section A of Paper 3? :: Q1 Give two things you can infer from Source A (4) ;; Q2(a) or Q2(b) Explain why… (12) – you choose one
 How is the inference question (4 marks) marked? :: For each of two inferences: 1 mark for a valid inference + 1 for a supporting detail quoted from the source
 What is an inference? :: Something the source suggests but does not directly say – 'This suggests that…'
 What questions are in Section B of Paper 3? :: Q3(a) How useful are Sources B and C (8) ;; (b) What is the main difference between Interpretations 1 and 2 (4) ;; (c) Suggest one reason why they differ (4) ;; (d) How far do you agree with Interpretation X (16 + 4 SPaG)

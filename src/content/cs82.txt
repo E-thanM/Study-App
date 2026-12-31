@@ -71,7 +71,7 @@ How do you write a line or a single item of data to a file in pseudocode? :: WRI
 How do you close a file in pseudocode? :: CLOSEFILE "Scores.txt"
 Why must a file always be closed after use? :: To make sure all data is saved (written from the buffer), to free the file so other programs can use it, and to release resources
 What is the order of steps to use a file? :: Open the file (in the right mode) → read from or write to it → close it
-What does EOF() do? :: Returns TRUE when the end of the file has been reached – used to stop reading, e.g. WHILE NOT EOF("Data.txt")
+What does EOF() do? :: Returns TRUE when the end of the file has been reached – used to stop reading, e.g. WHILE NOT EOF("Data.txt") ;; (EOF isn't in Cambridge's own pseudocode list, so the exam should only need you to read a single item or line)
 Write pseudocode to read and output every line of Names.txt. :: OPENFILE "Names.txt" FOR READ ;; WHILE NOT EOF("Names.txt") DO ;;   READFILE "Names.txt", Name ;;   OUTPUT Name ;; ENDWHILE ;; CLOSEFILE "Names.txt"
 Write pseudocode to write a name entered by the user to Names.txt. :: OPENFILE "Names.txt" FOR WRITE ;; INPUT Name ;; WRITEFILE "Names.txt", Name ;; CLOSEFILE "Names.txt"
 Write pseudocode to read the first line of Data.txt into Line and output it. :: OPENFILE "Data.txt" FOR READ ;; READFILE "Data.txt", Line ;; OUTPUT Line ;; CLOSEFILE "Data.txt"

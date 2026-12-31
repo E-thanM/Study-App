@@ -12,6 +12,7 @@ How do you convert binary to denary? :: Add up the place values that have a 1 un
 How do you convert binary to hexadecimal? :: Split the binary into groups of 4 bits from the right, then convert each group to one hex digit ;; e.g. 1101 0111 → D 7 = **D7**
 How do you convert hexadecimal to binary? :: Convert each hex digit into 4 bits ;; e.g. 3F → 0011 1111 = **00111111**
 How do you convert hexadecimal to denary? :: Multiply the first digit by 16 and add the second ;; e.g. 2C = (2 × 16) + 12 = **44** ;; (or convert to binary first, then to denary)
+How do you convert a 4-digit hexadecimal number to denary? :: Place values: **4096, 256, 16, 1** ;; e.g. 1A3F = (1 × 4096) + (10 × 256) + (3 × 16) + 15 = **6719**
 How do you convert denary to hexadecimal? :: Divide by 16: the whole number is the first digit, the remainder is the second ;; e.g. 200 ÷ 16 = 12 remainder 8 → **C8**
 Why is hexadecimal used? :: It is easier for humans to read, remember and type than binary ;; fewer digits, so fewer mistakes ;; converts easily to binary (1 hex digit = 4 bits)
 Give four uses of hexadecimal. :: **Error codes** (e.g. #404) ;; **MAC addresses** ;; **IPv6 addresses** ;; **HTML colour codes** (e.g. #FF0000 = red) ;; also memory dumps when debugging
@@ -74,12 +75,12 @@ What is the limitation of a parity check? :: It cannot detect an error if an **e
 What is a checksum? :: The sender **calculates a value from the data** and sends it with the data ;; the receiver does the same calculation ;; if the values don't match, the data is **sent again**
 What is an echo check? :: The receiver **sends the data back** to the sender, which **compares** it with the original ;; if they differ, it is sent again ;; limitation: you can't tell whether the error happened on the way there or back
 What is a check digit? :: An extra digit **calculated from the other digits** and added to the end of a number, e.g. ISBNs and barcodes ;; detects **data entry errors** such as a wrong digit or two digits swapped
-What is ARQ (Automatic Repeat reQuest)? :: The receiver sends an **acknowledgement** when data arrives correctly ;; the sender waits for a set time (**timeout**) ;; if no acknowledgement arrives in time, the data is **sent again**
+What is ARQ (Automatic Repeat reQuest)? :: The receiver checks the data and sends a **positive acknowledgement** if it is correct, or a **negative acknowledgement** if there is an error ;; the sender waits for a set time (**timeout**) ;; if it gets a negative acknowledgement, or none before the timeout, the data is **sent again**
 
 ## 2.3 Encryption
 Why is data encrypted? :: So that if it is **intercepted**, it **cannot be understood** ;; encryption doesn't stop interception
 What are plaintext and ciphertext? :: **Plaintext** – the original, readable data ;; **Ciphertext** – the encrypted, unreadable data
-What is symmetric encryption? :: The **same key** is used to encrypt and decrypt ;; problem: the key must be sent to the receiver, and could be intercepted
+What is symmetric encryption? :: An **encryption algorithm** uses a **key** to turn **plaintext into ciphertext** ;; the **same key** is used to encrypt and decrypt ;; problem: the key must be sent to the receiver, and could be intercepted
 What is asymmetric encryption? :: Uses **two keys**: a **public key** (shared with everyone) to **encrypt**, and a **private key** (kept secret by the receiver) to **decrypt** ;; safer, as the private key is never sent
 
 # 3 Hardware
@@ -104,7 +105,8 @@ How does clock speed affect CPU performance? :: Clock speed is the number of **c
 How does the number of cores affect performance? :: Each core can process instructions **at the same time** ;; more cores = more instructions at once ;; but not all programs can use them all
 How does cache size affect performance? :: Cache is **very fast memory** inside or near the CPU that stores **frequently used instructions and data** ;; bigger cache = fewer slow trips to RAM = faster
 What is an instruction set? :: The list of **all the commands** (machine code instructions) a CPU can process
-What is an embedded system? :: A computer system with a **dedicated function inside a larger device** ;; e.g. washing machine, microwave, central heating, car engine management, security alarm
+What is an embedded system? :: A computer system with a **dedicated function inside a larger device** ;; e.g. washing machine, microwave, central heating, car engine management, security alarm, lighting system, vending machine
+How is a general-purpose computer different from an embedded system? :: A **general-purpose** computer (e.g. PC, laptop) can do **many different tasks** and run different software ;; an **embedded system** has **one dedicated function**
 Give three features of embedded systems. :: Do **one specific task** ;; **small, cheap and use little power** ;; usually **can't be reprogrammed** by the user ;; often controlled by a microcontroller
 
 ## 3.2 Input devices
@@ -137,14 +139,15 @@ Name the sensors on the Cambridge syllabus. :: **Acoustic, accelerometer, flow, 
 Which sensors would you use in a greenhouse? :: **Temperature, humidity, light, moisture** (soil) and **pH**
 Which sensors would you use in a security system? :: **Infra-red** (motion), **pressure** (under floors), **acoustic** (sound), **magnetic field** (door contacts)
 Which sensor detects tilt or movement, e.g. in a phone or airbag? :: **Accelerometer**
+What do flow, level, gas, proximity and pH sensors measure? :: **Flow** – how fast a liquid or gas is moving ;; **level** – how full a container is ;; **gas** – which gas is present, or how much ;; **proximity** – how close an object is ;; **pH** – how acidic or alkaline something is
 Which sensors does a car use? :: **Proximity** (parking), **pressure** (tyres), **gas** (exhaust), **light** (automatic headlights), **accelerometer** (airbags)
 
 ## 3.3 Data storage
 What is primary storage? :: Storage **directly accessed by the CPU**: RAM and ROM
 What is RAM? :: **Random Access Memory** ;; **volatile** – loses its data when power is off ;; can be **read and written** ;; stores the programs and data **currently in use**
 What is ROM? :: **Read Only Memory** ;; **non-volatile** – keeps its data without power ;; can only be **read** ;; stores the **start-up instructions** (the bootstrap / BIOS)
-What is secondary storage, and why is it needed? :: **Non-volatile** storage not directly accessed by the CPU ;; needed to **keep files and programs permanently** when the computer is off ;; e.g. hard disk, SSD, DVD
-How does magnetic storage (a hard disk drive) work? :: Data is stored on spinning **platters** coated in magnetic material ;; a **read/write head** on a moving arm magnetises tiny areas to store 1s and 0s ;; large capacity, cheap per GB ;; but has **moving parts**, so slower and easier to damage
+What is secondary storage, and why is it needed? :: **Non-volatile** storage not directly accessed by the CPU ;; needed to **keep files and programs permanently** when the computer is off, to **install software**, and for **virtual memory** ;; e.g. hard disk, SSD, DVD
+How does magnetic storage (a hard disk drive) work? :: Data is stored on spinning **platters** coated in magnetic material ;; platters are divided into **tracks and sectors** ;; a **read/write head** on a moving arm uses **electromagnets** to magnetise tiny areas to store 1s and 0s ;; large capacity, cheap per GB ;; but has **moving parts**, so slower and easier to damage
 How does optical storage work? :: A **laser** reads the disc's surface: **pits and lands** reflect light differently, representing 1s and 0s ;; e.g. CD, DVD, Blu-ray ;; cheap and portable ;; but small capacity and easily scratched
 How does solid-state storage work? :: Uses **flash memory** (NAND or NOR) made of **transistors** – a **control gate** and **floating gate** trap electrons to store 0s and 1s ;; **no moving parts**, so fast, quiet, durable and low power ;; but a limited number of writes and dearer per GB ;; e.g. SSD, USB stick, SD card
 What is virtual memory? :: When **RAM is full**, part of **secondary storage** is used as if it were RAM ;; data not currently needed is moved (in **pages**) between RAM and the disk ;; prevents crashing ;; but much **slower** than RAM
@@ -303,11 +306,11 @@ What are nested statements? :: Statements **inside other statements**, e.g. an I
 
 ## 8.1 Operators and string handling
 Name the arithmetic operators. :: + add ;; − subtract ;; * multiply ;; / divide ;; ^ raise to the power ;; MOD remainder ;; DIV whole-number division
-What do MOD and DIV do? :: **MOD** gives the **remainder**: 17 MOD 5 = 2 ;; **DIV** gives the **whole number** part: 17 DIV 5 = 3
+What do MOD and DIV do? :: **MOD** gives the **remainder**: MOD(17, 5) = 2 ;; **DIV** gives the **whole number** part: DIV(17, 5) = 3
 Name the comparison operators. :: = equal ;; < less than ;; <= less than or equal ;; > greater than ;; >= greater than or equal ;; <> not equal
 Name the Boolean operators. :: **AND** – both conditions true ;; **OR** – at least one true ;; **NOT** – reverses true/false
 What does LENGTH do? :: Returns the **number of characters** in a string ;; LENGTH("Hello") = 5
-What does SUBSTRING do? :: Returns part of a string, given the **start position** and **number of characters** ;; SUBSTRING("Computer", 1, 4) = "Comp"
+What does SUBSTRING do? :: Returns part of a string, given the **start position** and **number of characters** ;; SUBSTRING("Computer", 1, 4) = "Comp" ;; the first character is usually position 1, but some questions start at 0
 What do UCASE and LCASE do? :: **UCASE** converts to **upper case**: UCASE("hi") = "HI" ;; **LCASE** converts to **lower case**
 How do you join strings in pseudocode? :: Use **&** ;; FullName ← First & " " & Last
 What do ROUND and RANDOM do? :: **ROUND(3.567, 2)** = 3.57 – rounds to a number of decimal places ;; **RANDOM()** – returns a random number from 0 to 1
@@ -359,3 +362,18 @@ How many rows does a truth table need? :: **2ⁿ** rows for n inputs ;; 2 inputs
 How do you complete a truth table for a circuit? :: List every input combination (000, 001, … 111) ;; add a column for each **intermediate output** between gates ;; work out the final output row by row
 How do you write a logic expression from a statement? :: Turn each condition into a letter and join them with AND, OR, NOT ;; e.g. "the alarm sounds if the door is open and the system is armed, or the window is broken" → X = (A AND B) OR C
 How do you draw a logic circuit from an expression? :: Start with the **brackets**: draw those gates first, then feed their outputs into the next gate ;; e.g. X = (A AND B) OR NOT C → an AND gate (A, B) and a NOT gate (C), both into an OR gate
+
+# Knowledge fixes
+## June 2024 Paper 1
+How many bits are there in 1 kibibyte (KiB)? :: 1 KiB = 1024 **bytes**, and 1 byte = 8 bits ;; 1024 × 8 = **8192 bits** ;; (1024 is the number of bytes – check whether the question says bits or bytes)
+An image is 512 × 512 pixels with 16-bit colour. What is its file size in KiB? :: 512 × 512 = 262,144 pixels ;; 16 bits = **2 bytes**, so × 2 = 524,288 bytes ;; ÷ 1024 = **512 KiB**
+In a file size calculation, what do you multiply by for 16-bit colour? :: **2**, because 16 bits ÷ 8 = 2 bytes per pixel ;; (Not 4 – 16 = 2⁴ has nothing to do with file size)
+What is the name of the unit that data is broken down into before it is transmitted? :: A **packet**
+Explain how symmetric encryption works (4 marks). :: 1. An **encryption algorithm** uses a **key** ;; 2. to turn **plaintext into ciphertext** ;; 3. The **key is sent to the receiver** ;; 4. who uses the **same key** to decrypt the ciphertext back into plaintext
+Encryption: why shouldn't you write "primary key"? :: A **primary key** is a **database** term (a unique field) ;; For encryption just write "**key**"
+Convert 201 to 8-bit binary. :: 128 + 64 + 8 + 1 = 201 ;; **1100 1001** ;; (An odd number always ends in 1)
+Fetch stage: where does the MAR send the address, and where does the instruction go next? :: The address goes to **RAM** ;; RAM sends the instruction along the **data bus** to the **MDR**, then it goes to the **CIR**
+Fill-in-the-gaps question: what should you check before moving on? :: Whether each word can only be **used once** – cross words off the list as you use them
+Why does a computer need secondary storage? Give two different points. :: 1. To store files and programs **permanently** ;; 2. So **software can be installed**, or so it can be used as **virtual memory** ;; ("Permanent" and "not lost when switched off" are the same point)
+Give three differences between solid-state and optical storage (6 marks). :: 1. Solid-state has **no moving parts**, whereas optical **does** ;; 2. Solid-state has **fast** access, whereas optical is **slower** ;; 3. Solid-state is **durable**, whereas optical discs **scratch easily** ;; Also: solid-state holds more data; it uses transistors, whereas optical uses a laser with pits and lands
+"Describe three differences" is worth 6 marks. How do you get all 6? :: Write **both sides** of each difference, joined with **whereas** ;; One mark for each side

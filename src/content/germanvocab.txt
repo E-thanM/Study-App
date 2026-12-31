@@ -1,6 +1,7 @@
 @deck German::German necessary vocab
 @combined
 @board Kapitel 1–8 Wörter pages – one section per Kapitel, split into its lessons as in the textbook vocabulary lists. **Bold** words appear in Higher exams only.
+@renamed (keine) Universität => (k)eine Universität
 
 # Kapitel 1: Schule (pages 28–29)
 ## 1 Meine Schule, deine Schule (pages 6–7)
@@ -310,7 +311,7 @@ eine Reise :: a journey, trip
 Die Sendung fand in (Berlin) statt. :: The programme took place in (Berlin).
 (Der Film) hatte ... :: (The film) had ...
 keinen/keine/kein :: no
-(zu) viel :: too much
+(zu) viel :: (too) much
 wenig :: little, few
 (die) Gewalt :: violence
 (die) **Spannung** :: suspense, tension
@@ -602,7 +603,7 @@ die Woche :: week
 die Zeit :: time
 das Bett :: bed
 das Fitness-Studio :: gym
-das Gemüse :: vegetable
+das Gemüse :: vegetables
 das Handy :: mobile phone
 das Obst :: fruit
 das Problem :: problem
@@ -709,7 +710,7 @@ sicher :: safe
 (k)eine Moschee :: no mosque / a mosque
 (k)eine Post :: no post office / a post office
 (k)eine Schule :: no school / a school
-(keine) Universität :: no university / a university
+(k)eine Universität :: no university / a university
 (k)ein Fitness-Studio :: no gym / a gym
 (k)ein Geschäft :: no shop / a shop
 (k)ein Kino :: no cinema / a cinema
@@ -955,7 +956,7 @@ Wir werden ... :: We will ...
 Ich **würde** ... :: I would ...
 Wir **würden** ... :: We would ...
 in den (Sommer)ferien :: in the (summer) holidays
-in der Zukunft :: in future
+in der Zukunft :: in the future
 nach den Prüfungen :: after the exams
 nächstes Jahr :: next year
 zu Hause bleiben :: stay at home

@@ -27,7 +27,7 @@ What did Thomas Sydenham do, and what was he called? :: Observed patients closel
 When was the Royal Society founded, and why does it matter? :: **1660** (royal charter **1662**); journal *Philosophical Transactions* from **1665** ;; → scientists shared experiments and challenged old ideas = science as a factor
 Who described micro-organisms through a microscope in 1676? :: **Antonie van Leeuwenhoek** ('animalcules'); Robert **Hooke**'s *Micrographia* **1665** ;; → saw microbes but nobody linked them to disease for 200 years
 How many people died in the Great Plague of London (1665)? :: Bills of Mortality recorded **68,596**; real total about **100,000** (roughly a quarter of London) ;; → still no idea of the real cause
-What did authorities do during the 1665 Plague? :: Shut infected houses for **40 days**, red cross and 'Lord have mercy upon us' on doors, **searchers** checked bodies, plague pits, theatres closed, dogs and cats killed ;; → more organised government action than 1348 – a change
+What did authorities do during the 1665 Plague? :: Shut infected houses for **a month**, red cross and 'Lord have mercy upon us' on doors, **searchers** checked bodies, plague pits, theatres closed, dogs and cats killed ;; → more organised government action than 1348 – a change
 How did the Great Plague show continuity with the Black Death? :: Both blamed on **miasma** and God; both treated with prayer, herbs, fleeing; neither knew about fleas/bacteria ;; → ideas about cause barely changed in 300 years
 How many people did Charles II 'touch' for scrofula (the King's Evil)? :: About **92,000** (1660–82) ;; → supernatural beliefs about cure continued into the 1680s
 What happened to hospitals when Henry VIII closed the monasteries (1536–41)? :: Most monastery hospitals closed; **St Bartholomew's** refounded by **Henry VIII** in **1546**; hospitals started to treat more than just care ;; → Church's role in medicine shrank
@@ -44,7 +44,7 @@ What was the weakness of the 1848 Public Health Act? :: It was **voluntary** –
 How many died in the 1848–49 cholera epidemic in England and Wales? :: About **50,000** ;; → cholera created pressure for action, but not enough on its own
 What did John Snow do in 1854, and what did it prove? :: Mapped cholera deaths around the **Broad Street pump** (over **500 deaths in 10 days**), had the **handle removed** – deaths stopped ;; → cholera spread through **water**, not miasma
 Why didn't Snow's discovery change things immediately? :: He couldn't identify the cause (germ theory not until **1861**); many still believed miasma; government ignored him at first ;; → individuals need science AND government to make change
-What was the Great Stink, and what did it lead to? :: **Summer 1858** – sewage smell from the Thames closed Parliament; **Joseph Bazalgette** built London's sewers (about **82 miles** of main sewers, **1,100 miles** of street sewers, finished **1865–75**) ;; → government acted when MPs were affected – chance + government
+What was the Great Stink, and what did it lead to? :: **Summer 1858** – sewage smell from the Thames was so bad that MPs considered moving Parliament out of London; **Joseph Bazalgette** built London's sewers (about **82 miles** of main sewers, **1,100 miles** of street sewers, finished **1865–75**) ;; → government acted when MPs were affected – chance + government
 How did the vote change government attitudes to public health? :: **1867 Second Reform Act** gave the vote to working-class men in towns ;; → politicians had to win their support, so they improved living conditions
 What did the 1875 Public Health Act do? :: **Compulsory**: councils had to provide clean water, sewers, drainage, rubbish collection and a **Medical Officer of Health** ;; → government became the main factor in prevention
 Which other 1875 laws improved health? :: **Artisans' Dwellings Act** (clear slums) and **Sale of Food and Drugs Act** (stop adulteration) ;; → government tackled the causes of poor health, not just disease
@@ -95,7 +95,7 @@ When were prescription charges introduced? :: **1952** (1 shilling) – the NHS 
 What was the Great Smog and the government's response? :: **December 1952**, London – about **4,000** deaths at the time (later estimates **12,000**) ;; → **Clean Air Act 1956**
 How did government act on smoking? :: TV cigarette adverts banned **1965**; smoking banned in enclosed public places in England **July 2007** ;; → government prevention of lifestyle disease
 Which recent lifestyle campaigns has government run? :: **Change4Life (2009)**; sugar tax (Soft Drinks Industry Levy) **April 2018** ;; → government still the key factor in prevention
-When was a national diphtheria immunisation campaign started? :: **1942** ;; → government vaccination campaigns (also polio **1956**, MMR **1988**)
+When was a national diphtheria immunisation campaign started? :: **1940** (some textbooks say 1942) ;; → government vaccination campaigns (also polio **1956**, MMR **1988**)
 Judgement: was government the most important factor in 20th-century medicine? :: Yes for prevention and access (**NHS 1948**, 1956, 2007) ;; But science/technology made the cures (penicillin, DNA) and war sped them up ;; → government most important for ordinary people because it made care free and universal
 
 # Elizabethan England 1558–88
@@ -137,7 +137,7 @@ How big was the revolt, and how did it end? :: About **4,600** rebels; collapsed
 What did the Pope do in February 1570? :: Issued the Papal Bull ***Regnans in Excelsis*** – **excommunicated** Elizabeth, freed Catholics from obeying her ;; → Catholics became seen as potential traitors
 What was the Ridolfi Plot (1571)? :: Banker **Roberto Ridolfi**: Spanish invasion from the Netherlands, Mary to marry Norfolk; **Norfolk executed 1572** ;; → foreign Catholic support for plots
 What was the Throckmorton Plot (1583)? :: **Francis Throckmorton**: French invasion led by the **Duke of Guise**, Spanish-funded; Spanish ambassador **Mendoza expelled (1584)** ;; → international Catholic threat
-What laws did Parliament pass after the Throckmorton Plot? :: **Bond of Association 1584**; **Act for the Preservation of the Queen's Safety 1585** – anyone plotting on behalf of a claimant would be executed ;; → laid legal ground for Mary's execution
+What laws did Parliament pass after the Throckmorton Plot? :: **Bond of Association 1584** (an oath by nobles and gentry, not a law); **Act for the Preservation of the Queen's Safety 1585** – plotters, including a claimant like Mary, could be tried by a special commission ;; → laid legal ground for Mary's execution
 Judgement: was religion the main reason for plots against Elizabeth? :: Religion: Papal Bull **1570**, Mass in Durham ;; But: power/ambition (Norfolk), **Mary's claim**, foreign support (Spain, Guise) ;; → religion linked all of them, but Mary made them possible
 
 ## 5 How did Elizabeth deal with the Catholic threat? (Jesuits, Walsingham, laws)
@@ -235,7 +235,7 @@ When was the Munich Putsch, and what happened? :: **8–9 November 1923**, Bürg
 What did Hitler decide after the Munich Putsch? :: Win power **legally through elections**; Bamberg Conference **1926** confirmed his control ;; → reorganised party for the long term
 How did Nazi party membership grow 1925–28? :: About **27,000** (1925) to over **100,000** (1928) ;; → organisation ready for the Depression
 How high did unemployment rise in the Depression? :: About **6 million** by **1932** ;; → desperate voters turned to extremes
-How did Brüning's use of Article 48 grow? :: **5 decrees in 1930**, **44 in 1931**, **66 in 1932** ;; → democracy already failing before Hitler
+How did Brüning's use of Article 48 grow? :: **5 decrees in 1930**, **44 in 1931**, **66 in 1932** (some under **Papen** and **Schleicher**) ;; → democracy already failing before Hitler
 How many Reichstag seats did the Nazis win in each election 1928–33? :: **12 (1928)**, **107 (Sept 1930)**, **230 (July 1932)**, **196 (Nov 1932)**, **288 (March 1933)** ;; → Depression made them the largest party
 What share of the vote did the Nazis win in July 1932? :: **37.3%** – the **largest party**, but never a majority ;; → couldn't take power by votes alone
 How many seats did the Communists (KPD) win in November 1932? :: **100** ;; → fear of communism pushed elites and middle classes towards Hitler
@@ -257,7 +257,7 @@ What was the result of the March 1933 election? :: Nazis **43.9%**, **288 seats*
 What was the vote on the Enabling Act? :: **23 March 1933**, **444 to 94** – only the **SPD** voted against; KPD deputies banned ;; → Hitler could make laws without the Reichstag for 4 years
 When were trade unions banned? :: **2 May 1933** – replaced by the **German Labour Front (DAF)** ;; → no workers' opposition
 When were all other political parties banned? :: **14 July 1933** ;; → Germany a one-party state
-When was the Night of the Long Knives, and who was killed? :: **30 June 1934** – **Ernst Röhm** and SA leaders, plus **Schleicher** and **Strasser**; about **400** killed ;; → removed rivals, won army support
+When was the Night of the Long Knives, and who was killed? :: **30 June 1934** – **Ernst Röhm** and SA leaders, plus **Schleicher** and **Strasser**; at least **85** killed (estimates vary) ;; → removed rivals, won army support
 How big was the SA in 1934? :: About **3 million** ;; → a threat to the army and to Hitler
 What happened when Hindenburg died? :: **2 August 1934** – Hitler became **Führer**; army swore a personal **oath of loyalty** ;; → total power
 Judgement: was the Reichstag fire the most important step to dictatorship? :: It led to the **Decree** and arrests ;; But the **Enabling Act** gave legal power and the **Night of the Long Knives** won the army ;; → Enabling Act most important – it made everything else legal

@@ -1,5 +1,6 @@
 @deck German
 @board AQA GCSE German (8662) – vocabulary by theme, grammar and key phrases
+@renamed zur Zeit / zurzeit => zurzeit
 
 # Grammar
 ## Cases and articles
@@ -69,7 +70,9 @@ How do you show possession with the genitive? :: des/eines (m/n) + noun + -(e)s;
 What are weak (n-) nouns? :: Masculine nouns that add -(e)n in every case except nominative singular ;; der Junge → den Jungen; der Mensch → mit dem Menschen; der Herr → Herrn; also der Student, der Polizist, der Kunde, der Name (des Namens)
 Which noun endings tell you the gender? :: Feminine: -ung, -heit, -keit, -schaft, -ion, -tät, -ie, -ei, -ik, most nouns in -e ;; Masculine: -ismus, -ling, -or, days, months, seasons ;; Neuter: -chen, -lein, -um, -ment, infinitives as nouns (das Schwimmen)
 How is the gender of a compound noun decided? :: The last part decides: das Haus + die Aufgabe → die Hausaufgabe; der Kopf + die Schmerzen → die Kopfschmerzen; das Rad + der Weg → der Radweg
+What can happen where two nouns join to make a compound? :: An extra letter: die Arbeit + die Stunden → die Arbeitsstunden ;; Or an -e drops off: die Schule + das Buch → das Schulbuch
 What are the main noun plural patterns? :: -e (Hunde) ;; ¨e (Städte) ;; -er / ¨er (Kinder, Bücher) ;; -n / -en (Blumen, Frauen) ;; -s (Autos, Handys) ;; no change (Lehrer, Zimmer) ;; umlaut only (Mütter, Väter)
+How do nouns ending in -nis and -in form the plural? :: -nis adds -se: das Zeugnis → die Zeugnisse ;; -in adds -nen: die Freundin → die Freundinnen
 Which words take the same endings as der/die/das? :: dieser (this), jeder (every), welcher (which), jener (that), mancher (some), solcher (such) ;; dieser Mann, diese Frau, dieses Kind, mit diesem Buch, jeden Tag
 How do you say what job or nationality someone has? :: No article: Ich bin Schüler. Sie ist Ärztin. Er ist Deutscher. ;; But with an adjective: Sie ist eine gute Ärztin.
 What case follows es gibt? :: Accusative: Es gibt einen Park, eine Kirche und ein Kino. ;; Es gibt keinen Bahnhof.
@@ -86,12 +89,14 @@ C: Ich wohne seit drei {{c1::Jahren}} hier (seit + dative plural).
 C: Wegen {{c1::des}} Wetters bleiben wir zu Hause (wegen + genitive).
 C: Während {{c1::der}} Ferien arbeite ich in einem Café.
 C: bei dem → {{c1::beim}}; an das → {{c2::ans}}; auf das → {{c3::aufs}}
-What are the verbs of placing and position with two-way prepositions? :: Movement (+acc): legen, stellen, setzen, hängen (put, lay, stand, sit, hang) ;; Position (+dat): liegen, stehen, sitzen, hängen (lie, stand, sit, hang)
+What are the verbs of placing and position with two-way prepositions? :: Movement (+acc): legen, stellen, setzen, hängen (lay flat, stand upright, set/seat, hang) ;; Position (+dat): liegen, stehen, sitzen, hängen (lie, stand, sit, hang)
 Give the meanings of the dative prepositions. :: aus (out of, from), außer (except), bei (at the house of, near, with), mit (with, by transport), nach (after, to a town/country), seit (since, for), von (from, of, by), zu (to), gegenüber (opposite)
+What does laut mean as a preposition (Higher)? :: According to (+ dative) ;; Laut meinem Lehrer ist die Prüfung schwer (not laut = loud)
 Give the meanings of the accusative prepositions. :: durch (through), für (for), gegen (against, around a time), ohne (without), um (around, at a time), bis (until), entlang (along – after the noun: die Straße entlang)
 Give the meanings of the two-way prepositions. :: an (at, on a vertical surface), auf (on top of), hinter (behind), in (in, into), neben (next to), über (over, above, about), unter (under, among), vor (in front of, before, ago), zwischen (between)
 How do you say "to" a place in German? :: nach + towns/most countries (nach Berlin, nach Spanien) ;; in + countries with an article, cinema etc. (in die Schweiz, in die USA, ins Kino) ;; zu + people, buildings, shops (zum Arzt, zur Schule) ;; an + water (ans Meer, an den Strand) ;; nach Hause = home(wards)
 How do you say "at" a place in German? :: in + dat (in der Schule, im Kino) ;; bei + people/shops (bei meiner Oma, beim Arzt) ;; an + water/edges (am Meer, an der Küste) ;; zu Hause = at home ;; um + clock times (um 8 Uhr)
+What does beim + infinitive noun mean (Higher)? :: While / when doing something ;; Beim Essen trinke ich nie = I never drink while eating
 ## Adjectives, comparatives and adverbs
 Give the full adjective endings after ein/mein/kein (mixed). :: Nom: ein kleiner Hund, eine kleine Katze, ein kleines Haus, meine kleinen Kinder ;; Acc: einen kleinen Hund, eine kleine Katze, ein kleines Haus ;; Dat: einem kleinen Hund, einer kleinen Katze, einem kleinen Haus, meinen kleinen Kindern ;; Gen: -en throughout
 Give the adjective endings with no article (strong). :: The adjective shows the case like der/die/das would ;; Nom: guter Kaffee, gute Milch, gutes Wetter, gute Freunde ;; Acc: guten Kaffee ;; Dat: mit gutem Wetter, mit guter Laune, mit guten Freunden
@@ -103,9 +108,12 @@ How do you say "as … as" and "not as … as"? :: so … wie / nicht so … wie
 How is the superlative used before a noun? :: der/die/das + adjective + -(e)st + normal ending ;; der schnellste Zug, die beste Schule, das größte Haus, mit meinem besten Freund
 What do immer + comparative and je … desto mean? :: immer besser = better and better; immer mehr = more and more ;; Je mehr ich lerne, desto besser werde ich = The more I learn, the better I get (Higher)
 How do you form adverbs in German? :: Most adjectives are used unchanged as adverbs: Er spielt gut. Sie fährt schnell. ;; Intensifiers: sehr, ganz, ziemlich, total, wirklich, besonders, echt, zu
+What do Lieblings-, Haupt- and un- mean at the start of a word? :: Lieblings- = favourite (Lieblingsfach) ;; Haupt- = main (Hauptspeise) ;; un- = the opposite (unmöglich = impossible)
+What do -chen/-lein, -heit/-keit and -los mean at the end of a word (Higher)? :: -chen / -lein = little (Kätzchen = kitten) ;; -heit / -keit = -ness or -ty (Krankheit = illness) ;; -los = -less, without (arbeitslos = jobless)
 Which adjectives with -el and -er drop an -e- when they take an ending? :: dunkel → eine dunkle Nacht; teuer → ein teures Hotel; sauer → saure Milch
 ## Pronouns and question words
 Give the reflexive pronouns (accusative and dative). :: Accusative: mich, dich, sich, uns, euch, sich ;; Dative: mir, dir, sich, uns, euch, sich ;; Ich wasche mich, but Ich wasche mir die Hände
+How can a reflexive pronoun mean "each other"? :: With a plural subject: Wir treffen uns = we meet (each other) ;; Sie lieben sich = they love each other
 Give the relative pronouns in all cases. :: Nominative: der, die, das, die (pl) ;; Accusative: den, die, das, die ;; Dative: dem, der, dem, denen ;; Genitive: dessen, deren, dessen, deren
 C: Der Film, {{c1::den}} ich gestern gesehen habe, war spannend (masculine accusative).
 C: Die Frau, mit {{c1::der}} ich spreche, ist meine Lehrerin (feminine dative).
@@ -142,6 +150,7 @@ Give more irregular past participles (1). :: nehmen – genommen, sprechen – g
 Give more irregular past participles (2). :: sitzen – gesessen, stehen – gestanden, liegen – gelegen, bringen – gebracht, denken – gedacht, wissen – gewusst, kennen – gekannt, tun – getan, singen – gesungen, beginnen – begonnen
 Which other common verbs take sein in the perfect? :: werden (geworden), laufen (gelaufen), schwimmen (geschwommen), steigen (gestiegen), sterben (gestorben), aufstehen (aufgestanden), einschlafen (eingeschlafen), passieren (passiert), reisen (gereist), wandern (gewandert), umziehen (umgezogen)
 How are modal verbs usually used in the past? :: In the imperfect, not the perfect: Ich musste arbeiten. Ich konnte nicht kommen. Wir durften nicht ausgehen.
+How do you say "used to" with the perfect tense? :: Add früher: Früher habe ich Tennis gespielt = I used to play tennis
 Where does the auxiliary go in a subordinate clause in the perfect? :: Right at the end, after the participle: …, weil ich nach Berlin gefahren bin ;; …, dass ich ein Buch gelesen habe
 Where does werden go in a subordinate clause in the future? :: At the end, after the infinitive: …, weil ich nächstes Jahr studieren werde
 How can the present tense express the future? :: With a future time phrase: Morgen fahre ich nach Berlin. Nächste Woche haben wir Prüfungen.
@@ -1449,6 +1458,7 @@ der Schnee <> snow
 die Sonne <> sun
 der Wind <> wind
 die Wolke (-n) <> cloud
+der Himmel <> sky; heaven
 der Nebel <> fog
 die Temperatur (-en) <> temperature
 Grad <> degrees
@@ -1596,6 +1606,7 @@ die Folge (-n) <> episode; consequence
 die Staffel (-n) <> season (of a series)
 der Bericht (-e) <> report
 berichten <> to report
+die Quelle (-n) <> source
 der Artikel (-) <> article
 die Schlagzeile (-n) <> headline
 das Magazin (-e) <> magazine
@@ -1630,6 +1641,7 @@ die Lösung (-en) <> solution
 Man sollte weniger Auto fahren. <> People should drive less.
 Wir müssen etwas dagegen tun. <> We must do something about it.
 die Armut <> poverty
+die Reichen (pl) <> rich people
 obdachlos <> homeless
 die Arbeitslosigkeit <> unemployment
 das Haus (Häuser) <> house
@@ -2098,6 +2110,7 @@ reparieren <> to repair
 kaputt machen <> to break
 bitten (um) <> to ask (for)
 danken (+ dat) <> to thank
+sich entschuldigen <> to apologise
 gratulieren (+ dat) <> to congratulate
 sich vorstellen <> to introduce oneself; to imagine
 Ich kann mir vorstellen, dass … <> I can imagine that …
@@ -2160,6 +2173,7 @@ leider <> unfortunately
 hoffentlich <> hopefully
 natürlich <> naturally, of course
 wahrscheinlich <> probably
+wohl <> probably; well
 sicherlich <> certainly
 ungefähr / etwa <> about, approximately
 genug <> enough
@@ -2206,7 +2220,9 @@ ein Kilo / ein Pfund / ein Gramm <> a kilo / a pound (500 g) / a gram
 eine Dose / eine Packung / eine Scheibe <> a tin / a packet / a slice
 ein Liter <> a litre
 der Meter / der Kilometer <> metre / kilometre
+die Höhe (-n) <> height
 die Sache (-n) / das Ding (-e) <> thing
+das System (-e) <> system
 die Art (-en) <> type, kind; way
 der Teil (-e) <> part
 der Grund (Gründe) <> reason
@@ -2292,7 +2308,7 @@ der Fortschritt (-e) <> progress
 der Nutzen <> benefit
 der Schaden (Schäden) <> damage
 heutzutage <> nowadays
-zur Zeit / zurzeit <> at the moment
+zurzeit <> at the moment
 in letzter Zeit <> lately
 ab sofort <> from now on
 vorhin <> just now, earlier
