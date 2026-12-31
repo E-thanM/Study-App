@@ -97,7 +97,8 @@ What does the Accumulator (ACC) store? :: The **result of calculations** carried
 What does the address bus do? :: Carries **memory addresses** from the CPU to memory ;; **one direction only** (unidirectional)
 What does the data bus do? :: Carries **data and instructions** between the CPU and memory ;; **both directions** (bidirectional)
 What does the control bus do? :: Carries **control signals** (e.g. read, write, clock) ;; **both directions**
-Describe the fetch stage of the fetch–decode–execute cycle. :: The address in the **PC** is copied to the **MAR** ;; the **PC is incremented** by 1 ;; the instruction at that address is sent along the **data bus** to the **MDR** ;; then copied to the **CIR**
+Describe the fetch stage of the fetch–decode–execute cycle. :: The address in the **PC** is copied to the **MAR** ;; the **PC is incremented** by 1 ;; the MAR sends the address along the **address bus** to **RAM** ;; RAM sends the instruction stored there along the **data bus** to the **MDR** ;; it is then copied to the **CIR**, which is in the **CU**
+What is the order of the fetch stage, from the PC to the CIR? :: **PC → MAR → RAM → MDR → CIR** ;; MAR to RAM uses the **address bus** ;; RAM to MDR uses the **data bus**
 Describe the decode and execute stages. :: **Decode:** the **CU** works out what the instruction in the CIR means ;; **Execute:** the instruction is carried out, e.g. the ALU does a calculation and stores the result in the ACC
 How does clock speed affect CPU performance? :: Clock speed is the number of **cycles per second** (e.g. 3 GHz = 3 billion) ;; higher = **more instructions per second**
 How does the number of cores affect performance? :: Each core can process instructions **at the same time** ;; more cores = more instructions at once ;; but not all programs can use them all
