@@ -902,6 +902,25 @@ Why does an ionic compound conduct when molten or dissolved, but not when solid?
 Usual state symbols: an acid, water, a metal and a gas? :: Acid **(aq)** ;; Water **(l)** ;; Metal **(s)** ;; Gas **(g)**
 How do you explain an anomalous point? :: Say if it's **too high or too low** ;; Then give a cause that pushes it **that way**
 
+## January 2022 Paper 2
+Describe a test, without an indicator, to show that a mixture contains ethanoic acid (2 marks). :: 1. Add **sodium carbonate** ;; 2. It **fizzes** ;; (Smelling for a fruity smell tests for an ester, not an acid)
+"Describe a test" question: what two things must you always write? :: 1. **What you add** ;; 2. **What you see**
+Explain why adding a catalyst does not change the position of equilibrium (2 marks). :: 1. It speeds up **both the forward and backward reactions** ;; 2. **Equally** ;; (Don't just define a catalyst – "lower activation energy" and "not used up" don't answer this)
+What is meant by dynamic equilibrium (2 marks)? :: 1. The forward and backward reactions happen at the **same rate** ;; 2. The **concentrations** of reactants and products stay **constant**
+Dynamic equilibrium: why must you say concentrations are "constant", not "the same"? :: **Constant** = not changing ;; "The same" sounds like there are equal amounts of reactants and products, which is usually wrong
+Ester + water has ΔH = 0. Explain why, naming the bonds (2 marks). :: 1. **C–O and O–H** bonds are broken, and **C–O and O–H** bonds are formed ;; 2. So the energy **needed to break** the bonds equals the energy **released making** them
+Ester + water: which bonds are broken and which are formed? :: **Broken:** C–O in the ester, O–H in water ;; **Formed:** C–O in the acid, O–H in the alcohol
+Why can't you find the solubility of hydrated copper(II) sulfate by evaporating all the water and weighing the solid? :: Heating makes the crystals **lose their water of crystallisation** ;; so you weigh **anhydrous** copper sulfate instead
+Does copper(II) sulfate evaporate when you boil its solution? Why? :: **No** – it is an **ionic solid** with strong forces between its ions, so its melting and boiling points are very high ;; Only the water leaves
+How do you collect pure oxygen at the positive electrode (2 marks)? :: 1. **Fill a test tube with the solution** ;; 2. Hold it **upside down over the positive electrode** ;; The oxygen pushes the solution out
+Why must the test tube be full of solution when you collect a gas in electrolysis? :: So there is **no air** in it – the gas collected is **pure**
+Electrolysis of copper(II) sulfate: why does the mass of the negative electrode increase and then level off (2 marks)? :: 1. Increases – **copper is deposited** on the negative electrode ;; 2. Levels off – **all the copper ions have been used up**
+Which electrode do copper ions go to, and what is the half-equation? :: The **negative** electrode, because Cu²⁺ is positive ;; **Cu²⁺ + 2e⁻ → Cu**
+"Explain the shape of the graph": what do you need to give? :: The **reason** for each part of the graph, not just a description of the curve
+Are Group 1 elements alkali metals or alkaline metals? :: **Alkali** metals ;; (**Alkaline** describes the solution they make with water)
+Why is sodium's outer electron lost more easily than lithium's? :: Sodium has **more shells**, so its **outer electron** is further from the nucleus and more shielded ;; so it is **less strongly attracted** to the nucleus ;; (Say "outer electron", not just "electrons")
+Comparing catalysts with a gas syringe: what are you timing? :: How long it takes for a set volume of **gas** (e.g. 50 cm³ of oxygen) to collect ;; (It's the gas that reaches 50 cm³, not the catalyst)
+
 # 0 Must know (key stuff)
 Flame colours: Li⁺, Na⁺, K⁺, Ca²⁺, Cu²⁺? :: Li⁺ **red** ;; Na⁺ **yellow** ;; K⁺ **lilac** ;; Ca²⁺ **orange-red** ;; Cu²⁺ **blue-green**
 The five gas tests: H₂, O₂, CO₂, NH₃, Cl₂? :: H₂ – **lit** splint, squeaky pop ;; O₂ – **glowing** splint relights ;; CO₂ – limewater goes cloudy ;; NH₃ – damp **red** litmus turns blue ;; Cl₂ – damp litmus is **bleached**
